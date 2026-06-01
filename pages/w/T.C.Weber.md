@@ -5,8 +5,8 @@ permalink: t-c-weber/index.html
 tags:
 - W
 - book
-title: "T.C. Weber - 'Sleep State Interrupt (2016)'; 'The Wrath of Leviathan (2018)';
-  'Zero-Day Rising' (2020)'"
+title: "T.C. Weber - 'Sleep State Interrupt' (2016); 'The Wrath of Leviathan'
+  (2018); 'Zero-Day Rising' (2020)"
 ---
 
 Described by the author (private communication) as a "cyberthriller featuring anarchist characters and themes":
