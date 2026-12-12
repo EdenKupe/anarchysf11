@@ -5,7 +5,7 @@ permalink: alex-garland-annihilation/index.html
 tags:
 - A
 - film
-title: "Alex Garland - Annihilation"
+title: "Annihilation - Alex Garland"
 creator: "Alex Garland"
 work: "Annihilation"
 filedBy: work

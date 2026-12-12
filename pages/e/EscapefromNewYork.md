@@ -5,7 +5,7 @@ permalink: john-carpenter-escape-from-new-york/index.html
 tags:
 - E
 - film
-title: "John Carpenter - Escape from New York"
+title: "Escape from New York - John Carpenter"
 creator: "John Carpenter"
 work: "Escape from New York"
 filedBy: work

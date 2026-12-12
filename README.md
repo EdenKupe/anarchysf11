@@ -35,7 +35,7 @@ The archive and tag pages rely on the accuracy of the front-matter of each file.
 
 * `tags:` two values. First, the letter under which the entry falls, in capitals (`MISC.` for titles starting with a number). For books, **use the first letter of the author's last name**. For films, TV and games, **use the first letter of the work's name**, ignoring "The", "A" and the such. Second, the format: `book`, `film`, `TV`, `other`, `publisher`, `magazine` or `art installation`.
 
-* `title:` the entry's heading, as "Creator - Work".
+* `title:` the entry's heading. For books, "Creator - Work". For films, TV and games, "Work - Creator".
 
 * `creator:` the name of the author, director or creator, first name and then last name.
 

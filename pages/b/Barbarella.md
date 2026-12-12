@@ -5,7 +5,7 @@ permalink: roger-vadim/index.html
 tags:
 - B
 - film
-title: "Roger Vadim - Barbarella"
+title: "Barbarella - Roger Vadim"
 creator: "Roger Vadim"
 work: "Barbarella"
 filedBy: work

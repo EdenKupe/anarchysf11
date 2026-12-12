@@ -5,7 +5,7 @@ permalink: rudolph-cartier/index.html
 tags:
 - N
 - film
-title: "Rudolph Cartier - Nineteen Eighty-Four"
+title: "Nineteen Eighty-Four - Rudolph Cartier"
 creator: "Rudolph Cartier"
 work: "Nineteen Eighty-Four"
 filedBy: work

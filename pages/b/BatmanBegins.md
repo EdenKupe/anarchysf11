@@ -5,7 +5,7 @@ permalink: christopher-nolan-batman-begins/index.html
 tags:
 - B
 - film
-title: "Christopher Nolan - Batman Begins"
+title: "Batman Begins - Christopher Nolan"
 creator: "Christopher Nolan"
 work: "Batman Begins"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: boots-riley/index.html
 tags:
 - S
 - film
-title: "Boots Riley - Sorry to Bother You"
+title: "Sorry to Bother You - Boots Riley"
 creator: "Boots Riley"
 work: "Sorry to Bother You"
 filedBy: work

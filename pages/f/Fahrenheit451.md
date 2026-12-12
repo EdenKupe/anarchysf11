@@ -5,7 +5,7 @@ permalink: francois-truffaut/index.html
 tags:
 - F
 - film
-title: "François Truffaut - Fahrenheit 451"
+title: "Fahrenheit 451 - François Truffaut"
 creator: "François Truffaut"
 work: "Fahrenheit 451"
 filedBy: work

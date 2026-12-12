@@ -5,7 +5,7 @@ permalink: tom-mcgrath/index.html
 tags:
 - M
 - film
-title: "Tom McGrath - Megamind"
+title: "Megamind - Tom McGrath"
 creator: "Tom McGrath"
 work: "Megamind"
 filedBy: work

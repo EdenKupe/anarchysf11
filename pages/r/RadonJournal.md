@@ -5,7 +5,7 @@ permalink: radon/index.html
 tags:
 - R
 - magazine
-title: "Radon - Radon Journal"
+title: "Radon Journal - Radon"
 creator: "Radon"
 work: "Radon Journal"
 filedBy: work

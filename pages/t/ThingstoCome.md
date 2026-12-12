@@ -5,7 +5,7 @@ permalink: william-cameron-menzies/index.html
 tags:
 - T
 - film
-title: "William Cameron Menzies - Things to Come"
+title: "Things to Come - William Cameron Menzies"
 creator: "William Cameron Menzies"
 work: "Things to Come"
 filedBy: work

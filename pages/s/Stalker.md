@@ -5,7 +5,7 @@ permalink: andrei-tarkovsky/index.html
 tags:
 - S
 - film
-title: "Andrei Tarkovsky - Stalker"
+title: "Stalker - Andrei Tarkovsky"
 creator: "Andrei Tarkovsky"
 work: "Stalker"
 filedBy: work

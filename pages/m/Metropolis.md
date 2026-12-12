@@ -5,7 +5,7 @@ permalink: fritz-lang/index.html
 tags:
 - M
 - film
-title: "Fritz Lang - Metropolis"
+title: "Metropolis - Fritz Lang"
 creator: "Fritz Lang"
 work: "Metropolis"
 filedBy: work

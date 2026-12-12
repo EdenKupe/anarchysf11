@@ -5,7 +5,7 @@ permalink: george-a-romero-dawn-of-the-dead/index.html
 tags:
 - D
 - film
-title: "George A. Romero - Dawn of the Dead"
+title: "Dawn of the Dead - George A. Romero"
 creator: "George A. Romero"
 work: "Dawn of the Dead"
 filedBy: work

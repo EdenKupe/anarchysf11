@@ -5,7 +5,7 @@ permalink: rob-grant-and-doug-naylor/index.html
 tags:
 - R
 - film
-title: "Rob Grant and Doug Naylor - Red Dwarf"
+title: "Red Dwarf - Rob Grant and Doug Naylor"
 creator: "Rob Grant and Doug Naylor"
 work: "Red Dwarf"
 filedBy: work

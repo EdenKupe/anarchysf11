@@ -5,7 +5,7 @@ permalink: sydney-newman-c-e-webber-and-donald-wilson/index.html
 tags:
 - D
 - TV
-title: "Sydney Newman, C.E. Webber, and Donald Wilson - Doctor  Who"
+title: "Doctor Who - Sydney Newman, C.E. Webber, and Donald Wilson"
 creator: "Sydney Newman, C.E. Webber, and Donald Wilson"
 work: "Doctor Who"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: charlie-brooker/index.html
 tags:
 - B
 - TV
-title: "Charlie Brooker - Black Mirror"
+title: "Black Mirror - Charlie Brooker"
 creator: "Charlie Brooker"
 work: "Black Mirror"
 filedBy: work

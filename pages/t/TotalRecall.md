@@ -5,7 +5,7 @@ permalink: paul-verhoeven-total-recall/index.html
 tags:
 - T
 - film
-title: "Paul Verhoeven - Total Recall"
+title: "Total Recall - Paul Verhoeven"
 creator: "Paul Verhoeven"
 work: "Total Recall"
 filedBy: work

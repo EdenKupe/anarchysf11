@@ -5,7 +5,7 @@ permalink: nicholas-meyer-star-trek-ii-the-wrath-of-khan/index.html
 tags:
 - S
 - film
-title: "Nicholas Meyer - Star Trek II: The Wrath of Khan"
+title: "Star Trek II: The Wrath of Khan - Nicholas Meyer"
 creator: "Nicholas Meyer"
 work: "Star Trek II: The Wrath of Khan"
 filedBy: work

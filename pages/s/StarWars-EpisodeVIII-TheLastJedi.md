@@ -5,7 +5,7 @@ permalink: rian-johnson-star-wars-episode-viii-the-last-jedi/index.html
 tags:
 - S
 - film
-title: "Rian Johnson - Star Wars: Episode VIII – The Last Jedi"
+title: "Star Wars: Episode VIII – The Last Jedi - Rian Johnson"
 creator: "Rian Johnson"
 work: "Star Wars: Episode VIII – The Last Jedi"
 filedBy: work

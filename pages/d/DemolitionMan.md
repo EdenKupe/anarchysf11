@@ -5,7 +5,7 @@ permalink: marco-brambilla/index.html
 tags:
 - D
 - film
-title: "Marco Brambilla - Demolition Man"
+title: "Demolition Man - Marco Brambilla"
 creator: "Marco Brambilla"
 work: "Demolition Man"
 filedBy: work

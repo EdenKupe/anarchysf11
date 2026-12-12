@@ -5,7 +5,7 @@ permalink: galder-gaztelu-urrutia/index.html
 tags:
 - P
 - film
-title: "Galder Gaztelu-Urrutia - The Platform"
+title: "The Platform - Galder Gaztelu-Urrutia"
 creator: "Galder Gaztelu-Urrutia"
 work: "The Platform"
 filedBy: work

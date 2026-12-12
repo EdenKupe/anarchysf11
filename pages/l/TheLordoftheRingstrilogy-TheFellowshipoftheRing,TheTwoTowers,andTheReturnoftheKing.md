@@ -5,8 +5,7 @@ permalink: peter-jackson/index.html
 tags:
 - L
 - film
-title: "Peter Jackson - The Lord of the Rings trilogy - The Fellowship of the Ring
-  (2001), The Two Towers (2002), and The Return of the King (2003)"
+title: "The Lord of the Rings trilogy - The Fellowship of the Ring (2001), The Two Towers (2002), and The Return of the King (2003) - Peter Jackson"
 creator: "Peter Jackson"
 work: "The Lord of the Rings trilogy - The Fellowship of the Ring (2001), The Two Towers (2002), and The Return of the King (2003)"
 filedBy: work

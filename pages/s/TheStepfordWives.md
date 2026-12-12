@@ -5,7 +5,7 @@ permalink: bryan-forbes/index.html
 tags:
 - S
 - film
-title: "Bryan Forbes - The Stepford Wives"
+title: "The Stepford Wives - Bryan Forbes"
 creator: "Bryan Forbes"
 work: "The Stepford Wives"
 filedBy: work

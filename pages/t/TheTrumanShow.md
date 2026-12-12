@@ -5,7 +5,7 @@ permalink: peter-weir/index.html
 tags:
 - T
 - film
-title: "Peter Weir - The Truman Show"
+title: "The Truman Show - Peter Weir"
 creator: "Peter Weir"
 work: "The Truman Show"
 filedBy: work

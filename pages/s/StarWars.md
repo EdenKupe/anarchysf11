@@ -5,7 +5,7 @@ permalink: george-lucas-star-wars-later-retitled-star-wars-episode-iv-a-new-hope
 tags:
 - S
 - film
-title: "George Lucas - Star  Wars (later retitled Star Wars: Episode IV – A New Hope)"
+title: "Star Wars (later retitled Star Wars: Episode IV – A New Hope) - George Lucas"
 creator: "George Lucas"
 work: "Star Wars (later retitled Star Wars: Episode IV – A New Hope)"
 filedBy: work

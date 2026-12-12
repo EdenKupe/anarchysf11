@@ -5,7 +5,7 @@ permalink: james-mcteigue/index.html
 tags:
 - V
 - film
-title: "James McTeigue - V for Vendetta"
+title: "V for Vendetta - James McTeigue"
 creator: "James McTeigue"
 work: "V for Vendetta"
 filedBy: work

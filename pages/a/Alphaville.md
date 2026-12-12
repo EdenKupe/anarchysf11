@@ -5,7 +5,7 @@ permalink: jean-luc-godard/index.html
 tags:
 - A
 - film
-title: "Jean-Luc Godard - Alphaville"
+title: "Alphaville - Jean-Luc Godard"
 creator: "Jean-Luc Godard"
 work: "Alphaville"
 filedBy: work

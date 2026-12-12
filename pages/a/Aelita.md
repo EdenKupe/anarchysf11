@@ -5,7 +5,7 @@ permalink: yakov-protazanov/index.html
 tags:
 - A
 - film
-title: "Yakov Protazanov - Aelita"
+title: "Aelita - Yakov Protazanov"
 creator: "Yakov Protazanov"
 work: "Aelita"
 filedBy: work

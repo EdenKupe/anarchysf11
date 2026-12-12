@@ -5,7 +5,7 @@ permalink: justin-lin/index.html
 tags:
 - S
 - film
-title: "Justin Lin - Star Trek Beyond"
+title: "Star Trek Beyond - Justin Lin"
 creator: "Justin Lin"
 work: "Star Trek Beyond"
 filedBy: work

@@ -5,8 +5,7 @@ permalink: chris-mccawley-jim-morrison-jim-munroe-and-tate-young/index.html
 tags:
 - G
 - film
-title: "Chris McCawley, Jim Morrison, Jim Munroe, and Tate Young - Ghosts with Shit
-  Jobs"
+title: "Ghosts with Shit Jobs - Chris McCawley, Jim Morrison, Jim Munroe, and Tate Young"
 creator: "Chris McCawley, Jim Morrison, Jim Munroe, and Tate Young"
 work: "Ghosts with Shit Jobs"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: david-wiener-grant-morrison-and-brian-taylor/index.html
 tags:
 - B
 - TV
-title: "David Wiener, Grant Morrison, and Brian Taylor - Brave New World"
+title: "Brave New World - David Wiener, Grant Morrison, and Brian Taylor"
 creator: "David Wiener, Grant Morrison, and Brian Taylor"
 work: "Brave New World"
 filedBy: work

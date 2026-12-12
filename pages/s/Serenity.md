@@ -5,7 +5,7 @@ permalink: joss-whedon-serenity/index.html
 tags:
 - S
 - film
-title: "Joss Whedon - Serenity"
+title: "Serenity - Joss Whedon"
 creator: "Joss Whedon"
 work: "Serenity"
 filedBy: work

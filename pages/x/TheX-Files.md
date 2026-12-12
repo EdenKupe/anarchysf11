@@ -5,7 +5,7 @@ permalink: chris-carter/index.html
 tags:
 - X
 - TV
-title: "Chris Carter - The  X-Files"
+title: "The X-Files - Chris Carter"
 creator: "Chris Carter"
 work: "The X-Files"
 filedBy: work

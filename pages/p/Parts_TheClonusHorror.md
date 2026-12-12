@@ -5,7 +5,7 @@ permalink: robert-s-fiveson/index.html
 tags:
 - P
 - film
-title: "Robert S. Fiveson - Parts: The Clonus Horror"
+title: "Parts: The Clonus Horror - Robert S. Fiveson"
 creator: "Robert S. Fiveson"
 work: "Parts: The Clonus Horror"
 filedBy: work

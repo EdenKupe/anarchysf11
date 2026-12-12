@@ -5,7 +5,7 @@ permalink: francis-lawrence-the-hunger-games-mockingjay-part-1/index.html
 tags:
 - H
 - film
-title: "Francis Lawrence - The Hunger Games: Mockingjay – Part 1"
+title: "The Hunger Games: Mockingjay – Part 1 - Francis Lawrence"
 creator: "Francis Lawrence"
 work: "The Hunger Games: Mockingjay – Part 1"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: hayao-miyazaki-nausicaa-of-the-valley-of-the-wind/index.html
 tags:
 - N
 - film
-title: "Hayao Miyazaki - Nausicaä of the Valley of the Wind (風の谷のナウシカ)"
+title: "Nausicaä of the Valley of the Wind (風の谷のナウシカ) - Hayao Miyazaki"
 creator: "Hayao Miyazaki"
 work: "Nausicaä of the Valley of the Wind (風の谷のナウシカ)"
 filedBy: work

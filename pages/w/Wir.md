@@ -5,7 +5,7 @@ permalink: vojtech-jasny/index.html
 tags:
 - W
 - film
-title: "Vojtěch Jasný - Wir"
+title: "Wir - Vojtěch Jasný"
 creator: "Vojtěch Jasný"
 work: "Wir"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: gene-roddenberry-star-trek-the-next-generation/index.html
 tags:
 - S
 - TV
-title: "Gene Roddenberry - Star Trek: The Next Generation"
+title: "Star Trek: The Next Generation - Gene Roddenberry"
 creator: "Gene Roddenberry"
 work: "Star Trek: The Next Generation"
 filedBy: work

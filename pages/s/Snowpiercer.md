@@ -5,7 +5,7 @@ permalink: josh-friedman-and-graeme-manson/index.html
 tags:
 - S
 - TV
-title: "Josh Friedman and Graeme Manson - Snowpiercer"
+title: "Snowpiercer - Josh Friedman and Graeme Manson"
 creator: "Josh Friedman and Graeme Manson"
 work: "Snowpiercer"
 filedBy: work

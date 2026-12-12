@@ -5,7 +5,7 @@ permalink: j-j-abrams/index.html
 tags:
 - S
 - film
-title: "J.J. Abrams - Star Wars: Episode VII – The Force Awakens"
+title: "Star Wars: Episode VII – The Force Awakens - J.J. Abrams"
 creator: "J.J. Abrams"
 work: "Star Wars: Episode VII – The Force Awakens"
 filedBy: work

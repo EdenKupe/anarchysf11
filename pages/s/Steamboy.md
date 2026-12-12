@@ -5,7 +5,7 @@ permalink: katsuhiro-otomo-steamboy/index.html
 tags:
 - S
 - film
-title: "Katsuhiro Ōtomo - Steamboy"
+title: "Steamboy - Katsuhiro Ōtomo"
 creator: "Katsuhiro Ōtomo"
 work: "Steamboy"
 filedBy: work

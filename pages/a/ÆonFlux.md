@@ -5,7 +5,7 @@ permalink: peter-chung/index.html
 tags:
 - A
 - film
-title: "Peter Chung - Æon Flux"
+title: "Æon Flux - Peter Chung"
 creator: "Peter Chung"
 work: "Æon Flux"
 filedBy: work

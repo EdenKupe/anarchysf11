@@ -5,7 +5,7 @@ permalink: fred-m-wilcox/index.html
 tags:
 - F
 - film
-title: "Fred M. Wilcox - Forbidden Planet"
+title: "Forbidden Planet - Fred M. Wilcox"
 creator: "Fred M. Wilcox"
 work: "Forbidden Planet"
 filedBy: work

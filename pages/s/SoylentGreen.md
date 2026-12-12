@@ -5,7 +5,7 @@ permalink: richard-fleischer-soylent-green/index.html
 tags:
 - S
 - film
-title: "Richard Fleischer - Soylent Green"
+title: "Soylent Green - Richard Fleischer"
 creator: "Richard Fleischer"
 work: "Soylent Green"
 filedBy: work

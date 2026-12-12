@@ -5,7 +5,7 @@ permalink: robert-kurvitz/index.html
 tags:
 - D
 - other
-title: "Robert Kurvitz - Disco Elysium"
+title: "Disco Elysium - Robert Kurvitz"
 creator: "Robert Kurvitz"
 work: "Disco Elysium"
 filedBy: work

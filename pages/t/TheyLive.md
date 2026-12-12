@@ -5,7 +5,7 @@ permalink: john-carpenter-they-live/index.html
 tags:
 - T
 - film
-title: "John Carpenter - They Live"
+title: "They Live - John Carpenter"
 creator: "John Carpenter"
 work: "They Live"
 filedBy: work

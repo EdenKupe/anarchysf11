@@ -5,7 +5,7 @@ permalink: alex-proyas-i-robot/index.html
 tags:
 - I
 - film
-title: "Alex Proyas - I, Robot"
+title: "I, Robot - Alex Proyas"
 creator: "Alex Proyas"
 work: "I, Robot"
 filedBy: work

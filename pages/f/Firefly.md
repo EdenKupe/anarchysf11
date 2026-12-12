@@ -5,7 +5,7 @@ permalink: joss-whedon-firefly/index.html
 tags:
 - F
 - TV
-title: "Joss Whedon - Firefly"
+title: "Firefly - Joss Whedon"
 creator: "Joss Whedon"
 work: "Firefly"
 filedBy: work

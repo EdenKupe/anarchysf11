@@ -5,7 +5,7 @@ permalink: hayao-miyazaki-laputa-castle-in-the-sky/index.html
 tags:
 - L
 - film
-title: "Hayao Miyazaki - Laputa: Castle in the Sky (天空の城ラピュタ)"
+title: "Laputa: Castle in the Sky (天空の城ラピュタ) - Hayao Miyazaki"
 creator: "Hayao Miyazaki"
 work: "Laputa: Castle in the Sky (天空の城ラピュタ)"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: charles-band/index.html
 tags:
 - T
 - film
-title: "Charles Band - Trancers"
+title: "Trancers - Charles Band"
 creator: "Charles Band"
 work: "Trancers"
 filedBy: work

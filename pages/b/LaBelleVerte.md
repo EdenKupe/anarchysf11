@@ -5,7 +5,7 @@ permalink: coline-serreau/index.html
 tags:
 - B
 - film
-title: "Coline Serreau - La  Belle Verte"
+title: "La Belle Verte - Coline Serreau"
 creator: "Coline Serreau"
 work: "La Belle Verte"
 filedBy: work

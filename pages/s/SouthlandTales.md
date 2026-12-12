@@ -5,7 +5,7 @@ permalink: richard-kelly/index.html
 tags:
 - S
 - film
-title: "Richard Kelly - Southland Tales"
+title: "Southland Tales - Richard Kelly"
 creator: "Richard Kelly"
 work: "Southland Tales"
 filedBy: work

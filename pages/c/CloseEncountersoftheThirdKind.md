@@ -5,7 +5,7 @@ permalink: steven-spielberg-close-encounters-of-the-third-kind/index.html
 tags:
 - C
 - film
-title: "Steven Spielberg - Close Encounters of the Third Kind"
+title: "Close Encounters of the Third Kind - Steven Spielberg"
 creator: "Steven Spielberg"
 work: "Close Encounters of the Third Kind"
 filedBy: work

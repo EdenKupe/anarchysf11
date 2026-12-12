@@ -5,7 +5,7 @@ permalink: joseph-kosinski/index.html
 tags:
 - O
 - film
-title: "Joseph Kosinski - Oblivion"
+title: "Oblivion - Joseph Kosinski"
 creator: "Joseph Kosinski"
 work: "Oblivion"
 filedBy: work

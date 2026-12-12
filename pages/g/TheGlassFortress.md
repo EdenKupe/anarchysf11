@@ -5,7 +5,7 @@ permalink: alain-bourret/index.html
 tags:
 - G
 - film
-title: "Alain Bourret - The Glass Fortress"
+title: "The Glass Fortress - Alain Bourret"
 creator: "Alain Bourret"
 work: "The Glass Fortress"
 filedBy: work

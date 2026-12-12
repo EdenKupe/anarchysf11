@@ -5,7 +5,7 @@ permalink: colin-trevorrow/index.html
 tags:
 - J
 - film
-title: "Colin Trevorrow - Jurassic World"
+title: "Jurassic World - Colin Trevorrow"
 creator: "Colin Trevorrow"
 work: "Jurassic World"
 filedBy: work

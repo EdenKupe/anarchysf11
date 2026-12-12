@@ -5,7 +5,7 @@ permalink: walter-r-booth/index.html
 tags:
 - A
 - film
-title: "Walter R. Booth - Aerial Anarchists"
+title: "Aerial Anarchists - Walter R. Booth"
 creator: "Walter R. Booth"
 work: "Aerial Anarchists"
 filedBy: work

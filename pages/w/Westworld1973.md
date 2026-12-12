@@ -5,7 +5,7 @@ permalink: michael-crichton-westworld/index.html
 tags:
 - W
 - film
-title: "Michael Crichton - Westworld"
+title: "Westworld - Michael Crichton"
 creator: "Michael Crichton"
 work: "Westworld"
 filedBy: work

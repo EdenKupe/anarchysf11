@@ -5,7 +5,7 @@ permalink: gary-ross/index.html
 tags:
 - H
 - film
-title: "Gary Ross - The Hunger Games"
+title: "The Hunger Games - Gary Ross"
 creator: "Gary Ross"
 work: "The Hunger Games"
 filedBy: work

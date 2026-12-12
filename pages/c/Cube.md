@@ -5,7 +5,7 @@ permalink: vincenzo-natali/index.html
 tags:
 - C
 - film
-title: "Vincenzo Natali - Cube"
+title: "Cube - Vincenzo Natali"
 creator: "Vincenzo Natali"
 work: "Cube"
 filedBy: work

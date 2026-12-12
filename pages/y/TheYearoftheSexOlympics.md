@@ -5,7 +5,7 @@ permalink: michael-elliott/index.html
 tags:
 - Y
 - film
-title: "Michael Elliott - The Year of the Sex Olympics"
+title: "The Year of the Sex Olympics - Michael Elliott"
 creator: "Michael Elliott"
 work: "The Year of the Sex Olympics"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: katsuyuki-motohiro-and-naoyoshi-shiotani/index.html
 tags:
 - P
 - TV
-title: "Katsuyuki Motohiro and Naoyoshi Shiotani - Psycho-Pass"
+title: "Psycho-Pass - Katsuyuki Motohiro and Naoyoshi Shiotani"
 creator: "Katsuyuki Motohiro and Naoyoshi Shiotani"
 work: "Psycho-Pass"
 filedBy: work

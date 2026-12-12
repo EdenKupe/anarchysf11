@@ -5,8 +5,7 @@ permalink: michael-rymer-developed-by-ronald-d-moore/index.html
 tags:
 - B
 - film
-title: "Michael Rymer, developed by Ronald D. Moore - Battlestar Galactica; TV miniseries
-  and four seasons, totalling 75 episodes"
+title: "Battlestar Galactica; TV miniseries and four seasons, totalling 75 episodes - Michael Rymer, developed by Ronald D. Moore"
 creator: "Michael Rymer, developed by Ronald D. Moore"
 work: "Battlestar Galactica; TV miniseries and four seasons, totalling 75 episodes"
 filedBy: work

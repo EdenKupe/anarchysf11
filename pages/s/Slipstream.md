@@ -5,7 +5,7 @@ permalink: steven-lisberger-slipstream/index.html
 tags:
 - S
 - film
-title: "Steven Lisberger - Slipstream"
+title: "Slipstream - Steven Lisberger"
 creator: "Steven Lisberger"
 work: "Slipstream"
 filedBy: work

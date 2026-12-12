@@ -5,7 +5,7 @@ permalink: william-f-claxton/index.html
 tags:
 - N
 - film
-title: "William F. Claxton - Night of the Lepus"
+title: "Night of the Lepus - William F. Claxton"
 creator: "William F. Claxton"
 work: "Night of the Lepus"
 filedBy: work

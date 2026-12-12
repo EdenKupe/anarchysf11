@@ -5,7 +5,7 @@ permalink: shane-carruth/index.html
 tags:
 - P
 - film
-title: "Shane Carruth - Primer"
+title: "Primer - Shane Carruth"
 creator: "Shane Carruth"
 work: "Primer"
 filedBy: work

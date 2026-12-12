@@ -5,7 +5,7 @@ permalink: david-cronenberg-shivers/index.html
 tags:
 - S
 - film
-title: "David Cronenberg - Shivers"
+title: "Shivers - David Cronenberg"
 creator: "David Cronenberg"
 work: "Shivers"
 filedBy: work

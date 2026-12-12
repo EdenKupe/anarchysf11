@@ -5,7 +5,7 @@ permalink: george-a-romero-land-of-the-dead/index.html
 tags:
 - L
 - film
-title: "George A. Romero - Land  of the Dead"
+title: "Land of the Dead - George A. Romero"
 creator: "George A. Romero"
 work: "Land of the Dead"
 filedBy: work

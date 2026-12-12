@@ -5,7 +5,7 @@ permalink: nathan-juran/index.html
 tags:
 - F
 - film
-title: "Nathan Juran - First Men in the Moon"
+title: "First Men in the Moon - Nathan Juran"
 creator: "Nathan Juran"
 work: "First Men in the Moon"
 filedBy: work

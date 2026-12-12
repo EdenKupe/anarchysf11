@@ -5,7 +5,7 @@ permalink: david-cronenberg-scanners/index.html
 tags:
 - S
 - film
-title: "David Cronenberg - Scanners"
+title: "Scanners - David Cronenberg"
 creator: "David Cronenberg"
 work: "Scanners"
 filedBy: work

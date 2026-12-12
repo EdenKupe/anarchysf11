@@ -5,7 +5,7 @@ permalink: neill-blomkamp-district-9/index.html
 tags:
 - D
 - film
-title: "Neill Blomkamp - District 9"
+title: "District 9 - Neill Blomkamp"
 creator: "Neill Blomkamp"
 work: "District 9"
 filedBy: work

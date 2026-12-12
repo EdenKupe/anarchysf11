@@ -5,7 +5,7 @@ permalink: kurt-wimmer/index.html
 tags:
 - E
 - film
-title: "Kurt Wimmer - Equilibrium"
+title: "Equilibrium - Kurt Wimmer"
 creator: "Kurt Wimmer"
 work: "Equilibrium"
 filedBy: work

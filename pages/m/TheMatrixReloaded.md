@@ -5,7 +5,7 @@ permalink: the-wachowskis-the-matrix-reloaded/index.html
 tags:
 - M
 - film
-title: "the Wachowskis - The Matrix Reloaded"
+title: "The Matrix Reloaded - the Wachowskis"
 creator: "the Wachowskis"
 work: "The Matrix Reloaded"
 filedBy: work

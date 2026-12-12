@@ -5,7 +5,7 @@ permalink: john-carpenter-escape-from-l-a/index.html
 tags:
 - E
 - film
-title: "John Carpenter - Escape from L.A."
+title: "Escape from L.A. - John Carpenter"
 creator: "John Carpenter"
 work: "Escape from L.A."
 filedBy: work

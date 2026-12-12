@@ -5,7 +5,7 @@ permalink: dirs-pella-kagerman-and-hugo-lilja/index.html
 tags:
 - A
 - film
-title: "dirs Pella Kågerman and Hugo Lilja - Aniara"
+title: "Aniara - dirs Pella Kågerman and Hugo Lilja"
 creator: "dirs Pella Kågerman and Hugo Lilja"
 work: "Aniara"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: lizzie-borden/index.html
 tags:
 - B
 - film
-title: "Lizzie Borden - Born in Flames"
+title: "Born in Flames - Lizzie Borden"
 creator: "Lizzie Borden"
 work: "Born in Flames"
 filedBy: work

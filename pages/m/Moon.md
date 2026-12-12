@@ -5,7 +5,7 @@ permalink: duncan-jones/index.html
 tags:
 - M
 - film
-title: "Duncan Jones - Moon"
+title: "Moon - Duncan Jones"
 creator: "Duncan Jones"
 work: "Moon"
 filedBy: work

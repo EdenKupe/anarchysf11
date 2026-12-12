@@ -5,7 +5,7 @@ permalink: john-sayles/index.html
 tags:
 - B
 - film
-title: "John Sayles - The Brother from Another Planet"
+title: "The Brother from Another Planet - John Sayles"
 creator: "John Sayles"
 work: "The Brother from Another Planet"
 filedBy: work

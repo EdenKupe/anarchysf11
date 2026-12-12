@@ -5,7 +5,7 @@ permalink: gareth-edwards/index.html
 tags:
 - R
 - film
-title: "Gareth Edwards - Rogue One:     A Star Wars Story"
+title: "Rogue One: A Star Wars Story - Gareth Edwards"
 creator: "Gareth Edwards"
 work: "Rogue One: A Star Wars Story"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: jonathan-frakes/index.html
 tags:
 - S
 - film
-title: "Jonathan Frakes - Star Trek: First Contact"
+title: "Star Trek: First Contact - Jonathan Frakes"
 creator: "Jonathan Frakes"
 work: "Star Trek: First Contact"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: christopher-nolan-the-dark-knight/index.html
 tags:
 - D
 - film
-title: "Christopher Nolan - The Dark Knight"
+title: "The Dark Knight - Christopher Nolan"
 creator: "Christopher Nolan"
 work: "The Dark Knight"
 filedBy: work

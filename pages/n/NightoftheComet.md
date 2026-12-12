@@ -5,7 +5,7 @@ permalink: thom-eberhardt/index.html
 tags:
 - N
 - film
-title: "Thom Eberhardt - Night of the Comet"
+title: "Night of the Comet - Thom Eberhardt"
 creator: "Thom Eberhardt"
 work: "Night of the Comet"
 filedBy: work

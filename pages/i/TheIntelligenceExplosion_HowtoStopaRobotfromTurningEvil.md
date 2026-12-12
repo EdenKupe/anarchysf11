@@ -5,8 +5,7 @@ permalink: dan-susman/index.html
 tags:
 - I
 - film
-title: "Dan Susman - The Intelligence Explosion: How to Stop a Robot from Turning
-  Evil"
+title: "The Intelligence Explosion: How to Stop a Robot from Turning Evil - Dan Susman"
 creator: "Dan Susman"
 work: "The Intelligence Explosion: How to Stop a Robot from Turning Evil"
 filedBy: work

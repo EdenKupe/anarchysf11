@@ -5,7 +5,7 @@ permalink: michael-radford/index.html
 tags:
 - N
 - film
-title: "Michael Radford - Nineteen Eighty-Four"
+title: "Nineteen Eighty-Four - Michael Radford"
 creator: "Michael Radford"
 work: "Nineteen Eighty-Four"
 filedBy: work

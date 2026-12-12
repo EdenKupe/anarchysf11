@@ -5,7 +5,7 @@ permalink: bruce-miller/index.html
 tags:
 - H
 - TV
-title: "Bruce Miller - The Handmaid's Tale (TV series)"
+title: "The Handmaid's Tale (TV series) - Bruce Miller"
 creator: "Bruce Miller"
 work: "The Handmaid's Tale (TV series)"
 filedBy: work

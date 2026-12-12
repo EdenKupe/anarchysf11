@@ -5,7 +5,7 @@ permalink: jonathan-demme/index.html
 tags:
 - M
 - film
-title: "Jonathan Demme - The Manchurian Candidate"
+title: "The Manchurian Candidate - Jonathan Demme"
 creator: "Jonathan Demme"
 work: "The Manchurian Candidate"
 filedBy: work

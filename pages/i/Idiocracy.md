@@ -5,7 +5,7 @@ permalink: mike-judge/index.html
 tags:
 - I
 - film
-title: "Mike Judge - Idiocracy"
+title: "Idiocracy - Mike Judge"
 creator: "Mike Judge"
 work: "Idiocracy"
 filedBy: work

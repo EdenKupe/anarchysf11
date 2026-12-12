@@ -5,7 +5,7 @@ permalink: koji-morimoto-shinichiro-watanabe-mahiro-maeda-peter-chung-andy-jones
 tags:
 - A
 - film
-title: "Koji Morimoto, Shinichiro Watanabe, Mahiro Maeda, Peter Chung, Andy Jones, Yoshiaki Kawajiri, and Takeshi Koike - The Animatrix"
+title: "The Animatrix - Koji Morimoto, Shinichiro Watanabe, Mahiro Maeda, Peter Chung, Andy Jones, Yoshiaki Kawajiri, and Takeshi Koike"
 creator: "Koji Morimoto, Shinichiro Watanabe, Mahiro Maeda, Peter Chung, Andy Jones, Yoshiaki Kawajiri, and Takeshi Koike"
 work: "The Animatrix"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: merian-c-cooper-and-ernest-b-schoedsack/index.html
 tags:
 - K
 - film
-title: "Merian C. Cooper and Ernest B. Schoedsack - King  Kong"
+title: "King Kong - Merian C. Cooper and Ernest B. Schoedsack"
 creator: "Merian C. Cooper and Ernest B. Schoedsack"
 work: "King Kong"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: bong-joon-ho-snowpiercer/index.html
 tags:
 - S
 - film
-title: "Bong Joon-ho - Snowpiercer"
+title: "Snowpiercer - Bong Joon-ho"
 creator: "Bong Joon-ho"
 work: "Snowpiercer"
 filedBy: work

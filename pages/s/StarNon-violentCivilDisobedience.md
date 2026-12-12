@@ -5,7 +5,7 @@ permalink: franklin-lopez/index.html
 tags:
 - S
 - film
-title: "Franklin López - Star Non-violent Civil Disobedience"
+title: "Star Non-violent Civil Disobedience - Franklin López"
 creator: "Franklin López"
 work: "Star Non-violent Civil Disobedience"
 filedBy: work

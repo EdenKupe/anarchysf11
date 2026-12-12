@@ -5,7 +5,7 @@ permalink: steven-spielberg-e-t-the-extra-terrestrial/index.html
 tags:
 - E
 - film
-title: "Steven Spielberg - E.T.: The  Extra-Terrestrial"
+title: "E.T.: The Extra-Terrestrial - Steven Spielberg"
 creator: "Steven Spielberg"
 work: "E.T.: The Extra-Terrestrial"
 filedBy: work

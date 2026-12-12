@@ -5,7 +5,7 @@ permalink: robert-wise/index.html
 tags:
 - D
 - film
-title: "Robert Wise - The Day the Earth Stood Still"
+title: "The Day the Earth Stood Still - Robert Wise"
 creator: "Robert Wise"
 work: "The Day the Earth Stood Still"
 filedBy: work

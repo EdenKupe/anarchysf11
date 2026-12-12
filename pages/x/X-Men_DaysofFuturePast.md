@@ -5,7 +5,7 @@ permalink: bryan-singer-x-men-days-of-future-past/index.html
 tags:
 - X
 - film
-title: "Bryan Singer - X-Men: Days of Future Past"
+title: "X-Men: Days of Future Past - Bryan Singer"
 creator: "Bryan Singer"
 work: "X-Men: Days of Future Past"
 filedBy: work

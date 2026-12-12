@@ -5,7 +5,7 @@ permalink: boris-sagal/index.html
 tags:
 - O
 - film
-title: "Boris Sagal - The  Omega Man"
+title: "The Omega Man - Boris Sagal"
 creator: "Boris Sagal"
 work: "The Omega Man"
 filedBy: work

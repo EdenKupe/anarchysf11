@@ -5,7 +5,7 @@ permalink: chris-marker/index.html
 tags:
 - J
 - film
-title: "Chris Marker - La Jetée"
+title: "La Jetée - Chris Marker"
 creator: "Chris Marker"
 work: "La Jetée"
 filedBy: work

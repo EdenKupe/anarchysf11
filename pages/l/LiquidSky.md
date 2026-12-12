@@ -5,7 +5,7 @@ permalink: slava-tsukerman/index.html
 tags:
 - L
 - film
-title: "Slava Tsukerman - Liquid Sky"
+title: "Liquid Sky - Slava Tsukerman"
 creator: "Slava Tsukerman"
 work: "Liquid Sky"
 filedBy: work

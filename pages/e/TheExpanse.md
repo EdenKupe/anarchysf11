@@ -5,7 +5,7 @@ permalink: mark-fergus-and-hawk-ostby/index.html
 tags:
 - E
 - TV
-title: "Mark Fergus and Hawk Ostby - The  Expanse"
+title: "The Expanse - Mark Fergus and Hawk Ostby"
 creator: "Mark Fergus and Hawk Ostby"
 work: "The Expanse"
 filedBy: work

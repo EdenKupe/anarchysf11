@@ -5,7 +5,7 @@ permalink: geoff-murphy/index.html
 tags:
 - Q
 - film
-title: "Geoff Murphy - The  Quiet Earth"
+title: "The Quiet Earth - Geoff Murphy"
 creator: "Geoff Murphy"
 work: "The Quiet Earth"
 filedBy: work

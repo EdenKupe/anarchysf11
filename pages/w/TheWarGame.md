@@ -5,7 +5,7 @@ permalink: peter-watkins-the-war-game/index.html
 tags:
 - W
 - film
-title: "Peter Watkins - The War Game"
+title: "The War Game - Peter Watkins"
 creator: "Peter Watkins"
 work: "The War Game"
 filedBy: work

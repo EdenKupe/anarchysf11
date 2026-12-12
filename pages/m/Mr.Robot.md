@@ -5,7 +5,7 @@ permalink: sam-esmail/index.html
 tags:
 - M
 - TV
-title: "Sam Esmail - Mr.  Robot"
+title: "Mr. Robot - Sam Esmail"
 creator: "Sam Esmail"
 work: "Mr. Robot"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: george-pal/index.html
 tags:
 - T
 - film
-title: "George Pal - The Time Machine"
+title: "The Time Machine - George Pal"
 creator: "George Pal"
 work: "The Time Machine"
 filedBy: work

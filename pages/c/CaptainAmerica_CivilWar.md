@@ -5,7 +5,7 @@ permalink: anthony-russo-and-joe-russo/index.html
 tags:
 - C
 - film
-title: "Anthony Russo and Joe Russo - Captain America: Civil War"
+title: "Captain America: Civil War - Anthony Russo and Joe Russo"
 creator: "Anthony Russo and Joe Russo"
 work: "Captain America: Civil War"
 filedBy: work

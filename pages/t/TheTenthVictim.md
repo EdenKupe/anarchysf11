@@ -5,7 +5,7 @@ permalink: elio-petri/index.html
 tags:
 - T
 - film
-title: "Elio Petri - The Tenth Victim (La decima vittima)"
+title: "The Tenth Victim (La decima vittima) - Elio Petri"
 creator: "Elio Petri"
 work: "The Tenth Victim (La decima vittima)"
 filedBy: work

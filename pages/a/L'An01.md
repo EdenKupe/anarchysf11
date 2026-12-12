@@ -5,7 +5,7 @@ permalink: jacques-doillon-alain-resnais-and-jean-rouch/index.html
 tags:
 - A
 - film
-title: "Jacques Doillon, Alain Resnais and Jean Rouch - L'An 01"
+title: "L'An 01 - Jacques Doillon, Alain Resnais and Jean Rouch"
 creator: "Jacques Doillon, Alain Resnais and Jean Rouch"
 work: "L'An 01"
 filedBy: work

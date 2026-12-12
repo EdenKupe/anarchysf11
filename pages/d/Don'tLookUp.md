@@ -5,7 +5,7 @@ permalink: adam-mckay/index.html
 tags:
 - D
 - film
-title: "Adam McKay - Don't Look Up"
+title: "Don't Look Up - Adam McKay"
 creator: "Adam McKay"
 work: "Don't Look Up"
 filedBy: work

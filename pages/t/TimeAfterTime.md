@@ -5,7 +5,7 @@ permalink: nicholas-meyer-time-after-time/index.html
 tags:
 - T
 - film
-title: "Nicholas Meyer - Time After Time"
+title: "Time After Time - Nicholas Meyer"
 creator: "Nicholas Meyer"
 work: "Time After Time"
 filedBy: work

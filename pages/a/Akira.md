@@ -5,7 +5,7 @@ permalink: katsuhiro-otomo-akira/index.html
 tags:
 - A
 - film
-title: "Katsuhiro Otomo - Akira"
+title: "Akira - Katsuhiro Otomo"
 creator: "Katsuhiro Otomo"
 work: "Akira"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: mike-hodges/index.html
 tags:
 - T
 - film
-title: "Mike Hodges - The Terminal Man"
+title: "The Terminal Man - Mike Hodges"
 creator: "Mike Hodges"
 work: "The Terminal Man"
 filedBy: work

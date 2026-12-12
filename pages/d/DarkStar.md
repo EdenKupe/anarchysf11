@@ -5,7 +5,7 @@ permalink: john-carpenter-dark-star/index.html
 tags:
 - D
 - film
-title: "John Carpenter - Dark Star"
+title: "Dark Star - John Carpenter"
 creator: "John Carpenter"
 work: "Dark Star"
 filedBy: work

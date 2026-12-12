@@ -5,7 +5,7 @@ permalink: richard-linklater/index.html
 tags:
 - S
 - film
-title: "Richard Linklater - A Scanner Darkly"
+title: "A Scanner Darkly - Richard Linklater"
 creator: "Richard Linklater"
 work: "A Scanner Darkly"
 filedBy: work

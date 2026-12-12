@@ -5,7 +5,7 @@ permalink: matt-groening/index.html
 tags:
 - F
 - TV
-title: "Matt Groening - Futurama"
+title: "Futurama - Matt Groening"
 creator: "Matt Groening"
 work: "Futurama"
 filedBy: work

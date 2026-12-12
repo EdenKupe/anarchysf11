@@ -5,7 +5,7 @@ permalink: michael-anderson/index.html
 tags:
 - L
 - film
-title: "Michael Anderson - Logan's Run"
+title: "Logan's Run - Michael Anderson"
 creator: "Michael Anderson"
 work: "Logan's Run"
 filedBy: work

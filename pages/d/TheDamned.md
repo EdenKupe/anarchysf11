@@ -5,7 +5,7 @@ permalink: joseph-losey/index.html
 tags:
 - D
 - film
-title: "Joseph Losey - The Damned (vt These Are the Damned)"
+title: "The Damned (vt These Are the Damned) - Joseph Losey"
 creator: "Joseph Losey"
 work: "The Damned (vt These Are the Damned)"
 filedBy: work

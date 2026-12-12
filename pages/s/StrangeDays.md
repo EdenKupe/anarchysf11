@@ -5,7 +5,7 @@ permalink: kathryn-bigelow/index.html
 tags:
 - S
 - film
-title: "Kathryn Bigelow - Strange Days"
+title: "Strange Days - Kathryn Bigelow"
 creator: "Kathryn Bigelow"
 work: "Strange Days"
 filedBy: work

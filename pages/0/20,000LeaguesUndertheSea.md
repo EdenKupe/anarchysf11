@@ -5,7 +5,7 @@ permalink: stuart-paton/index.html
 tags:
 - MISC.
 - film
-title: "Stuart Paton - 20,000 Leagues Under the Sea"
+title: "20,000 Leagues Under the Sea - Stuart Paton"
 creator: "Stuart Paton"
 work: "20,000 Leagues Under the Sea"
 filedBy: work

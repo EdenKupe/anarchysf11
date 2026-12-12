@@ -5,7 +5,7 @@ permalink: sidney-lumet/index.html
 tags:
 - F
 - film
-title: "Sidney Lumet - Fail-Safe"
+title: "Fail-Safe - Sidney Lumet"
 creator: "Sidney Lumet"
 work: "Fail-Safe"
 filedBy: work

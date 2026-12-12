@@ -5,7 +5,7 @@ permalink: guillermo-del-toro/index.html
 tags:
 - F
 - film
-title: "Guillermo del Toro - Frankenstein (2025)"
+title: "Frankenstein (2025) - Guillermo del Toro"
 creator: "Guillermo del Toro"
 work: "Frankenstein (2025)"
 filedBy: work

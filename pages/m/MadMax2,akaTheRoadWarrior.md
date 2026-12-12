@@ -5,7 +5,7 @@ permalink: george-miller-mad-max-2-aka-the-road-warrior/index.html
 tags:
 - M
 - film
-title: "George Miller - Mad Max  2, aka The Road Warrior"
+title: "Mad Max 2, aka The Road Warrior - George Miller"
 creator: "George Miller"
 work: "Mad Max 2, aka The Road Warrior"
 filedBy: work

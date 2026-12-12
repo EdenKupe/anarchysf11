@@ -5,7 +5,7 @@ permalink: russell-t-davies/index.html
 tags:
 - T
 - TV
-title: "Russell T. Davies - Torchwood"
+title: "Torchwood - Russell T. Davies"
 creator: "Russell T. Davies"
 work: "Torchwood"
 filedBy: work

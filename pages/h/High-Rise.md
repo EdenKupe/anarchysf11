@@ -5,7 +5,7 @@ permalink: ben-wheatley/index.html
 tags:
 - H
 - film
-title: "Ben Wheatley - High-Rise"
+title: "High-Rise - Ben Wheatley"
 creator: "Ben Wheatley"
 work: "High-Rise"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: robert-longo/index.html
 tags:
 - J
 - film
-title: "Robert Longo - Johnny Mnemonic"
+title: "Johnny Mnemonic - Robert Longo"
 creator: "Robert Longo"
 work: "Johnny Mnemonic"
 filedBy: work

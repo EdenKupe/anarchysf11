@@ -5,7 +5,7 @@ permalink: steven-spielberg-minority-report/index.html
 tags:
 - M
 - film
-title: "Steven Spielberg - Minority Report"
+title: "Minority Report - Steven Spielberg"
 creator: "Steven Spielberg"
 work: "Minority Report"
 filedBy: work

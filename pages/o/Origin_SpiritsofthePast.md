@@ -5,7 +5,7 @@ permalink: keiichi-sugiyama/index.html
 tags:
 - O
 - film
-title: "Keiichi Sugiyama - Origin: Spirits of the Past (銀色の髪のアギト)"
+title: "Origin: Spirits of the Past (銀色の髪のアギト) - Keiichi Sugiyama"
 creator: "Keiichi Sugiyama"
 work: "Origin: Spirits of the Past (銀色の髪のアギト)"
 filedBy: work

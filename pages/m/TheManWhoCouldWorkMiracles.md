@@ -5,7 +5,7 @@ permalink: lothar-mendes/index.html
 tags:
 - M
 - film
-title: "Lothar Mendes - The Man Who Could Work Miracles"
+title: "The Man Who Could Work Miracles - Lothar Mendes"
 creator: "Lothar Mendes"
 work: "The Man Who Could Work Miracles"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: denis-villeneuve-blade-runner-2049/index.html
 tags:
 - B
 - film
-title: "Denis Villeneuve - Blade Runner 2049"
+title: "Blade Runner 2049 - Denis Villeneuve"
 creator: "Denis Villeneuve"
 work: "Blade Runner 2049"
 filedBy: work

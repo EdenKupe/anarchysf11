@@ -5,7 +5,7 @@ permalink: james-cameron-avatar/index.html
 tags:
 - A
 - film
-title: "James Cameron - Avatar"
+title: "Avatar - James Cameron"
 creator: "James Cameron"
 work: "Avatar"
 filedBy: work

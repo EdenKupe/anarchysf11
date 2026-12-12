@@ -5,7 +5,7 @@ permalink: erle-c-kenton/index.html
 tags:
 - I
 - film
-title: "Erle C. Kenton - Island of Lost Souls"
+title: "Island of Lost Souls - Erle C. Kenton"
 creator: "Erle C. Kenton"
 work: "Island of Lost Souls"
 filedBy: work

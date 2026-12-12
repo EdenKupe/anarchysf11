@@ -5,7 +5,7 @@ permalink: david-cronenberg-existenz/index.html
 tags:
 - E
 - film
-title: "David Cronenberg - eXistenZ"
+title: "eXistenZ - David Cronenberg"
 creator: "David Cronenberg"
 work: "eXistenZ"
 filedBy: work

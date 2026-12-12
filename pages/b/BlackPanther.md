@@ -5,7 +5,7 @@ permalink: ryan-coogler/index.html
 tags:
 - B
 - film
-title: "Ryan Coogler - Black Panther"
+title: "Black Panther - Ryan Coogler"
 creator: "Ryan Coogler"
 work: "Black Panther"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: michael-campus/index.html
 tags:
 - Z
 - film
-title: "Michael Campus - Z.P.G. (aka Zero Population Growth)"
+title: "Z.P.G. (aka Zero Population Growth) - Michael Campus"
 creator: "Michael Campus"
 work: "Z.P.G. (aka Zero Population Growth)"
 filedBy: work

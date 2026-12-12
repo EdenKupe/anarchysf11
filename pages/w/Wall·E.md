@@ -5,7 +5,7 @@ permalink: andrew-stanton/index.html
 tags:
 - W
 - film
-title: "Andrew Stanton - Wall·E"
+title: "Wall·E - Andrew Stanton"
 creator: "Andrew Stanton"
 work: "Wall·E"
 filedBy: work

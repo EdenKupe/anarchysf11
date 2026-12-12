@@ -5,7 +5,7 @@ permalink: alex-cox/index.html
 tags:
 - R
 - film
-title: "Alex Cox - Repo Man"
+title: "Repo Man - Alex Cox"
 creator: "Alex Cox"
 work: "Repo Man"
 filedBy: work

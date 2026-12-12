@@ -5,7 +5,7 @@ permalink: francis-lawrence-the-hunger-games-catching-fire/index.html
 tags:
 - H
 - film
-title: "Francis Lawrence - The Hunger Games: Catching Fire"
+title: "The Hunger Games: Catching Fire - Francis Lawrence"
 creator: "Francis Lawrence"
 work: "The Hunger Games: Catching Fire"
 filedBy: work

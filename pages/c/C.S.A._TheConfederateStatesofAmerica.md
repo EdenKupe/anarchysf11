@@ -5,7 +5,7 @@ permalink: kevin-willmott/index.html
 tags:
 - C
 - film
-title: "Kevin Willmott - C.S.A.: The Confederate States of America"
+title: "C.S.A.: The Confederate States of America - Kevin Willmott"
 creator: "Kevin Willmott"
 work: "C.S.A.: The Confederate States of America"
 filedBy: work

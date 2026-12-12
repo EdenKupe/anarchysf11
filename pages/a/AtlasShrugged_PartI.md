@@ -5,7 +5,7 @@ permalink: paul-johansson/index.html
 tags:
 - A
 - film
-title: "Paul Johansson - Atlas  Shrugged: Part I"
+title: "Atlas Shrugged: Part I - Paul Johansson"
 creator: "Paul Johansson"
 work: "Atlas Shrugged: Part I"
 filedBy: work

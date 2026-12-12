@@ -5,7 +5,7 @@ permalink: w-d-richter/index.html
 tags:
 - A
 - film
-title: "W.D. Richter - The Adventures of Buckaroo Banzai Across the 8th Dimension!"
+title: "The Adventures of Buckaroo Banzai Across the 8th Dimension! - W.D. Richter"
 creator: "W.D. Richter"
 work: "The Adventures of Buckaroo Banzai Across the 8th Dimension!"
 filedBy: work

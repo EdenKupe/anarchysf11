@@ -5,7 +5,7 @@ permalink: ridley-scott-blade-runner/index.html
 tags:
 - B
 - film
-title: "Ridley Scott - Blade Runner"
+title: "Blade Runner - Ridley Scott"
 creator: "Ridley Scott"
 work: "Blade Runner"
 filedBy: work

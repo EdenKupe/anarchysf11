@@ -5,7 +5,7 @@ permalink: terry-gilliam-the-zero-theorem/index.html
 tags:
 - Z
 - film
-title: "Terry Gilliam - The Zero Theorem"
+title: "The Zero Theorem - Terry Gilliam"
 creator: "Terry Gilliam"
 work: "The Zero Theorem"
 filedBy: work

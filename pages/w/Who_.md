@@ -5,7 +5,7 @@ permalink: jack-gold/index.html
 tags:
 - W
 - film
-title: "Jack Gold - Who?; aka Roboman"
+title: "Who?; aka Roboman - Jack Gold"
 creator: "Jack Gold"
 work: "Who?; aka Roboman"
 filedBy: work

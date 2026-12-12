@@ -5,7 +5,7 @@ permalink: volker-schlondorff/index.html
 tags:
 - H
 - film
-title: "Volker Schlöndorff - The Handmaid's Tale"
+title: "The Handmaid's Tale - Volker Schlöndorff"
 creator: "Volker Schlöndorff"
 work: "The Handmaid's Tale"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: christopher-nolan-the-dark-knight-rises/index.html
 tags:
 - D
 - film
-title: "Christopher Nolan - The Dark Knight Rises"
+title: "The Dark Knight Rises - Christopher Nolan"
 creator: "Christopher Nolan"
 work: "The Dark Knight Rises"
 filedBy: work

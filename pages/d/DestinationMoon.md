@@ -5,7 +5,7 @@ permalink: irving-pichel/index.html
 tags:
 - D
 - film
-title: "Irving Pichel - Destination Moon"
+title: "Destination Moon - Irving Pichel"
 creator: "Irving Pichel"
 work: "Destination Moon"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: alex-rivera-sleep-dealer/index.html
 tags:
 - S
 - film
-title: "Alex Rivera - Sleep Dealer"
+title: "Sleep Dealer - Alex Rivera"
 creator: "Alex Rivera"
 work: "Sleep Dealer"
 filedBy: work

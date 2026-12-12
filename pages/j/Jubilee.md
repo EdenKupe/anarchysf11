@@ -5,7 +5,7 @@ permalink: derek-jarman/index.html
 tags:
 - J
 - film
-title: "Derek Jarman - Jubilee"
+title: "Jubilee - Derek Jarman"
 creator: "Derek Jarman"
 work: "Jubilee"
 filedBy: work

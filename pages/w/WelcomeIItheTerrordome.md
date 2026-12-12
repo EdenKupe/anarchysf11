@@ -5,7 +5,7 @@ permalink: ngozi-onwurah/index.html
 tags:
 - W
 - film
-title: "Ngozi Onwurah - Welcome II the Terrordome"
+title: "Welcome II the Terrordome - Ngozi Onwurah"
 creator: "Ngozi Onwurah"
 work: "Welcome II the Terrordome"
 filedBy: work

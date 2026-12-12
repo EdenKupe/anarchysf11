@@ -5,7 +5,7 @@ permalink: leonard-nimoy/index.html
 tags:
 - S
 - film
-title: "Leonard Nimoy - Star Trek IV: The Voyage Home"
+title: "Star Trek IV: The Voyage Home - Leonard Nimoy"
 creator: "Leonard Nimoy"
 work: "Star Trek IV: The Voyage Home"
 filedBy: work

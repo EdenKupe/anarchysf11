@@ -5,8 +5,7 @@ permalink: roger-corman/index.html
 tags:
 - G
 - film
-title: "Roger Corman - Gas-s-s-s,  or It Became Necessary to Destroy the World in
-  Order to Save It"
+title: "Gas-s-s-s, or It Became Necessary to Destroy the World in Order to Save It - Roger Corman"
 creator: "Roger Corman"
 work: "Gas-s-s-s, or It Became Necessary to Destroy the World in Order to Save It"
 filedBy: work

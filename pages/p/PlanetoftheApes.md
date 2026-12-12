@@ -5,7 +5,7 @@ permalink: franklin-j-schaffner/index.html
 tags:
 - P
 - film
-title: "Franklin J. Schaffner - Planet of the Apes"
+title: "Planet of the Apes - Franklin J. Schaffner"
 creator: "Franklin J. Schaffner"
 work: "Planet of the Apes"
 filedBy: work

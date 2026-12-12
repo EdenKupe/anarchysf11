@@ -5,7 +5,7 @@ permalink: r-t-thorne/index.html
 tags:
 - U
 - TV
-title: "R.T. Thorne - Utopia Falls"
+title: "Utopia Falls - R.T. Thorne"
 creator: "R.T. Thorne"
 work: "Utopia Falls"
 filedBy: work

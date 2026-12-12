@@ -5,7 +5,7 @@ permalink: andrew-niccol-gattaca/index.html
 tags:
 - G
 - film
-title: "Andrew Niccol - Gattaca"
+title: "Gattaca - Andrew Niccol"
 creator: "Andrew Niccol"
 work: "Gattaca"
 filedBy: work

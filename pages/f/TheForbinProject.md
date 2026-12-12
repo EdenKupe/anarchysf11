@@ -5,7 +5,7 @@ permalink: joseph-sargent/index.html
 tags:
 - F
 - film
-title: "Joseph Sargent - The Forbin Project; aka Colossus, The Forbin Project"
+title: "The Forbin Project; aka Colossus, The Forbin Project - Joseph Sargent"
 creator: "Joseph Sargent"
 work: "The Forbin Project; aka Colossus, The Forbin Project"
 filedBy: work

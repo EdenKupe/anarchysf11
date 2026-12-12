@@ -5,7 +5,7 @@ permalink: michael-bay/index.html
 tags:
 - A
 - film
-title: "Michael Bay - Armageddon"
+title: "Armageddon - Michael Bay"
 creator: "Michael Bay"
 work: "Armageddon"
 filedBy: work

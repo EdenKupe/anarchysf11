@@ -5,7 +5,7 @@ permalink: rupert-wyatt/index.html
 tags:
 - C
 - film
-title: "Rupert Wyatt - Captive State"
+title: "Captive State - Rupert Wyatt"
 creator: "Rupert Wyatt"
 work: "Captive State"
 filedBy: work

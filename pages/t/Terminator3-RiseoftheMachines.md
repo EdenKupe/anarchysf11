@@ -5,7 +5,7 @@ permalink: jonathan-mostow/index.html
 tags:
 - T
 - film
-title: "Jonathan Mostow - Terminator 3: Rise of the Machines"
+title: "Terminator 3: Rise of the Machines - Jonathan Mostow"
 creator: "Jonathan Mostow"
 work: "Terminator 3: Rise of the Machines"
 filedBy: work

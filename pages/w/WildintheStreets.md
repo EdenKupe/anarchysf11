@@ -5,7 +5,7 @@ permalink: barry-shear/index.html
 tags:
 - W
 - film
-title: "Barry Shear - Wild in the Streets"
+title: "Wild in the Streets - Barry Shear"
 creator: "Barry Shear"
 work: "Wild in the Streets"
 filedBy: work

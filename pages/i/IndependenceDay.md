@@ -5,7 +5,7 @@ permalink: roland-emmerich/index.html
 tags:
 - I
 - film
-title: "Roland Emmerich - Independence Day"
+title: "Independence Day - Roland Emmerich"
 creator: "Roland Emmerich"
 work: "Independence Day"
 filedBy: work

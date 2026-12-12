@@ -5,7 +5,7 @@ permalink: don-siegel/index.html
 tags:
 - I
 - film
-title: "Don Siegel - Invasion of the Body Snatchers"
+title: "Invasion of the Body Snatchers - Don Siegel"
 creator: "Don Siegel"
 work: "Invasion of the Body Snatchers"
 filedBy: work

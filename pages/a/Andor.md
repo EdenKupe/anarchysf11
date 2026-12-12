@@ -5,7 +5,7 @@ permalink: cr-tony-gilroy/index.html
 tags:
 - A
 - TV
-title: "cr. Tony Gilroy - Andor"
+title: "Andor - cr. Tony Gilroy"
 creator: "cr. Tony Gilroy"
 work: "Andor"
 filedBy: work

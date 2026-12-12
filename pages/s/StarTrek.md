@@ -5,7 +5,7 @@ permalink: gene-roddenberry-star-trek/index.html
 tags:
 - S
 - TV
-title: "Gene Roddenberry - Star  Trek"
+title: "Star Trek - Gene Roddenberry"
 creator: "Gene Roddenberry"
 work: "Star Trek"
 filedBy: work

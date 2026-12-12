@@ -5,7 +5,7 @@ permalink: jang-joon-hwan/index.html
 tags:
 - S
 - film
-title: "Jang Joon-hwan - Save the Green Planet (지구를 지켜라!)"
+title: "Save the Green Planet (지구를 지켜라!) - Jang Joon-hwan"
 creator: "Jang Joon-hwan"
 work: "Save the Green Planet (지구를 지켜라!)"
 filedBy: work

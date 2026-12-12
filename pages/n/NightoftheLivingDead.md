@@ -5,7 +5,7 @@ permalink: george-a-romero-night-of-the-living-dead/index.html
 tags:
 - N
 - film
-title: "George A. Romero - Night of the Living Dead"
+title: "Night of the Living Dead - George A. Romero"
 creator: "George A. Romero"
 work: "Night of the Living Dead"
 filedBy: work

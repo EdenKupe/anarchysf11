@@ -5,7 +5,7 @@ permalink: andrei-tarkovsky-solaris/index.html
 tags:
 - S
 - film
-title: "Andrei Tarkovsky - Solaris"
+title: "Solaris - Andrei Tarkovsky"
 creator: "Andrei Tarkovsky"
 work: "Solaris"
 filedBy: work

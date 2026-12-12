@@ -5,7 +5,7 @@ permalink: joe-cornish/index.html
 tags:
 - A
 - film
-title: "Joe Cornish - Attack the Block"
+title: "Attack the Block - Joe Cornish"
 creator: "Joe Cornish"
 work: "Attack the Block"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: ishiro-honda/index.html
 tags:
 - G
 - film
-title: "Ishirō Honda - Godzilla (ゴジラ Gojira)"
+title: "Godzilla (ゴジラ Gojira) - Ishirō Honda"
 creator: "Ishirō Honda"
 work: "Godzilla (ゴジラ Gojira)"
 filedBy: work

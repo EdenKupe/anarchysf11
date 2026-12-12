@@ -5,7 +5,7 @@ permalink: james-demonaco-the-purge-anarchy/index.html
 tags:
 - P
 - film
-title: "James DeMonaco - The Purge: Anarchy"
+title: "The Purge: Anarchy - James DeMonaco"
 creator: "James DeMonaco"
 work: "The Purge: Anarchy"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: george-lucas-star-wars-episode-ii-attack-of-the-clones/index.html
 tags:
 - S
 - film
-title: "George Lucas - Star Wars: Episode II – Attack of the Clones"
+title: "Star Wars: Episode II – Attack of the Clones - George Lucas"
 creator: "George Lucas"
 work: "Star Wars: Episode II – Attack of the Clones"
 filedBy: work

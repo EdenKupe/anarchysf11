@@ -5,7 +5,7 @@ permalink: bryan-fuller-and-alex-kurtzman/index.html
 tags:
 - S
 - TV
-title: "Bryan Fuller and Alex Kurtzman - Star Trek: Discovery"
+title: "Star Trek: Discovery - Bryan Fuller and Alex Kurtzman"
 creator: "Bryan Fuller and Alex Kurtzman"
 work: "Star Trek: Discovery"
 filedBy: work

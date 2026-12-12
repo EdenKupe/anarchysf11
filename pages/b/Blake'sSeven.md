@@ -5,7 +5,7 @@ permalink: terry-nation-blake-s-seven/index.html
 tags:
 - B
 - TV
-title: "Terry Nation - Blake's  Seven"
+title: "Blake's Seven - Terry Nation"
 creator: "Terry Nation"
 work: "Blake's Seven"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: michael-herz-and-lloyd-kaufman/index.html
 tags:
 - T
 - film
-title: "Michael Herz and Lloyd Kaufman - The Toxic Avenger"
+title: "The Toxic Avenger - Michael Herz and Lloyd Kaufman"
 creator: "Michael Herz and Lloyd Kaufman"
 work: "The Toxic Avenger"
 filedBy: work

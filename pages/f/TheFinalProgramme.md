@@ -5,7 +5,7 @@ permalink: robert-fuest/index.html
 tags:
 - F
 - film
-title: "Robert Fuest - The Final Programme; aka The Last Days of Man on Earth"
+title: "The Final Programme; aka The Last Days of Man on Earth - Robert Fuest"
 creator: "Robert Fuest"
 work: "The Final Programme; aka The Last Days of Man on Earth"
 filedBy: work

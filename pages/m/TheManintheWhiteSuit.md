@@ -5,7 +5,7 @@ permalink: alexander-mackendrick/index.html
 tags:
 - M
 - film
-title: "Alexander Mackendrick - The Man in the White Suit"
+title: "The Man in the White Suit - Alexander Mackendrick"
 creator: "Alexander Mackendrick"
 work: "The Man in the White Suit"
 filedBy: work

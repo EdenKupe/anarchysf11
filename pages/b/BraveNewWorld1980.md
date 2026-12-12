@@ -5,7 +5,7 @@ permalink: burt-brinckerhoff/index.html
 tags:
 - B
 - film
-title: "Burt Brinckerhoff - Brave New World"
+title: "Brave New World - Burt Brinckerhoff"
 creator: "Burt Brinckerhoff"
 work: "Brave New World"
 filedBy: work

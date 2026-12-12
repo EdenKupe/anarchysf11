@@ -5,7 +5,7 @@ permalink: george-miller-mad-max/index.html
 tags:
 - M
 - film
-title: "George Miller - Mad Max"
+title: "Mad Max - George Miller"
 creator: "George Miller"
 work: "Mad Max"
 filedBy: work

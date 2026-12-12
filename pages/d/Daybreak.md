@@ -5,7 +5,7 @@ permalink: stephen-tolkin/index.html
 tags:
 - D
 - film
-title: "Stephen Tolkin - Daybreak"
+title: "Daybreak - Stephen Tolkin"
 creator: "Stephen Tolkin"
 work: "Daybreak"
 filedBy: work

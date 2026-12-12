@@ -5,7 +5,7 @@ permalink: terry-gilliam-brazil/index.html
 tags:
 - B
 - film
-title: "Terry Gilliam - Brazil"
+title: "Brazil - Terry Gilliam"
 creator: "Terry Gilliam"
 work: "Brazil"
 filedBy: work

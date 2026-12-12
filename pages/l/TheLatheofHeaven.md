@@ -5,7 +5,7 @@ permalink: david-loxton-and-fred-barzyk/index.html
 tags:
 - L
 - film
-title: "David Loxton and Fred Barzyk - The Lathe of Heaven"
+title: "The Lathe of Heaven - David Loxton and Fred Barzyk"
 creator: "David Loxton and Fred Barzyk"
 work: "The Lathe of Heaven"
 filedBy: work

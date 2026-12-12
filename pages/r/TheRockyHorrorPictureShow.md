@@ -5,7 +5,7 @@ permalink: jim-sharman/index.html
 tags:
 - R
 - film
-title: "Jim Sharman - The Rocky Horror Picture Show"
+title: "The Rocky Horror Picture Show - Jim Sharman"
 creator: "Jim Sharman"
 work: "The Rocky Horror Picture Show"
 filedBy: work

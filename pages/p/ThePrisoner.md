@@ -5,7 +5,7 @@ permalink: patrick-mcgoohan/index.html
 tags:
 - P
 - TV
-title: "Patrick McGoohan - The Prisoner"
+title: "The Prisoner - Patrick McGoohan"
 creator: "Patrick McGoohan"
 work: "The Prisoner"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: rachel-talalay/index.html
 tags:
 - T
 - film
-title: "Rachel Talalay - Tank Girl"
+title: "Tank Girl - Rachel Talalay"
 creator: "Rachel Talalay"
 work: "Tank Girl"
 filedBy: work

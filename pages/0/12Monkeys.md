@@ -5,7 +5,7 @@ permalink: terry-gilliam-12-monkeys/index.html
 tags:
 - MISC.
 - film
-title: "Terry Gilliam - 12 Monkeys"
+title: "12 Monkeys - Terry Gilliam"
 creator: "Terry Gilliam"
 work: "12 Monkeys"
 filedBy: work

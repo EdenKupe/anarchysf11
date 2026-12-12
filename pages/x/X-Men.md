@@ -5,7 +5,7 @@ permalink: bryan-singer-x-men/index.html
 tags:
 - X
 - film
-title: "Bryan Singer - X-Men"
+title: "X-Men - Bryan Singer"
 creator: "Bryan Singer"
 work: "X-Men"
 filedBy: work

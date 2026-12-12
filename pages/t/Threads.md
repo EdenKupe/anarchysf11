@@ -5,7 +5,7 @@ permalink: mike-jackson/index.html
 tags:
 - T
 - film
-title: "Mike Jackson - Threads"
+title: "Threads - Mike Jackson"
 creator: "Mike Jackson"
 work: "Threads"
 filedBy: work

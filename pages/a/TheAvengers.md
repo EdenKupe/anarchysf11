@@ -5,7 +5,7 @@ permalink: joss-whedon-the-avengers/index.html
 tags:
 - A
 - film
-title: "Joss Whedon - The Avengers"
+title: "The Avengers - Joss Whedon"
 creator: "Joss Whedon"
 work: "The Avengers"
 filedBy: work

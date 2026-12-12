@@ -5,7 +5,7 @@ permalink: j-neil-schulman-alongside-night/index.html
 tags:
 - A
 - film
-title: "J. Neil Schulman - Alongside Night"
+title: "Alongside Night - J. Neil Schulman"
 creator: "J. Neil Schulman"
 work: "Alongside Night"
 filedBy: work

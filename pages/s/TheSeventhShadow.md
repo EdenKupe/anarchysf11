@@ -5,7 +5,7 @@ permalink: brian-clement/index.html
 tags:
 - S
 - film
-title: "Brian Clement - The Seventh Shadow"
+title: "The Seventh Shadow - Brian Clement"
 creator: "Brian Clement"
 work: "The Seventh Shadow"
 filedBy: work

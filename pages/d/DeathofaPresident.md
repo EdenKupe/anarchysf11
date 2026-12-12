@@ -5,7 +5,7 @@ permalink: gabriel-range/index.html
 tags:
 - D
 - film
-title: "Gabriel Range - Death of a President"
+title: "Death of a President - Gabriel Range"
 creator: "Gabriel Range"
 work: "Death of a President"
 filedBy: work

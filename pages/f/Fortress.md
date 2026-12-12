@@ -5,7 +5,7 @@ permalink: stuart-gordon-fortress/index.html
 tags:
 - F
 - film
-title: "Stuart Gordon - Fortress"
+title: "Fortress - Stuart Gordon"
 creator: "Stuart Gordon"
 work: "Fortress"
 filedBy: work

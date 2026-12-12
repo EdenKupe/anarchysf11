@@ -5,7 +5,7 @@ permalink: stanley-kubrick-2001-a-space-odyssey/index.html
 tags:
 - MISC.
 - film
-title: "Stanley Kubrick - 2001: A  Space Odyssey"
+title: "2001: A Space Odyssey - Stanley Kubrick"
 creator: "Stanley Kubrick"
 work: "2001: A Space Odyssey"
 filedBy: work

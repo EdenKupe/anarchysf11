@@ -5,7 +5,7 @@ permalink: leslie-libman-and-larry-williams/index.html
 tags:
 - B
 - film
-title: "Leslie Libman and Larry Williams - Brave New World"
+title: "Brave New World - Leslie Libman and Larry Williams"
 creator: "Leslie Libman and Larry Williams"
 work: "Brave New World"
 filedBy: work

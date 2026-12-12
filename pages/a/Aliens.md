@@ -5,7 +5,7 @@ permalink: james-cameron-aliens/index.html
 tags:
 - A
 - film
-title: "James Cameron - Aliens"
+title: "Aliens - James Cameron"
 creator: "James Cameron"
 work: "Aliens"
 filedBy: work

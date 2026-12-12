@@ -5,7 +5,7 @@ permalink: steven-soderbergh/index.html
 tags:
 - S
 - film
-title: "Steven Soderbergh - Solaris"
+title: "Solaris - Steven Soderbergh"
 creator: "Steven Soderbergh"
 work: "Solaris"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: phil-lord-and-christopher-miller/index.html
 tags:
 - L
 - film
-title: "Phil Lord and Christopher Miller - The Lego Movie"
+title: "The Lego Movie - Phil Lord and Christopher Miller"
 creator: "Phil Lord and Christopher Miller"
 work: "The Lego Movie"
 filedBy: work

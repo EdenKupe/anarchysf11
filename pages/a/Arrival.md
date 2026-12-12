@@ -5,7 +5,7 @@ permalink: denis-villeneuve-arrival/index.html
 tags:
 - A
 - film
-title: "Denis Villeneuve - Arrival"
+title: "Arrival - Denis Villeneuve"
 creator: "Denis Villeneuve"
 work: "Arrival"
 filedBy: work

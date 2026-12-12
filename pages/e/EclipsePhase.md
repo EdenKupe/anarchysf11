@@ -5,7 +5,7 @@ permalink: posthuman-studios/index.html
 tags:
 - E
 - other
-title: "Posthuman Studios - Eclipse Phase"
+title: "Eclipse Phase - Posthuman Studios"
 creator: "Posthuman Studios"
 work: "Eclipse Phase"
 filedBy: work

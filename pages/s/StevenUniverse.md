@@ -5,7 +5,7 @@ permalink: rebecca-sugar/index.html
 tags:
 - S
 - film
-title: "Rebecca Sugar - Steven Universe (TV series)"
+title: "Steven Universe (TV series) - Rebecca Sugar"
 creator: "Rebecca Sugar"
 work: "Steven Universe (TV series)"
 filedBy: work

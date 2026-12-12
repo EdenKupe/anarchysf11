@@ -5,7 +5,7 @@ permalink: j-lee-thompson/index.html
 tags:
 - C
 - film
-title: "J. Lee Thompson - Conquest of the Planet of the Apes"
+title: "Conquest of the Planet of the Apes - J. Lee Thompson"
 creator: "J. Lee Thompson"
 work: "Conquest of the Planet of the Apes"
 filedBy: work

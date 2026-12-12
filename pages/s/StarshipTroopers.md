@@ -5,7 +5,7 @@ permalink: paul-verhoeven-starship-troopers/index.html
 tags:
 - S
 - film
-title: "Paul Verhoeven - Starship Troopers"
+title: "Starship Troopers - Paul Verhoeven"
 creator: "Paul Verhoeven"
 work: "Starship Troopers"
 filedBy: work

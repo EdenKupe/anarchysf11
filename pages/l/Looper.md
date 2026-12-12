@@ -5,7 +5,7 @@ permalink: rian-johnson-looper/index.html
 tags:
 - L
 - film
-title: "Rian Johnson - Looper"
+title: "Looper - Rian Johnson"
 creator: "Rian Johnson"
 work: "Looper"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: george-miller-mad-max-fury-road/index.html
 tags:
 - M
 - film
-title: "George Miller - Mad Max: Fury Road"
+title: "Mad Max: Fury Road - George Miller"
 creator: "George Miller"
 work: "Mad Max: Fury Road"
 filedBy: work

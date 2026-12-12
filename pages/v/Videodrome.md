@@ -5,7 +5,7 @@ permalink: david-cronenberg-videodrome/index.html
 tags:
 - V
 - film
-title: "David Cronenberg - Videodrome"
+title: "Videodrome - David Cronenberg"
 creator: "David Cronenberg"
 work: "Videodrome"
 filedBy: work

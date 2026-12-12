@@ -5,7 +5,7 @@ permalink: kirsten-beyer-michael-chabon-and-akiva-goldsman/index.html
 tags:
 - S
 - TV
-title: "Kirsten Beyer, Michael Chabon and Akiva Goldsman - Star Trek: Picard"
+title: "Star Trek: Picard - Kirsten Beyer, Michael Chabon and Akiva Goldsman"
 creator: "Kirsten Beyer, Michael Chabon and Akiva Goldsman"
 work: "Star Trek: Picard"
 filedBy: work

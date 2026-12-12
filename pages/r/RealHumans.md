@@ -5,7 +5,7 @@ permalink: lars-lundstrom/index.html
 tags:
 - R
 - TV
-title: "Lars Lundström - Real Humans (Swedish original, Äkta människor)"
+title: "Real Humans (Swedish original, Äkta människor) - Lars Lundström"
 creator: "Lars Lundström"
 work: "Real Humans (Swedish original, Äkta människor)"
 filedBy: work

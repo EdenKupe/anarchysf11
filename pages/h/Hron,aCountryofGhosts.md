@@ -5,7 +5,7 @@ permalink: dani-tardif/index.html
 tags:
 - H
 - film
-title: "Dani Tardif - Hron, a Country of Ghosts"
+title: "Hron, a Country of Ghosts - Dani Tardif"
 creator: "Dani Tardif"
 work: "Hron, a Country of Ghosts"
 filedBy: work

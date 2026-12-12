@@ -5,7 +5,7 @@ permalink: alex-garland-ex-machina/index.html
 tags:
 - E
 - film
-title: "Alex Garland - Ex Machina"
+title: "Ex Machina - Alex Garland"
 creator: "Alex Garland"
 work: "Ex Machina"
 filedBy: work

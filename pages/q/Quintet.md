@@ -5,7 +5,7 @@ permalink: robert-altman/index.html
 tags:
 - Q
 - film
-title: "Robert Altman - Quintet"
+title: "Quintet - Robert Altman"
 creator: "Robert Altman"
 work: "Quintet"
 filedBy: work

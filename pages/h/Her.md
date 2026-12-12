@@ -5,7 +5,7 @@ permalink: spike-jonze/index.html
 tags:
 - H
 - film
-title: "Spike Jonze - Her"
+title: "Her - Spike Jonze"
 creator: "Spike Jonze"
 work: "Her"
 filedBy: work

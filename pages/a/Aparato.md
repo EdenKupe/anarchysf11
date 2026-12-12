@@ -5,7 +5,7 @@ permalink: ale-damiani/index.html
 tags:
 - A
 - film
-title: "Ale Damiani - Aparato"
+title: "Aparato - Ale Damiani"
 creator: "Ale Damiani"
 work: "Aparato"
 filedBy: work

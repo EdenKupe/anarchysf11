@@ -5,7 +5,7 @@ permalink: alex-proyas-dark-city/index.html
 tags:
 - D
 - film
-title: "Alex Proyas - Dark City"
+title: "Dark City - Alex Proyas"
 creator: "Alex Proyas"
 work: "Dark City"
 filedBy: work

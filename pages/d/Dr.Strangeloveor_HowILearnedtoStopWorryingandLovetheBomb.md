@@ -5,8 +5,7 @@ permalink: stanley-kubrick-dr-strangelove-or-how-i-learned-to-stop-worrying-and/
 tags:
 - D
 - film
-title: "Stanley Kubrick - Dr. Strangelove or: How I Learned to Stop Worrying and
-  Love the Bomb"
+title: "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb - Stanley Kubrick"
 creator: "Stanley Kubrick"
 work: "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: richard-fleischer-fantastic-voyage/index.html
 tags:
 - F
 - film
-title: "Richard Fleischer - Fantastic Voyage"
+title: "Fantastic Voyage - Richard Fleischer"
 creator: "Richard Fleischer"
 work: "Fantastic Voyage"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: mahiro-maeda/index.html
 tags:
 - B
 - film
-title: "Mahiro Maeda - Blue Submarine No. 6 (青の6号)"
+title: "Blue Submarine No. 6 (青の6号) - Mahiro Maeda"
 creator: "Mahiro Maeda"
 work: "Blue Submarine No. 6 (青の6号)"
 filedBy: work

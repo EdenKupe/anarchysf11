@@ -5,7 +5,7 @@ permalink: bruce-pittman/index.html
 tags:
 - H
 - film
-title: "Bruce Pittman - Harrison Bergeron"
+title: "Harrison Bergeron - Bruce Pittman"
 creator: "Bruce Pittman"
 work: "Harrison Bergeron"
 filedBy: work

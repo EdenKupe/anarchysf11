@@ -5,8 +5,7 @@ permalink: irvin-kershner/index.html
 tags:
 - S
 - film
-title: "Irvin Kershner - Star Wars: Episode V – The Empire Strikes Back (formerly
-  known as The Empire Strikes Back)"
+title: "Star Wars: Episode V – The Empire Strikes Back (formerly known as The Empire Strikes Back) - Irvin Kershner"
 creator: "Irvin Kershner"
 work: "Star Wars: Episode V – The Empire Strikes Back (formerly known as The Empire Strikes Back)"
 filedBy: work

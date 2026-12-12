@@ -5,7 +5,7 @@ permalink: tim-burton/index.html
 tags:
 - B
 - film
-title: "Tim Burton - Batman"
+title: "Batman - Tim Burton"
 creator: "Tim Burton"
 work: "Batman"
 filedBy: work

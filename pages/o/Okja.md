@@ -5,7 +5,7 @@ permalink: bong-joon-ho/index.html
 tags:
 - O
 - film
-title: "Bong Joon Ho - Okja"
+title: "Okja - Bong Joon Ho"
 creator: "Bong Joon Ho"
 work: "Okja"
 filedBy: work

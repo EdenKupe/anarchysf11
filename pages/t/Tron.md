@@ -5,7 +5,7 @@ permalink: steven-lisberger-tron/index.html
 tags:
 - T
 - film
-title: "Steven Lisberger - Tron"
+title: "Tron - Steven Lisberger"
 creator: "Steven Lisberger"
 work: "Tron"
 filedBy: work

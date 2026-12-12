@@ -5,7 +5,7 @@ permalink: haile-gerima/index.html
 tags:
 - S
 - film
-title: "Haile Gerima - Sankofa"
+title: "Sankofa - Haile Gerima"
 creator: "Haile Gerima"
 work: "Sankofa"
 filedBy: work

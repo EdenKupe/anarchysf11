@@ -5,7 +5,7 @@ permalink: ivan-dixon/index.html
 tags:
 - S
 - film
-title: "Ivan Dixon - The Spook Who Sat by the Door"
+title: "The Spook Who Sat by the Door - Ivan Dixon"
 creator: "Ivan Dixon"
 work: "The Spook Who Sat by the Door"
 filedBy: work

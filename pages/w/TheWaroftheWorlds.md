@@ -5,7 +5,7 @@ permalink: byron-haskin/index.html
 tags:
 - W
 - film
-title: "Byron Haskin - The War of the Worlds"
+title: "The War of the Worlds - Byron Haskin"
 creator: "Byron Haskin"
 work: "The War of the Worlds"
 filedBy: work

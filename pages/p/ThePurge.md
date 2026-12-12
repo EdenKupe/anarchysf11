@@ -5,7 +5,7 @@ permalink: james-demonaco-the-purge/index.html
 tags:
 - P
 - film
-title: "James DeMonaco - The  Purge"
+title: "The Purge - James DeMonaco"
 creator: "James DeMonaco"
 work: "The Purge"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: john-milius/index.html
 tags:
 - R
 - film
-title: "John Milius - Red Dawn"
+title: "Red Dawn - John Milius"
 creator: "John Milius"
 work: "Red Dawn"
 filedBy: work

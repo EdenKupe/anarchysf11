@@ -5,7 +5,7 @@ permalink: jonathan-nolan-and-lisa-joy/index.html
 tags:
 - W
 - TV
-title: "Jonathan Nolan and Lisa Joy - Westworld"
+title: "Westworld - Jonathan Nolan and Lisa Joy"
 creator: "Jonathan Nolan and Lisa Joy"
 work: "Westworld"
 filedBy: work

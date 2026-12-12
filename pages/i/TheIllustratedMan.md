@@ -5,7 +5,7 @@ permalink: jack-smight/index.html
 tags:
 - I
 - film
-title: "Jack Smight - The Illustrated Man"
+title: "The Illustrated Man - Jack Smight"
 creator: "Jack Smight"
 work: "The Illustrated Man"
 filedBy: work

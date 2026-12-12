@@ -5,7 +5,7 @@ permalink: peter-watkins-punishment-park/index.html
 tags:
 - P
 - film
-title: "Peter Watkins - Punishment Park"
+title: "Punishment Park - Peter Watkins"
 creator: "Peter Watkins"
 work: "Punishment Park"
 filedBy: work

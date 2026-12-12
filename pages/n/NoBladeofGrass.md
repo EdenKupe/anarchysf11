@@ -5,7 +5,7 @@ permalink: cornel-wilde/index.html
 tags:
 - N
 - film
-title: "Cornel Wilde - No Blade of Grass"
+title: "No Blade of Grass - Cornel Wilde"
 creator: "Cornel Wilde"
 work: "No Blade of Grass"
 filedBy: work

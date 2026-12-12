@@ -5,7 +5,7 @@ permalink: neil-burger/index.html
 tags:
 - D
 - film
-title: "Neil Burger - Divergent"
+title: "Divergent - Neil Burger"
 creator: "Neil Burger"
 work: "Divergent"
 filedBy: work

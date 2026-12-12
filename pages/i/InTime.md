@@ -5,7 +5,7 @@ permalink: andrew-niccol-in-time/index.html
 tags:
 - I
 - film
-title: "Andrew Niccol - In Time"
+title: "In Time - Andrew Niccol"
 creator: "Andrew Niccol"
 work: "In Time"
 filedBy: work

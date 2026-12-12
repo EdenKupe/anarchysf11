@@ -5,7 +5,7 @@ permalink: stanley-kubrick-a-clockwork-orange/index.html
 tags:
 - C
 - film
-title: "Stanley Kubrick - A Clockwork Orange"
+title: "A Clockwork Orange - Stanley Kubrick"
 creator: "Stanley Kubrick"
 work: "A Clockwork Orange"
 filedBy: work

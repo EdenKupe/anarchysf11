@@ -5,7 +5,7 @@ permalink: anja-kirschner/index.html
 tags:
 - P
 - film
-title: "Anja Kirschner - Polly II - Plan for a Revolution in Docklands"
+title: "Polly II - Plan for a Revolution in Docklands - Anja Kirschner"
 creator: "Anja Kirschner"
 work: "Polly II - Plan for a Revolution in Docklands"
 filedBy: work

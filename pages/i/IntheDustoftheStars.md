@@ -5,7 +5,7 @@ permalink: gottfried-kolditz/index.html
 tags:
 - I
 - film
-title: "Gottfried Kolditz - In the Dust of the Stars"
+title: "In the Dust of the Stars - Gottfried Kolditz"
 creator: "Gottfried Kolditz"
 work: "In the Dust of the Stars"
 filedBy: work

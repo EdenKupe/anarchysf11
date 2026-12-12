@@ -5,7 +5,7 @@ permalink: the-wachowskis-the-matrix-revolutions/index.html
 tags:
 - M
 - film
-title: "the Wachowskis - The Matrix Revolutions"
+title: "The Matrix Revolutions - the Wachowskis"
 creator: "the Wachowskis"
 work: "The Matrix Revolutions"
 filedBy: work

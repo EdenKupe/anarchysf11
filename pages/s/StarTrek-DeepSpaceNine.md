@@ -5,7 +5,7 @@ permalink: rick-berman-and-michael-piller/index.html
 tags:
 - S
 - TV
-title: "Rick Berman and Michael Piller - Star Trek: Deep Space Nine"
+title: "Star Trek: Deep Space Nine - Rick Berman and Michael Piller"
 creator: "Rick Berman and Michael Piller"
 work: "Star Trek: Deep Space Nine"
 filedBy: work

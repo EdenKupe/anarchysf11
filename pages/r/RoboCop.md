@@ -5,7 +5,7 @@ permalink: paul-verhoeven-robocop/index.html
 tags:
 - R
 - film
-title: "Paul Verhoeven - RoboCop"
+title: "RoboCop - Paul Verhoeven"
 creator: "Paul Verhoeven"
 work: "RoboCop"
 filedBy: work

@@ -5,7 +5,7 @@ permalink: terry-nation-survivors-tv-series/index.html
 tags:
 - S
 - film
-title: "Terry Nation - Survivors (TV series)"
+title: "Survivors (TV series) - Terry Nation"
 creator: "Terry Nation"
 work: "Survivors (TV series)"
 filedBy: work

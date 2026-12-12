@@ -5,7 +5,7 @@ permalink: ridley-scott-alien/index.html
 tags:
 - A
 - film
-title: "Ridley Scott - Alien"
+title: "Alien - Ridley Scott"
 creator: "Ridley Scott"
 work: "Alien"
 filedBy: work

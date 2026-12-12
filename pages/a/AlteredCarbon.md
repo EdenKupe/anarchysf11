@@ -5,7 +5,7 @@ permalink: laeta-kalogridis/index.html
 tags:
 - A
 - film
-title: "Laeta Kalogridis - Altered Carbon"
+title: "Altered Carbon - Laeta Kalogridis"
 creator: "Laeta Kalogridis"
 work: "Altered Carbon"
 filedBy: work

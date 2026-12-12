@@ -5,7 +5,7 @@ permalink: douglas-trumbull/index.html
 tags:
 - S
 - film
-title: "Douglas Trumbull - Silent Running"
+title: "Silent Running - Douglas Trumbull"
 creator: "Douglas Trumbull"
 work: "Silent Running"
 filedBy: work

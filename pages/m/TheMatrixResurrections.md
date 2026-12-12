@@ -5,7 +5,7 @@ permalink: lana-wachowski/index.html
 tags:
 - M
 - film
-title: "Lana Wachowski - The Matrix Resurrections"
+title: "The Matrix Resurrections - Lana Wachowski"
 creator: "Lana Wachowski"
 work: "The Matrix Resurrections"
 filedBy: work
