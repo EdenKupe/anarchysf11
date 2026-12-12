@@ -1,11 +1,11 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: various/index.html
+permalink: joel-rosenberg/index.html
 tags:
 - R
 - other
-title: "VariousJoel Rosenberg"
+title: "Joel Rosenberg"
 ---
 
 From a 1985 convention report  <a href="http://users.bestweb.net/~jamesl/TarasW1992.html"> online</a>:

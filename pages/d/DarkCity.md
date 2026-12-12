@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: alex-proyas/index.html
+permalink: alex-proyas-dark-city/index.html
 tags:
 - D
 - film

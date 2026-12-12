@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: rian-johnson/index.html
+permalink: rian-johnson-star-wars-episode-viii-the-last-jedi/index.html
 tags:
 - S
 - film

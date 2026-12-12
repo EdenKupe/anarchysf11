@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: ridley-scott/index.html
+permalink: ridley-scott-blade-runner/index.html
 tags:
 - B
 - film

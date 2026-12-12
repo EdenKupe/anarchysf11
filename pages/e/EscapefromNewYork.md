@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: john-carpenter/index.html
+permalink: john-carpenter-escape-from-new-york/index.html
 tags:
 - E
 - film

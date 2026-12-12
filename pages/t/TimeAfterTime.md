@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: nicholas-meyer/index.html
+permalink: nicholas-meyer-time-after-time/index.html
 tags:
 - T
 - film

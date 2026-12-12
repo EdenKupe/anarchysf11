@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: james-cameron/index.html
+permalink: james-cameron-aliens/index.html
 tags:
 - A
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: stanislaw-lem/index.html
+permalink: stanisaw-lem-the-star-diaries-1957-1971-solaris-1961-the-futurological/index.html
 tags:
 - L
 - book

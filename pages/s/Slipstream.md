@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: steven-lisberger/index.html
+permalink: steven-lisberger-slipstream/index.html
 tags:
 - S
 - film

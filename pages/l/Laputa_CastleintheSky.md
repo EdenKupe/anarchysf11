@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: hayao-miyazaki/index.html
+permalink: hayao-miyazaki-laputa-castle-in-the-sky/index.html
 tags:
 - L
 - film

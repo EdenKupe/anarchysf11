@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: george-miller/index.html
+permalink: george-miller-mad-max-2-aka-the-road-warrior/index.html
 tags:
 - M
 - film

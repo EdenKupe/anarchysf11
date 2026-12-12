@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: joss-whedon/index.html
+permalink: joss-whedon-firefly/index.html
 tags:
 - F
 - TV

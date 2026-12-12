@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: steven-spielberg/index.html
+permalink: steven-spielberg-close-encounters-of-the-third-kind/index.html
 tags:
 - C
 - film

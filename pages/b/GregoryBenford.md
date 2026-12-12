@@ -1,11 +1,11 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: various/index.html
+permalink: gregory-benford/index.html
 tags:
 - B
 - other
-title: "VariousGregory Benford"
+title: "Gregory Benford"
 ---
 
 In 1980 Benford said, in an interview with Charles Platt,  that

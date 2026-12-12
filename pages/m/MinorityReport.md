@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: steven-spielberg/index.html
+permalink: steven-spielberg-minority-report/index.html
 tags:
 - M
 - film

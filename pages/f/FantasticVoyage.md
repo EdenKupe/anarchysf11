@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: richard-fleischer/index.html
+permalink: richard-fleischer-fantastic-voyage/index.html
 tags:
 - F
 - film

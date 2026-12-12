@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: stanislaw-lem/index.html
+permalink: stanisaw-lem-the-star-diaries-first-published-1957-as-part-of-dzienniki/index.html
 tags:
 - L
 - book

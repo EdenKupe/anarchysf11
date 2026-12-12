@@ -18,7 +18,7 @@ There are two mains ways to contribute to the site:
 
 2) **Email**. If you're not comfortable with using GitHub (you should try, it's pretty easy!) you can email <a href="mailto:eden@heavyblogisheavy.com">Eden Kupermintz</a>. Please make sure to be as specific as possible: which entry would you like to improve, what would you like to add to it, and so on. This will help us respond quickly and accurately.
 
-<div class="glowbox">Please note that anarchySF operates under the Contributor Covenant Code of Conduct. By participating in this project you agree to abide by its terms. You can find the Code of Conduct <a href="codeofconduct.html">here</a>. All violations should be reported to <a href="mailto:eden@heavyblogisheavy.com">Eden Kupermintz</a></div>
+<div class="glowbox">Please note that anarchySF operates under the Contributor Covenant Code of Conduct. By participating in this project you agree to abide by its terms. You can find the Code of Conduct <a href="/code-of-conduct/">here</a>. All violations should be reported to <a href="mailto:eden@heavyblogisheavy.com">Eden Kupermintz</a></div>
 
 ## What Can You Do To Help?
 

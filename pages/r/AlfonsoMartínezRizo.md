@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: alfonso-martinez-rizo/index.html
+permalink: alfonso-martinez-rizo-el-amor-dentro-de-200-anos-love-in-200-years/index.html
 tags:
 - R
 - book

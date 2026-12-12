@@ -2,15 +2,15 @@
 title: "Anarchists on the Genre of Science Fiction"
 description: Quotes and references to anarchist theorists and writers writing about the genre of Science Fiction
 layout: libdoc_page.liquid
-permalink: anarchists-on-sf.html/index.html
+permalink: anarchists-on-sf/index.html
 eleventyNavigation:
     key: Anarchists on the Genre
 date: git Last Modified
 ---
 
-What follows below is a collection of quotes and references to anarchist theorists and writers writing about the genre of science fiction. It was first collected by [Ben Beck](benbeck.co.uk), the original archiver and curator of the site. Although this web page is new as of 2018, most of the content hasn't been updated for many years. It's mainly a compilation of old research notes. If you'd like to help update it or add to it, please see our [Contribution Guide](/contribute.html).
+What follows below is a collection of quotes and references to anarchist theorists and writers writing about the genre of science fiction. It was first collected by [Ben Beck](benbeck.co.uk), the original archiver and curator of the site. Although this web page is new as of 2018, most of the content hasn't been updated for many years. It's mainly a compilation of old research notes. If you'd like to help update it or add to it, please see our [Contribution Guide](/contribution-guide/).
 
-For fuller citations, see the [Bibliography](/bibliography.html).
+For fuller citations, see the [Bibliography](/bibliography/).
 
 ## Max Nettlau
 
@@ -210,7 +210,7 @@ L'anarchia √® un'utopia "reale". Proprio in questo contrasto sta la sua vitalit√
 
 "anarchist science fiction can be a most effective device for bringing the vision of freedom to concrete life. Those fans, critics, editors and writers to whom the ideal of freedom is congenial can, by each working a little harder at his or her own thing, make more room in science fiction for anarchist ideas."
 
-(_'Worlds without Government',_ 1980)
+(_'Worlds without Government',_ 1980, reprinted in _Every Day is a GOOD Day_, 2025)
 
 ## Leona
 

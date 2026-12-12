@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: richard-fleischer/index.html
+permalink: richard-fleischer-soylent-green/index.html
 tags:
 - S
 - film

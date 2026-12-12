@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: stanley-kubrick/index.html
+permalink: stanley-kubrick-dr-strangelove-or-how-i-learned-to-stop-worrying-and/index.html
 tags:
 - D
 - film

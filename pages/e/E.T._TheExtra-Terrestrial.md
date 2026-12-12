@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: steven-spielberg/index.html
+permalink: steven-spielberg-e-t-the-extra-terrestrial/index.html
 tags:
 - E
 - film

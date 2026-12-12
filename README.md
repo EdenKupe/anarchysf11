@@ -18,4 +18,4 @@ We welcome any and all contributions to the site and especially appreciate fixes
 
 ## Code of Conduct
 
-**Please note** that anarchySF operates under the Contributor Covenant Code of Conduct. By participating in this project you agree to abide by its terms. You can find the Code of Conduct <a href="codeofconduct.html">here</a>. All violations should be reported to [Eden Kupermintz](mailto:eden@heavyblogisheavy.com).
+**Please note** that anarchySF operates under the Contributor Covenant Code of Conduct. By participating in this project you agree to abide by its terms. You can find the Code of Conduct <a href="codeofconduct.md">here</a>. All violations should be reported to [Eden Kupermintz](mailto:eden@heavyblogisheavy.com).

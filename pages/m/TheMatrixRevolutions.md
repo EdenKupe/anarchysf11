@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: the-wachowskis/index.html
+permalink: the-wachowskis-the-matrix-revolutions/index.html
 tags:
 - M
 - film

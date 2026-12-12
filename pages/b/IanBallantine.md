@@ -1,11 +1,11 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: various/index.html
+permalink: ian-ballantine/index.html
 tags:
 - B
 - other
-title: "VariousIan  Ballantine"
+title: "Ian Ballantine"
 ---
 
 Founder of the SF  publishing company Ballantine Books, Ian Ballantine was the great-nephew of  anarchist Emma Goldman.

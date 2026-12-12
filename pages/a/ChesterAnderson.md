@@ -1,11 +1,11 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: various/index.html
+permalink: chester-anderson/index.html
 tags:
 - A
 - book
-title: "VariousThe Butterfly Kid"
+title: "Chester Anderson - The Butterfly Kid"
 ---
 
 Comical sf from the heart of hippiedom, in which alien 6 ft blue lobsters seek to take over the world by spiking the drinking water with a drug that causes collective hallucinations on the grand scale.

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: gene-roddenberry/index.html
+permalink: gene-roddenberry-star-trek/index.html
 tags:
 - S
 - TV

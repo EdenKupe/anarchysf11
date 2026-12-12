@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: james-demonaco/index.html
+permalink: james-demonaco-the-purge/index.html
 tags:
 - P
 - film

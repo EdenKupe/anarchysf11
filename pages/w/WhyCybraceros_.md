@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: alex-rivera/index.html
+permalink: alex-rivera-why-cybraceros/index.html
 tags:
 - W
 - film

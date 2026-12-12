@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: george-a-romero/index.html
+permalink: george-a-romero-night-of-the-living-dead/index.html
 tags:
 - N
 - film

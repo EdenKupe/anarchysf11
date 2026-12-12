@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: terry-gilliam/index.html
+permalink: terry-gilliam-12-monkeys/index.html
 tags:
 - MISC.
 - film

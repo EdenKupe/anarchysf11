@@ -1,11 +1,11 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: various/index.html
+permalink: murray-constantine/index.html
 tags:
 - C
 - other
-title: "VariousMurray Constantine (see Katherine Burdekin)"
+title: "Murray Constantine (see Katherine Burdekin)"
 ---
 
 See entry for Katherine Burdekin.

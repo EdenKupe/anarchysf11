@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: stuart-gordon/index.html
+permalink: stuart-gordon-fortress/index.html
 tags:
 - F
 - film

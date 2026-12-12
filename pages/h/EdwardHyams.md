@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: edward-hyams/index.html
+permalink: edward-hyams-the-final-agenda-1973-morrow-s-ants-1975/index.html
 tags:
 - H
 - book

@@ -1,11 +1,11 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: various/index.html
+permalink: harlan-ellison/index.html
 tags:
 - E
 - other
-title: "VariousHarlan Ellison"
+title: "Harlan Ellison"
 ---
 
 . . . "writes many short stories whose heroes have no  truck with authority of any sort, though the conventions of the genre sometimes  get in the way of the essential messages of his stories." (Moorcock 1978)

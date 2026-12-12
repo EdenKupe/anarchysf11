@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: david-cronenberg/index.html
+permalink: david-cronenberg-videodrome/index.html
 tags:
 - V
 - film

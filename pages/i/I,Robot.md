@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: alex-proyas/index.html
+permalink: alex-proyas-i-robot/index.html
 tags:
 - I
 - film

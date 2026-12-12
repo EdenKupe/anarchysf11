@@ -1,11 +1,11 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: various/index.html
+permalink: anarchy-comics/index.html
 tags:
 - A
 - other
-title: "VariousAnarchy Comics"
+title: "Anarchy Comics"
 ---
 
 Just four issues were published, but all are still entertaining. There are comic  strips with SF content in three of the four, most notably by Paul Mavrides and  Jay Kinney.

@@ -1,11 +1,11 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: various/index.html
+permalink: giovanni-rossi/index.html
 tags:
 - R
 - book
-title: "VariousUn Comune Socialista (1874-1891); Il Parana nel XX Secolo (1897, Parana
+title: "Giovanni Rossi - Un Comune Socialista (1874-1891); Il Parana nel XX Secolo (1897, Parana
   in the Twentieth Century)"
 ---
 

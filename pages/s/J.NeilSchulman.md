@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: j-neil-schulman/index.html
+permalink: j-neil-schulman-alongside-night-1979-the-rainbow-cadenza-1983-the/index.html
 tags:
 - S
 - book

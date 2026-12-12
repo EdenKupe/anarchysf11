@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: stuart-gordon/index.html
+permalink: stuart-gordon-fire-in-the-abyss/index.html
 tags:
 - G
 - book

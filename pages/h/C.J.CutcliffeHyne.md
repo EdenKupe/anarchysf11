@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: edward-hyams/index.html
+permalink: edward-hyams-the-recipe-for-diamonds/index.html
 tags:
 - H
 - book
