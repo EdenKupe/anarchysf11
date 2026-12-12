@@ -31,6 +31,7 @@ export default function(eleventyConfig) {
     // START COLLECTIONS
     eleventyConfig.addCollection("myTags", libdocFunctions.collections.myTags);
     eleventyConfig.addCollection("postsByDateDescending", libdocFunctions.collections.postsByDateDescending);
+    eleventyConfig.addCollection("entriesByLetter", libdocFunctions.collections.entriesByLetter);
     // END COLLECTIONS
 
     // START SHORTCODES

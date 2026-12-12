@@ -17,6 +17,26 @@ const icomoon =             require("../core/assets/fonts/icomoon/selection.json
 import libdocUtils          from    "./libdocUtils.js";
 import libdocConfig         from    "./libdocConfig.js";
 
+// START ANARCHYSF TAG HELPERS
+// Letter tags file an entry under A–Z; MISC. holds titles starting with a number
+const MISC_LETTER_TAG = "MISC.";
+function isLetterTag(tag) {
+    return /^[A-Z]$/.test(tag) || tag === MISC_LETTER_TAG;
+}
+function tagRank(tag) {
+    if (/^[A-Z]$/.test(tag)) return 0;
+    if (tag === MISC_LETTER_TAG) return 1;
+    return 2;
+}
+function compareTags(a, b) {
+    return tagRank(a) - tagRank(b) || a.localeCompare(b, 'en', { sensitivity: 'base' });
+}
+// Sort key: ignore leading quotes/punctuation so 'The Xipehuz' sorts under X
+function entryTitle(item) {
+    return String(item.data.title || item.page.fileSlug || '').replace(/^[^\p{L}\p{N}]+/u, '');
+}
+// END ANARCHYSF TAG HELPERS
+
 export default {
     pluginsParameters: {
         eleventyImageTransform: function() {
@@ -167,6 +187,7 @@ export default {
         }
     },
     collections: {
+        // Letter tags (A–Z, then MISC.) first, then type tags (book, film, TV…) alphabetically
         myTags: function(collectionsApi) {
             const allData = collectionsApi.getAll();
             let finalData = [];
@@ -177,7 +198,24 @@ export default {
                     })
                 }
             });
-            return finalData;
+            return finalData.sort(compareTags);
+        },
+        // Every archive entry grouped by its letter tag, each group sorted by title
+        entriesByLetter: function(collectionsApi) {
+            const groups = new Map();
+            collectionsApi.getAll().forEach(function(item) {
+                const tags = Array.isArray(item.data.tags) ? item.data.tags : [];
+                const letter = tags.find(isLetterTag);
+                if (!letter) return;
+                if (!groups.has(letter)) groups.set(letter, []);
+                groups.get(letter).push(item);
+            });
+            return [...groups.keys()].sort(compareTags).map(function(letter) {
+                const items = groups.get(letter).sort(function(a, b) {
+                    return entryTitle(a).localeCompare(entryTitle(b), 'en', { sensitivity: 'base', numeric: true });
+                });
+                return { letter: letter, items: items };
+            });
         },
         postsByDateDescending: function(collectionsApi) {
             return collectionsApi.getFilteredByTag("post").sort(function (a, b) {

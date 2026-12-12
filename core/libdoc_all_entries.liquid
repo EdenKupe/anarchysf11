@@ -1,0 +1,38 @@
+---
+layout: libdoc_page.liquid
+permalink: "tags/all/index.html"
+title: "All entries"
+description: "Every entry in the archive, filed by letter"
+allEntries: true
+date: false
+author: false
+eleventyExcludeFromCollections: true
+---
+<div class="blwidth-1 blstyle-dashed bcolor-neutral-500">
+    <nav aria-label="Jump to letter"
+        class="d-flex fw-wrap gap-2 | m-0 pl-5 pr-5 pb-5">
+        {% for group in collections.entriesByLetter %}
+            <a  href="#letter-{{ group.letter | slugify }}"
+                class="d-flex ai-center jc-center
+                    pl-2 pr-2 pt-1 pb-1
+                    fs-3 fvs-wght-600 td-none
+                    bwidth-1 bstyle-solid brad-1
+                    bc-primary-900 c-primary-500 bcolor-primary-400">{{ group.letter }}</a>
+        {% endfor %}
+    </nav>
+    {% for group in collections.entriesByLetter %}
+        <section id="letter-{{ group.letter | slugify }}" class="pl-5 pr-5 pb-5">
+            <h2 class="d-flex ai-baseline gap-3 | mt-7 mb-3 pb-2 | fvs-wght-700 fs-8 | bbwidth-1 bbstyle-dashed bcolor-neutral-500">
+                <span>{{ group.letter }}</span>
+                <span class="fs-3 fvs-wght-400 c-neutral-700">{{ group.items.size }} entries</span>
+            </h2>
+            <ul class="m-0 pl-0 ls-none">
+                {% for item in group.items %}
+                    <li class="pt-1 pb-1">
+                        <a href="{{ item.page.url }}" class="fs-4 fvs-wght-400 td-none c-neutral-900">{{ item.data.title }}</a>
+                    </li>
+                {% endfor %}
+            </ul>
+        </section>
+    {% endfor %}
+</div>

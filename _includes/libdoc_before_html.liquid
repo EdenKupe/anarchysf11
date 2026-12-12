@@ -50,6 +50,10 @@
     {%- endcapture -%}
 {%- endif -%}
 
+{%- if allEntries -%}
+    {%- assign pageDescription = description -%}
+{%- endif -%}
+
 {%- if tocEnabled == true -%}
     {%- assign tocMarkup = content | toc -%}
 {%- elsif tocEnabled != false and libdocConfig.tocEnabled -%}

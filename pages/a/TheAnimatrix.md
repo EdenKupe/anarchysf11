@@ -5,8 +5,7 @@ permalink: koji-morimoto-shinichiro-watanabe-mahiro-maeda-peter-chung-andy-jones
 tags:
 - A
 - film
-title: "\"Koji Morimoto, Shinichiro Watanabe, \t\t\tMahiro Maeda, Peter Chung, Andy
-  Jones, Yoshiaki Kawajiri, and \t\t\tTakeshi Koike - The Animatrix\""
+title: "Koji Morimoto, Shinichiro Watanabe, Mahiro Maeda, Peter Chung, Andy Jones, Yoshiaki Kawajiri, and Takeshi Koike - The Animatrix"
 ---
 
 American-Japanese anime anthology loosely based on the  <em>Matrix </em>trilogy: a compilation of nine short films, including the back story  of the original war between man and machines which led to the creation of the  Matrix. Surprisingly successful, and more interesting than the final two of the <em>Matrix</em> trilogy.
