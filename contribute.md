@@ -28,4 +28,4 @@ There are two mains ways to contribute to the site:
 
 3) **Overall website design**! We built this site using conventional web design and development norms but no developer is perfect (and we're far from it). Are there issues with responsiveness? Can you think of a better color scheme? Can something about how the site is built be improved? Let us know! CSS, HTML, JS, anything in the code that can be improved would be greatly appreciated.
 
-<div class="glowbox">Before contributing on GitHub, refer to the readme file for more information on the file structure on the site</div>
+<div class="glowbox">Before contributing on GitHub, refer to the <a href="https://github.com/EdenKupe/anarchysf11#readme">readme</a> file for more information on the file structure on the site and a template for new entries</div>
