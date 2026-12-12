@@ -6,6 +6,10 @@ tags:
 - E
 - other
 title: "Harlan Ellison"
+creator: "Harlan Ellison"
+work: ""
+filedBy: creator
+sortKey: "Ellison, Harlan"
 ---
 
 . . . "writes many short stories whose heroes have no  truck with authority of any sort, though the conventions of the genre sometimes  get in the way of the essential messages of his stories." (Moorcock 1978)

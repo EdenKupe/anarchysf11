@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Michael Bay - Armageddon"
+creator: "Michael Bay"
+work: "Armageddon"
+filedBy: work
+sortKey: "Armageddon"
 ---
 
 Drilling workers are sent by NASA to deflect  an asteroid on a collision course with Earth, their mission being to bury a  nuclear device deep enough to blow the asteroid apart.

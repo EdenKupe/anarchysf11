@@ -6,6 +6,10 @@ tags:
 - G
 - book
 title: "Alan Grant - Batman: Anarky"
+creator: "Alan Grant"
+work: "Batman: Anarky"
+filedBy: creator
+sortKey: "Grant, Alan"
 ---
 
 Lightweight comic-book, but strong on anarchist  propaganda, with a teenage protagonist.

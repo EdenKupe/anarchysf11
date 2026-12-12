@@ -6,6 +6,10 @@ tags:
 - G
 - film
 title: "Andrew Niccol - Gattaca"
+creator: "Andrew Niccol"
+work: "Gattaca"
+filedBy: work
+sortKey: "Gattaca"
 ---
 
 Wannabe astronaut swaps identities to secure a place on a  mission to Saturn, the only way he can pass the biometric screening.

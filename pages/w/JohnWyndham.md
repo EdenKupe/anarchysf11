@@ -7,6 +7,10 @@ tags:
 - book
 title: "John Wyndham - The Day of the Triffids (1951); The Kraken Wakes (1953); The
   Chrysalids (1955; vt Re-Birth"
+creator: "John Wyndham"
+work: "The Day of the Triffids (1951); The Kraken Wakes (1953); The Chrysalids (1955; vt Re-Birth"
+filedBy: creator
+sortKey: "Wyndham, John"
 ---
 
 _The Day of The Triffids_ is a well-known disaster story centring on murderous plants. In _The Kraken Wakes_ 4/5 of the world population dies from the onslaught of aliens who invade the ocean deeps. Both novels were named by D.R. in _Freedom_'s 1958 review of Maine's _The Tide Went Out_, as earlier examples of the same genre. _The Kraken Wakes_ is described on the _Freedom_ <a href="https://freedompress.org.uk/product/the-kraken-wakes-john-wyndham/">website</a> as "a brilliant novel of how humankind responds to the threat of its own extinction and, ultimately, asks what we are prepared to do in order to survive."

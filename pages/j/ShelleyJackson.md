@@ -6,6 +6,10 @@ tags:
 - J
 - book
 title: "Shelley Jackson - Half Life"
+creator: "Shelley Jackson"
+work: "Half Life"
+filedBy: creator
+sortKey: "Jackson, Shelley"
 ---
 
 Atomic bomb testing has resulted in a significant  sub-population of conjoined twins, mostly sharing a body but with two heads; the  first-person narrative is by one/two such twins. Imaginative and surreal.

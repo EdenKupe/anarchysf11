@@ -6,6 +6,10 @@ tags:
 - R
 - book
 title: "Leonard Richardson - Constellation Games"
+creator: "Leonard Richardson"
+work: "Constellation Games"
+filedBy: creator
+sortKey: "Richardson, Leonard"
 ---
 
 Super-advanced aliens, from what is evidently a post-scarcity anarchist society, make contact with a cynical game-developer, with genuinely funny consequences.

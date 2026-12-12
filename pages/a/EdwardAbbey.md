@@ -6,6 +6,10 @@ tags:
 - A
 - book
 title: "Edward Abbey - Hayduke Lives! (1990)"
+creator: "Edward Abbey"
+work: "Hayduke Lives! (1990)"
+filedBy: creator
+sortKey: "Abbey, Edward"
 ---
 
 A late sequel to Abbey's better-known _The Monkey Wrench Gang_, published posthumously. This time the eco-sabotage is focused on a gargantuan walking dragline excavator. The novel is really more western than sf.

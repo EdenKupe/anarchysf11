@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Jean-Luc Godard - Alphaville"
+creator: "Jean-Luc Godard"
+work: "Alphaville"
+filedBy: work
+sortKey: "Alphaville"
 ---
 
 French New Wave pulp sf, but shot in black  and white in a hard-boiled film noir style, with a surrealist streak. An  intergalactic secret agent goes to Alphaville, a city run by a computer busy  eradicating emotion from its occupants, defeats the computer's logic, kills its  creator, and departs with the latter's daughter. Plenty of thoughtful dialogue  along the way.

@@ -7,6 +7,10 @@ tags:
 - book
 title: "H.P. Lovecraft - 'The Call of Cthulhu' (1928); 'The Mound' (written 1929/1930,
   full text first pub. 1989)"
+creator: "H.P. Lovecraft"
+work: "'The Call of Cthulhu' (1928); 'The Mound' (written 1929/1930, full text first pub. 1989)"
+filedBy: creator
+sortKey: "Lovecraft, H.P."
 ---
 
 'The Call of Cthulhu' was mentioned by David Graeber in an endnote to his 2015 _The Utopia of Rules_.

@@ -7,6 +7,10 @@ tags:
 - book
 title: "Nalo Hopkinson - Brown Girl in the Ring (1998); Midnight Robber (2000);  The
   Salt Roads (2003)"
+creator: "Nalo Hopkinson"
+work: "Brown Girl in the Ring (1998); Midnight Robber (2000); The Salt Roads (2003)"
+filedBy: creator
+sortKey: "Hopkinson, Nalo"
 ---
 
 _Brown Girl in the Ring_ is described as Caribbean  magical realism. Fine writing, very readable, but for my taste the magic is at the  expense of the sf.

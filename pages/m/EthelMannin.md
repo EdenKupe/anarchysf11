@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Ethel Mannin - Bread and Roses. An Utopian Survey and Blue-Print"
+creator: "Ethel Mannin"
+work: "Bread and Roses. An Utopian Survey and Blue-Print"
+filedBy: creator
+sortKey: "Mannin, Ethel"
 ---
 
 Mannin was best known as a writer of popular novels, but she was also an  anarchist, and as such wrote Bread and Roses, a survey of historical  utopian writing, drawing on her contemporary world, and reflecting her own  utopian thinking. It foreshadows in some ways Marie-Louise Berneri's _Journey  Through Utopia_. Mannin's concluded:

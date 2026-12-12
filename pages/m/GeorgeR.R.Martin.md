@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "George R.R. Martin - Tuf Voyaging"
+creator: "George R.R. Martin"
+work: "Tuf Voyaging"
+filedBy: creator
+sortKey: "Martin, George R.R."
 ---
 
 Fix-up about the problem-solving exploits of an ecological engineer with his vast millennia-old starship, a relic of a long-gone galactic empire, containing a multi-species cell library and extensive facilities for cloning and genetic 

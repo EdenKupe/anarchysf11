@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Andy Weir - The Martian (2014); Artemis (2017)"
+creator: "Andy Weir"
+work: "The Martian (2014); Artemis (2017)"
+filedBy: creator
+sortKey: "Weir, Andy"
 ---
 
 _The Martian_  is a suspenseful story of an astronaut stranded on Mars, with  meticulous scientific and technical detail. Zeke Teflon recommended it highly in  his <a href="https://seesharppress.wordpress.com/2015/02/01/review-the-martian-by-andy-weir/"> review</a>, summing it up as "the best hard sci-fi novel in ages". Nick Mamatas in _The BASTARD Chronicles 2015_ commended it  as hard SF not overwhelmed by religious allegory.

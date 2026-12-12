@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "the Wachowskis - The Matrix Revolutions"
+creator: "the Wachowskis"
+work: "The Matrix Revolutions"
+filedBy: work
+sortKey: "Matrix Revolutions, The"
 ---
 
 Last of the trilogy. More of the same.

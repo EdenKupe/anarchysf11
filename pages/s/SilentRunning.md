@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Douglas Trumbull - Silent Running"
+creator: "Douglas Trumbull"
+work: "Silent Running"
+filedBy: work
+sortKey: "Silent Running"
 ---
 
 In a future where all plant life is extinct on Earth, an  astronaut/ecologist is given orders to destroy the last of Earth's greenery,  kept in a geodesic dome just outside the orbit of Saturn.

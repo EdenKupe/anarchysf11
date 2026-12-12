@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Hilaire Belloc - But Soft—We Are Observed"
+creator: "Hilaire Belloc"
+work: "But Soft—We Are Observed"
+filedBy: creator
+sortKey: "Belloc, Hilaire"
 ---
 
 This light political satire hangs on a mistaken identity /  pursuit story. By 1979 "The parliaments of the Great Powers had long ago settled  down into two sober parties, Communist on the right and Anarchist on the left,  who between them maintained the Majestic Rotation of Representative Government .  . . " (Arrowsmith edn: 57) Lady Caroline Balcombe, the Foreign Secretary, had  said in a famous statement of 1952:

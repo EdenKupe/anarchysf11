@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Curt Clark (pseud. Donald E. Westlake) - Anarchaos"
+creator: "Curt Clark (pseud. Donald E. Westlake)"
+work: "Anarchaos"
+filedBy: creator
+sortKey: "Clark, Curt (pseud. Donald E. Westlake)"
 ---
 
 Third-rate western, set on an alien planet, of which the social system had been designed by anarchists, described as followers of Bakunin, "an obscure Russian nihilist". Society, of course, has collapsed, anarchism being  "not entirely realistic". The planet appears to harbour a society in a Hobbesian state of nature. The hero describes anarchy as  "absurd", and the planet as "the longest-running planet-wide madhouse in the history of the human race." (Ace pb edn: 20).

@@ -6,6 +6,10 @@ tags:
 - J
 - book
 title: "Gwyneth Jones - White Queen (1991); '2020: I AM AN ANARCHIST' (2006)"
+creator: "Gwyneth Jones"
+work: "White Queen (1991); '2020: I AM AN ANARCHIST' (2006)"
+filedBy: creator
+sortKey: "Jones, Gwyneth"
 ---
 
 _White Queen_ is the first book in a trilogy, an  intelligent and complex account of first contact. Mark Bould's _Red Planets_ bibliography describes it as an  "Ironic green-socialist-feminist-postcolonial revision of the alien invasion  narrative." Included in <a href="https://www.redpepper.org.uk/radical-wormholes-our-favourite-science-fiction/"> Red Pepper</a>'s list of "sci-fi novels that punch holes in capitalist reality."

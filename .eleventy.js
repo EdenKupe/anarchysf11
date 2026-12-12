@@ -26,6 +26,7 @@ export default function(eleventyConfig) {
     eleventyConfig.addAsyncFilter("datePrefixText", libdocFunctions.filters.datePrefixText);
     eleventyConfig.addAsyncFilter("toc", libdocFunctions.filters.toc);
     eleventyConfig.addAsyncFilter("sanitizeJSON", libdocFunctions.filters.sanitizeJson);
+    eleventyConfig.addFilter("sortEntries", libdocFunctions.filters.sortEntries);
     // END FILTERS
 
     // START COLLECTIONS

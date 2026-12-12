@@ -6,6 +6,10 @@ tags:
 - R
 - book
 title: "Mordecai Roshwald - Level 7"
+creator: "Mordecai Roshwald"
+work: "Level 7"
+filedBy: creator
+sortKey: "Roshwald, Mordecai"
 ---
 
 Level 7 is the deepest layer  in a bomb shelter, and the novel describes the feelings of a military officer  closeted there as the world disintegrates above him in nuclear holocaust.

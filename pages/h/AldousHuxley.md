@@ -7,6 +7,10 @@ tags:
 - book
 title: "Aldous Huxley - Brave New World (1932); After Many a Summer  (1939); Ape
   and Essence (1948); Island (1962)"
+creator: "Aldous Huxley"
+work: "Brave New World (1932); After Many a Summer (1939); Ape and Essence (1948); Island (1962)"
+filedBy: creator
+sortKey: "Huxley, Aldous"
 ---
 
 Huxley has a significant place at the periphery of anarchism. Influenced to some extent by anarchist thought and experiment, he came in his turn to influence a later generation,  the libertarian counter-culture of the 1960s. Already familiar with Godwin, Tolstoy, Proudhon, and Kropotkin, for Huxley it was the Spanish Civil War which prompted a specific reappraisal of anarchism. In a response to a questionnaire circulated to British writers by the _Left Review_ in summer 1937, in which authors were asked to take sides, he responded:  "My sympathies are, of course, with the Government side, especially with the Anarchists; for Anarchism seems to me much more likely to lead to desirable social change than highly centralized, dictatorial Communism." (Huxley 1969:423). In December Huxley's response was reprinted on the front page of the British anarchist paper  _Spain and the World_ (Huxley 1937-12-10). Emma Goldman responded enthusiastically to Huxley's statement, writing to the latter in early 1938 to thank him:  "Without wishing to be pushing, I cannot refrain from assuring you that this statement of yours is an event in my life of first-rate importance: indeed, I feel that it was worth fighting for fifty years to be able to call one a comrade who is so outstanding as a creative artist and who comes from a family of libertarians." (Porter:309) Albert Meltzer records, however, that when she tried  "to rope him into activity for the Spanish Anarchists", "he ran off like a startled fawn" (Meltzer 1976: 24)  

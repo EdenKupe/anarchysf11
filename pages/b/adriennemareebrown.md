@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "adrienne maree brown - Grievers"
+creator: "adrienne maree brown"
+work: "Grievers"
+filedBy: creator
+sortKey: "brown, adrienne maree"
 ---
 
 A fine opener to the AK Press anarchist Black Dawn series. A mystery pandemic sweeps Detroit, a lone woman trying to make sense of what's happening.

@@ -10,6 +10,10 @@ title: "Poul Anderson - 'The Star Beast' (1950); 'Security Risk' (1957); 'For
   'No Truce  with Kings' (1963); Trader to the Stars (1964); The Star Fox  (1965);
   Tales of the Flying Mountains (1970); The Winter of the World (1976); The Stars
   Are Also Fire (1994)"
+creator: "Poul Anderson"
+work: "'The Star Beast' (1950); 'Security Risk' (1957); 'For the Duration' (1957); 'The Last of the Deliverers' (1958; revised version 1976); 'No Truce with Kings' (1963); Trader to the Stars (1964); The Star Fox (1965); Tales of the Flying Mountains (1970); The Winter of the World (1976); The Stars Are Also Fire (1994)"
+filedBy: creator
+sortKey: "Anderson, Poul"
 ---
 
 In 'The Star Beast' a future earth has  a social system resembling a form of anarchy, though not so described; it is  presented as typical of decadence.

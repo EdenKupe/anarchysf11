@@ -6,6 +6,10 @@ tags:
 - O
 - book
 title: "Stephen Oram - Fluence"
+creator: "Stephen Oram"
+work: "Fluence"
+filedBy: creator
+sortKey: "Oram, Stephen"
 ---
 
 A rigidly stratified society in a near-future London, in which social media determine rank.

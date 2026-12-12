@@ -6,6 +6,10 @@ tags:
 - N
 - film
 title: "Rudolph Cartier - Nineteen Eighty-Four"
+creator: "Rudolph Cartier"
+work: "Nineteen Eighty-Four"
+filedBy: work
+sortKey: "Nineteen Eighty-Four"
 ---
 
 Telerecording of the original mostly-live BBC broadcast,  still seen as a superb version, with a memorable lead from Peter Cushing as Winston Smith. The political messages come across strongly.

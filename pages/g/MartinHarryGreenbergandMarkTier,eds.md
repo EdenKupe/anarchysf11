@@ -6,6 +6,10 @@ tags:
 - G
 - book
 title: "Martin Harry Greenberg and Mark Tier, eds - Freedom!"
+creator: "Martin Harry Greenberg and Mark Tier, eds"
+work: "Freedom!"
+filedBy: creator
+sortKey: "Greenberg, Martin Harry and Mark Tier, eds"
 ---
 
 Incorporates two volumes previously published separately:  _Give Me Liberty_ (2003) and _Visions of Liberty_ (2004). The  anthologies won a Special Award from the Libertarian Futurist Society Hall of  Fame Award in 2005.

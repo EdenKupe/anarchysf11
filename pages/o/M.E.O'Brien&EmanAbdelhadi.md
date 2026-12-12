@@ -7,6 +7,10 @@ tags:
 - book
 title: "M.E. O'Brien & Eman Abdelhadi - Everything for Everyone. An Oral History
   of the New York Commune, 2052–2072"
+creator: "M.E. O'Brien & Eman Abdelhadi"
+work: "Everything for Everyone. An Oral History of the New York Commune, 2052–2072"
+filedBy: creator
+sortKey: "O'Brien, M.E. & Eman Abdelhadi"
 ---
 
 This remarkable novel is structurally unique in sf in being presented as an edited collection of oral history interviews with New Yorkers living in 2072, in which no single story predominates, but collectively the reader learns of the extraordinary societal changes that have taken place in the previous years (i.e. the fifty years since the date of publication). The response to climate change and complete economic and political collapse has been global (apart from an unreconstructed Australia), and radical in the extreme. It has taken place with extraordinary rapidity, and without any utopian consistency, so that in some instances the transition has been far from peaceful. But the world in 2072 is now essentially 'communist', in a vision which is essentially _anarcho_-communist, though the term isn't used. The vision, as well as the history, is well realised, and largely credible.

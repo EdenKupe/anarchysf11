@@ -6,6 +6,10 @@ tags:
 - N
 - film
 title: "Cornel Wilde - No Blade of Grass"
+creator: "Cornel Wilde"
+work: "No Blade of Grass"
+filedBy: work
+sortKey: "No Blade of Grass"
 ---
 
 A global blight on grasses and cereals leads to social breakdown,  and a small band fights its way to precarious safety in the north of  England. Based on John Christopher's _The Death of Grass_.  

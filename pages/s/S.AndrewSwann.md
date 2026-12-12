@@ -7,6 +7,10 @@ tags:
 - book
 title: "S. Andrew Swann - The Hostile  Takeover trilogy:  Profiteer (1995), Partisan
   (1995), Revolutionary (1996)"
+creator: "S. Andrew Swann"
+work: "The Hostile Takeover trilogy: Profiteer (1995), Partisan (1995), Revolutionary (1996)"
+filedBy: creator
+sortKey: "Swann, S. Andrew"
 ---
 
 Really a single long novel, the setting is  chiefly a planet named Bakunin, orbiting the star Kropotkin; the principal city  is called Godwin (with a street called Vanzetti), and the spaceport Proudhon.

@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Joss Sheldon - Individutopia (2018)"
+creator: "Joss Sheldon"
+work: "Individutopia (2018)"
+filedBy: creator
+sortKey: "Sheldon, Joss"
 ---
 
 Dystopia set in England in 2084, a reductio ad absurdum extrapolation from Thatcher's infamous "There is no such thing as society". Corporations have complete control of a country in which the only sanctioned pronouns are 'I', 'me', and 'it' - even 'we' is obsolete. London is a lost cause, but the protagonist eventually has an epiphany and escapes to South Mimms where she is slowly deprogrammed. There is an improbable happy ending.

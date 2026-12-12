@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Terry Nation - Survivors (TV series)"
+creator: "Terry Nation"
+work: "Survivors (TV series)"
+filedBy: work
+sortKey: "Survivors (TV series)"
 ---
 
 Post-apocalyptic drama centring on a group of people who  have survived an accidentally released virus that kills most of humankind: in  the UK only about 7000 people survive.

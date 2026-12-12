@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Andrei Tarkovsky - Solaris"
+creator: "Andrei Tarkovsky"
+work: "Solaris"
+filedBy: work
+sortKey: "Solaris"
 ---
 
 Soviet adaptation of Stanisław Lem's novel of  the same name; a meditative psychological drama mostly taking place  aboard a space station orbiting the planet Solaris. The scientific  mission has stalled because the three scientists of the crew have  succumbed to separate emotional crises. A psychologist travels to  the space station to evaluate the situation only to encounter the  same mysterious phenomena as the others.

@@ -6,6 +6,10 @@ tags:
 - E
 - film
 title: "John Carpenter - Escape from New York"
+creator: "John Carpenter"
+work: "Escape from New York"
+filedBy: work
+sortKey: "Escape from New York"
 ---
 
 Similar to, and better than, _Escape from L.A._, with  the penal colony being the whole island of Manhattan, and the hostage the  President himself.

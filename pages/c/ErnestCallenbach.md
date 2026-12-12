@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Ernest Callenbach - Ecotopia (1975); Ecotopia Emerging (1981)"
+creator: "Ernest Callenbach"
+work: "Ecotopia (1975); Ecotopia Emerging (1981)"
+filedBy: creator
+sortKey: "Callenbach, Ernest"
 ---
 
 <em>Ecotopia</em> drew mixed responses from anarchists. For Lessa, Takver & Alyx  it was "an environmentalist's dream come true", but for Milligan "Ecotopia is a  shoddy amalgam of Swedish social democracy, Swiss neutrality, and Yugoslav  workers' co-ops cobbled together with the authoritarianism of Blueprint for  Survival. [ . . . ] Ecotopia is a flawed vision of a flawed future." For A.B.  "This is an important book which should not be taken seriously", but is  "unconvincing on the political plane". In October 2024, writing in Graswurzelrevolution, Maurice Schuhmann concluded that "Even today, this ecofiction reads a very inspiring way." ["Auch heute liest sich diese Ökofiktion sehr inspirierend."]

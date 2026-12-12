@@ -6,6 +6,10 @@ tags:
 - I
 - film
 title: "Jack Smight - The Illustrated Man"
+creator: "Jack Smight"
+work: "The Illustrated Man"
+filedBy: work
+sortKey: "Illustrated Man, The"
 ---
 
 Ponderous adaptation of three stories from Ray Bradbury's collection of the same name.

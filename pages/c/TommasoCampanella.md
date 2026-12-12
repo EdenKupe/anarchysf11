@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Tommaso Campanella - Civitas Solis"
+creator: "Tommaso Campanella"
+work: "Civitas Solis"
+filedBy: creator
+sortKey: "Campanella, Tommaso"
 ---
 
 This classic utopia was seen straightforwardly by Max Nettlau, in his _Short History_, as authoritarian and  statist. <a href="https://theanarchistlibrary.org/library/ethel-mannin-bread-and-roses?fbclid=IwAR3pOu9LfYzQZJmMe_vW_AklJFThPZy29ZoVk2ervsvzhFvBqogyz0LTe7I">Ethel Mannin</a>, too, cut straight to the chase, declaring that it is in the "Platonic Fascist tradition". Gustave Landauer's 1907 _Revolution_ has a page on Campanella and his utopia, saying that "Campanella, a terribly lonely man, embraced the world with the love that accommodates and nurtures a thinker's spirit. He found no love, however, in the life around him. He saw only violence resulting from a lack of reason in his time, and violence in the name of reason in the time to come."

@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Marie Louise Berneri - Journey through Utopia"
+creator: "Marie Louise Berneri"
+work: "Journey through Utopia"
+filedBy: creator
+sortKey: "Berneri, Marie Louise"
 ---
 
 Berneri was an Italian-born anarchist, a member of the  group centred on the newspaper <em>Freedom</em> and its stable-mates, and one of  the four editors of <em>War Commentary</em> tried in 1945 for incitement to  disaffection, but acquitted as her husband Vernon Richards was a co-defendant,  and legally she couldn't conspire with him. She died in childbirth aged just 31.

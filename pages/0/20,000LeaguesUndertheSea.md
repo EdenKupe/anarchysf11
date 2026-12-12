@@ -6,6 +6,10 @@ tags:
 - MISC.
 - film
 title: "Stuart Paton - 20,000 Leagues Under the Sea"
+creator: "Stuart Paton"
+work: "20,000 Leagues Under the Sea"
+filedBy: work
+sortKey: "20,000 Leagues Under the Sea"
 ---
 
 Respected adaptation of the Verne novel, also  incorporating elements from _The Mysterious Island_.

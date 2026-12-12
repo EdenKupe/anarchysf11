@@ -9,6 +9,10 @@ title: "Alfonso Martínez Rizo - El amor dentro de 200 años - Love in 200 Years
   not yet translated into English);  1945. El advenimiento del comunismo libertario.
   Una  vision novelesca del porvenir (1945: The Coming of Libertarian Communism. A
   Fictional Vision of Things to Come; 1933, not yet translated into English)"
+creator: "Alfonso Martínez Rizo"
+work: "El amor dentro de 200 años - Love in 200 Years (1932, not yet translated into English); 1945. El advenimiento del comunismo libertario. Una vision novelesca del porvenir (1945: The Coming of Libertarian Communism. A Fictional Vision of Things to Come; 1933, not yet translated into English)"
+filedBy: creator
+sortKey: "Martínez Rizo, Alfonso"
 ---
 
 _El amor_ is treated amply by [Mariano Martín Rodríguez](https://publish.lib.umd.edu/scifi/article/view/278/41), who says of it that it "presents a society following libertarian communist principles in a technologically advanced future. This is a consumerist society, fully democratic and sexually liberated—homosexuality is not an issue, and even one of the love interests in the novel is queer—but it is not a truly anarchist utopia", but is more by way of being a utopian novel. For Rodriguez, it remains "the best example of pro-anarchist Spanish speculative fiction".

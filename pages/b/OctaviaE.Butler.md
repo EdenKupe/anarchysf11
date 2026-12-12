@@ -10,6 +10,10 @@ title: "Octavia E. Butler - Patternmaster (1976); Mind of My Mind (1977); Kindre
   of Dawn (1987),  Adulthood Rites (1988), and Imago (1989)); Parable of the Sower
   (1994); Parable of the Talents (1999); Fledgling (2005); 'Childfinder' (2014;
   written in 1971)"
+creator: "Octavia E. Butler"
+work: "Patternmaster (1976); Mind of My Mind (1977); Kindred (1979); Wild Seed (1980); Lilith's Brood (1987–1989, aka Xenogenesis; consisting of Dawn (1987), Adulthood Rites (1988), and Imago (1989)); Parable of the Sower (1994); Parable of the Talents (1999); Fledgling (2005); 'Childfinder' (2014; written in 1971)"
+filedBy: creator
+sortKey: "Butler, Octavia E."
 ---
 
 <em>Patternmaster</em>—the last of the _Patternist_ series, by internal chronology—is one of the weakest of Butler's  novels, but is nevertheless included in Mark Bould's _Red Planets_ reading list (see bibliography), and is in Dukan's <a href="http://invisibleuniversedoc.com/wp-content/uploads/2016/01/IU_BSF_lit_2015_3000.jpg"> bibliography</a> as an early work from the first generation of Black Futurists. Lewis Call devotes half a dozen pages to the series, including a page specifically on this novel, in 'Structures of desire', his chapter in Hecker and Cleminson, eds: _Anarchism & Sexuality_. He notes that the hierarchical structure of the Pattern makes it "a tempting target for anarchist critique, which Butler deploys without naming it as such."

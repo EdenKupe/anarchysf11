@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Richard Fleischer - Soylent Green"
+creator: "Richard Fleischer"
+work: "Soylent Green"
+filedBy: work
+sortKey: "Soylent Green"
 ---
 
 In a future overpopulated New York, large numbers survive  on their rations of 'soylent green' wafers, supposedly made from plankton, but  which are revealed to be recycled human protein.

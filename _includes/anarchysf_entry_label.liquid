@@ -1,0 +1,14 @@
+{%- comment -%}
+    Listing label for an archive entry, matching how it is filed:
+    filed by creator → "Le Guin, Ursula K. — The Dispossessed"
+    filed by work    → "Close Encounters of the Third Kind — Steven Spielberg"
+    Expects `entry` (an Eleventy collection item).
+{%- endcomment -%}
+{%- assign d = entry.data -%}
+{%- if d.filedBy == "work" -%}
+    {{ d.work }}{% if d.creator != "" %} — {{ d.creator }}{% endif %}
+{%- elsif d.filedBy == "creator" -%}
+    {{ d.sortKey }}{% if d.work != "" %} — {{ d.work }}{% endif %}
+{%- else -%}
+    {{ d.eleventyNavigation.key | default: d.title | default: entry.page.inputPath }}
+{%- endif -%}

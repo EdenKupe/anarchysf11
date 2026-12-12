@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Holley Cantine - 'Double, Double, Toil and Trouble'"
+creator: "Holley Cantine"
+work: "'Double, Double, Toil and Trouble'"
+filedBy: creator
+sortKey: "Cantine, Holley"
 ---
 
 Holley Cantine was an anarchist activist, and editor of <em>Retort</em> magazine from 1942 to 1951. Later, as well as translating the Russian 

@@ -6,6 +6,10 @@ tags:
 - N
 - book
 title: "Claire North (pseud. of Catherine Webb) - 84K"
+creator: "Claire North (pseud. of Catherine Webb)"
+work: "84K"
+filedBy: creator
+sortKey: "North, Claire (pseud. of Catherine Webb)"
 ---
 
 Notable dystopian tale set in a future hyper-neoliberal Britain.

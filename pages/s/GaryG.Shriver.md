@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Gary G. Shriver - Cynia: An Original Utopia"
+creator: "Gary G. Shriver"
+work: "Cynia: An Original Utopia"
+filedBy: creator
+sortKey: "Shriver, Gary G."
 ---
 
 Described as an "individualist anarchist eutopia", this was submitted as an MA thesis to the University of Wyoming. I have found it completely unobtainable, even from the University.

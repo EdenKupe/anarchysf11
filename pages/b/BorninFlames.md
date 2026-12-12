@@ -6,6 +6,10 @@ tags:
 - B
 - film
 title: "Lizzie Borden - Born in Flames"
+creator: "Lizzie Borden"
+work: "Born in Flames"
+filedBy: work
+sortKey: "Born in Flames"
 ---
 
 Strongly feminist documentary-style film,  cheaply filmed on 16 mm and video, set in a near future  social-democratic America. Two women's groups running pirate radio  stations turn to direct action after their premises are burned out. 

@@ -6,6 +6,10 @@ tags:
 - P
 - book
 title: "Andrei Platonov - Chevengur"
+creator: "Andrei Platonov"
+work: "Chevengur"
+filedBy: creator
+sortKey: "Platonov, Andrei"
 ---
 
 Unusual novel set in the early years after the Russian revolution, and featuring a single impoverished community and its utopianising efforts to implement a naïve understanding of communism.</p>

@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Walter Mosley - Blue Light"
+creator: "Walter Mosley"
+work: "Blue Light"
+filedBy: creator
+sortKey: "Mosley, Walter"
 ---
 
 A mysterious blue beam of light strikes California in  1965, and those touched by it—known as the Blues—are changed forever.

@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Rex Warner - The Wild Goose Chase (1937); The Aerodrome (1941)"
+creator: "Rex Warner"
+work: "The Wild Goose Chase (1937); The Aerodrome (1941)"
+filedBy: creator
+sortKey: "Warner, Rex"
 ---
 
 _The Aerodrome_ is a rather earnest farce concerning  a sluggish rural village and a hyperefficient neighbouring aerodrome, examining  the fascination of authoritarianism. George Woodcock found this political allegory  "ultimately more satisfying than any of Kafka's." (Woodcock 1948)

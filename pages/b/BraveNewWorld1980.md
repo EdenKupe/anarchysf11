@@ -6,6 +6,10 @@ tags:
 - B
 - film
 title: "Burt Brinckerhoff - Brave New World"
+creator: "Burt Brinckerhoff"
+work: "Brave New World"
+filedBy: work
+sortKey: "Brave New World"
 ---
 
 Made for TV adaptation of the Huxley novel. Overlong.

@@ -6,6 +6,10 @@ tags:
 - J
 - book
 title: "D.D. Johnston - Disnaeland"
+creator: "D.D. Johnston"
+work: "Disnaeland"
+filedBy: creator
+sortKey: "Johnston, D.D."
 ---
 
 Describes the first few months after the apocalypse, in which mutual aid comes to the fore among survivors, who realise in due course that the true dystopia was what went Before. While pulling no punches, the book is joyfully warm and funny, the earthiness especially brought out by the Scots-inflected dialect employed throughout.

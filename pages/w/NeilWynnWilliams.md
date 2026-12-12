@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Neil Wynn Williams - The Electric Thief"
+creator: "Neil Wynn Williams"
+work: "The Electric Thief"
+filedBy: creator
+sortKey: "Williams, Neil Wynn"
 ---
 
 Unusual anarchist plot story, in which the anarchists systematically steal electricity by means of giant capacitors, but also involving the invention of a powerful megaphone capable of addressing the whole of London, not to mention an extraordinary repurposing of the dome of St Paul's Cathedral as a giant telephone transmitter.

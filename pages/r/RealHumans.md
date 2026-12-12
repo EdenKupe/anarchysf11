@@ -6,6 +6,10 @@ tags:
 - R
 - TV
 title: "Lars Lundström - Real Humans (Swedish original, Äkta människor)"
+creator: "Lars Lundström"
+work: "Real Humans (Swedish original, Äkta människor)"
+filedBy: work
+sortKey: "Real Humans (Swedish original, Äkta människor)"
 ---
 
 Excellent TV series about the possible societal implications of humanoid robots (here called 'hubots'): rather like an extended serial episode of _Black Mirror_, with which it was roughly contemporary.

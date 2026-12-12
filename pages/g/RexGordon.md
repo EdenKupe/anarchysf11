@@ -6,6 +6,10 @@ tags:
 - G
 - book
 title: "Rex Gordon (pseud. of Stanley Bennett Hough) - Utopia 239"
+creator: "Rex Gordon (pseud. of Stanley Bennett Hough)"
+work: "Utopia 239"
+filedBy: creator
+sortKey: "Gordon, Rex (pseud. of Stanley Bennett Hough)"
 ---
 
 One of the few explicitly anarchist SF novels. The plot is stock utopian: the protagonists escape via time machine into the future, encounter utopia, and decide to stay.

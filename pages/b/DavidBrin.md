@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "David Brin - The Uplift War (1987); Insistence of Vision (2016)"
+creator: "David Brin"
+work: "The Uplift War (1987); Insistence of Vision (2016)"
+filedBy: creator
+sortKey: "Brin, David"
 ---
 
 _The Uplift War_ is intelligent space opera, third of what  <em><a href="http://www.sf-encyclopedia.com/entry/brin_david">SFE</a></em> describes  as a 'super-series'. One of Anders Monsen's <a href="http://www.andersmonsen.com/50-works-of-fiction-libertarians-should-read/"> 50 works of fiction libertarians should read</a>; Monsen says "Uplift War deals  with rights and liberties in subtle ways, and remains memorable for very  realistic sketches of interactions between species."

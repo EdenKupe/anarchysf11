@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "William Dean Howells - A Traveler from Altruria"
+creator: "William Dean Howells"
+work: "A Traveler from Altruria"
+filedBy: creator
+sortKey: "Howells, William Dean"
 ---
 
 The eponymous traveller gently mocks American society,  while refraining from describing his own Christian socialist utopian land until  the final chapter.

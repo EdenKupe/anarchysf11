@@ -6,6 +6,10 @@ tags:
 - I
 - film
 title: "Erle C. Kenton - Island of Lost Souls"
+creator: "Erle C. Kenton"
+work: "Island of Lost Souls"
+filedBy: work
+sortKey: "Island of Lost Souls"
 ---
 
 Vintage horror, based on H.G. Wells's _The Island of Dr  Moreau_, but disliked by him. Mad scientist carries out vivisection trying to  transform animals into human form. They turn on him, after he breaks the law  he'd imposed on them.

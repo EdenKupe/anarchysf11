@@ -8,6 +8,10 @@ tags:
 title: "Vernor Vinge - 'True Names' (1981); The Peace War  (1984); 'The Ungoverned'
   (1985); Marooned in Realtime (1986);  'Conquest by Default' (1988);  A Fire upon
   the Deep (1992);  A Deepness in the Sky (1999)"
+creator: "Vernor Vinge"
+work: "'True Names' (1981); The Peace War (1984); 'The Ungoverned' (1985); Marooned in Realtime (1986); 'Conquest by Default' (1988); A Fire upon the Deep (1992); A Deepness in the Sky (1999)"
+filedBy: creator
+sortKey: "Vinge, Vernor"
 ---
 
 _The Peace War_ and _Marooned in Realtime_ were  described, in a mailing to anarchysf, as an anarchist utopia. This is stretching  a point. Governments are condemned, but everyone seems to like throwing their  weight around.

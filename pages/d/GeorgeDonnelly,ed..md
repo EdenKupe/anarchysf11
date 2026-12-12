@@ -6,6 +6,10 @@ tags:
 - D
 - book
 title: "George Donnelly, ed. - Defiant, She Advanced"
+creator: "George Donnelly, ed."
+work: "Defiant, She Advanced"
+filedBy: creator
+sortKey: "Donnelly, George, ed."
 ---
 
 So-so anarcho-capitalist sf anthology. The first story is by Wendy McElroy, described here as an individualist anarchist.

@@ -6,6 +6,10 @@ tags:
 - Q
 - book
 title: "Daniel Quinn - Ishmael"
+creator: "Daniel Quinn"
+work: "Ishmael"
+filedBy: creator
+sortKey: "Quinn, Daniel"
 ---
 
 Barely science fictional, but accepted as such by SFE, the novel portrays a telepathic gorilla preaching eco-awareness to the human protagonist. The novel is referenced in the Green Anarchy Collective's 2013

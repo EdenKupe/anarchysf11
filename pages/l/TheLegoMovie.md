@@ -6,6 +6,10 @@ tags:
 - L
 - film
 title: "Phil Lord and Christopher Miller - The Lego Movie"
+creator: "Phil Lord and Christopher Miller"
+work: "The Lego Movie"
+filedBy: work
+sortKey: "Lego Movie, The"
 ---
 
 Lego minifigure winds up involved in a resistance against  a tyrannical businessman who plans to glue everything in the Lego worlds; quite  a bit of SF and comic-book type action.

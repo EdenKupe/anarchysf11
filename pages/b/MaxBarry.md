@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Max Barry - Jennifer Government"
+creator: "Max Barry"
+work: "Jennifer Government"
+filedBy: creator
+sortKey: "Barry, Max"
 ---
 
 A dystopian view of a  world entirely run by ruthless global corporations in murderous competition,  with government functions privatised and marginalised.

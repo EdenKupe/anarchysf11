@@ -7,6 +7,10 @@ tags:
 - book
 title: "Joanna Russ - 'When It Changed' (1972); The Female Man  (1975);  The Two
   of Them (1978)"
+creator: "Joanna Russ"
+work: "'When It Changed' (1972); The Female Man (1975); The Two of Them (1978)"
+filedBy: creator
+sortKey: "Russ, Joanna"
 ---
 
 Tom Moylan has a useful discussion of 'When it Changed' in his 2000 _Scraps of the Untainted Sky_, noting that "With its mixture of sharp critique and grim humor, Russ's story is a strong example of the sort of sf that can be socially and politically insightful and incite-ful even as it is an elegant fictive exposition of the learning curve that sf privileges."

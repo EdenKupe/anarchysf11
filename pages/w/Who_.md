@@ -6,6 +6,10 @@ tags:
 - W
 - film
 title: "Jack Gold - Who?; aka Roboman"
+creator: "Jack Gold"
+work: "Who?; aka Roboman"
+filedBy: work
+sortKey: "Who?; aka Roboman"
 ---
 
 Adapted from the Algis Budrys novel. An American scientist—severely injured in a  car accident—is captured by East German military, and has to have his skull  replaced in its entirety, so that he seems like a cyborg. Back in the States,  where he's needed for a crucial project, the story hinges on whether or not he  can be accepted as who he claims to be.

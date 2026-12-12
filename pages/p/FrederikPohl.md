@@ -7,6 +7,10 @@ tags:
 - book
 title: "Frederik Pohl - 'The Midas Plague' (1954);'The Tunnel Under the World'
   (1955); The Years of the City (1980)"
+creator: "Frederik Pohl"
+work: "'The Midas Plague' (1954);'The Tunnel Under the World' (1955); The Years of the City (1980)"
+filedBy: creator
+sortKey: "Pohl, Frederik"
 ---
 
 Bould's _Red Planets_ lists the two short stories as "Among the very best 1950s SF satires." Vittorio Curtoni called 'The Tunnel Under the World' a "great  masterpiece", "like a Kafkaesque nightmare transposed to our days." (Curtoni  1978)

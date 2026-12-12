@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "Rachel Talalay - Tank Girl"
+creator: "Rachel Talalay"
+work: "Tank Girl"
+filedBy: work
+sortKey: "Tank Girl"
 ---
 
 Post-apocalyptic resistance against monopolistic utility-based forces, led by the titular action hero. Strongly feminist, with a punk aesthetic, but rather silly, especially after the introduction of the mutant kangaroo people.

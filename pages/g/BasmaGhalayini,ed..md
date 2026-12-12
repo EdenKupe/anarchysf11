@@ -6,6 +6,10 @@ tags:
 - G
 - book
 title: "Basma Ghalayini, ed. - Palestine +100"
+creator: "Basma Ghalayini, ed."
+work: "Palestine +100"
+filedBy: creator
+sortKey: "Ghalayini, Basma, ed."
 ---
 
 Subtitled 'stories from a century after the Nakba', this is a collection of sf by Palestinian authors, imagining a Palestine of 2048, a hundred years after the displacement and dispossession of the Palestinian people.

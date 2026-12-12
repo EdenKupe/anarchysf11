@@ -6,6 +6,10 @@ tags:
 - P
 - film
 title: "Robert S. Fiveson - Parts: The Clonus Horror"
+creator: "Robert S. Fiveson"
+work: "Parts: The Clonus Horror"
+filedBy: work
+sortKey: "Parts: The Clonus Horror"
 ---
 
 At a secret facility where clones of politicians are being farmed for their  organs, a clone discovers the truth of his situation.

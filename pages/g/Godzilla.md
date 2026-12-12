@@ -6,6 +6,10 @@ tags:
 - G
 - film
 title: "Ishirō Honda - Godzilla (ゴジラ Gojira)"
+creator: "Ishirō Honda"
+work: "Godzilla (ゴジラ Gojira)"
+filedBy: work
+sortKey: "Godzilla (ゴジラ Gojira)"
 ---
 
 A giant fire-breathing amphibious dinosaur is aroused from  the deep by undersea nuclear testing, and wreaks havoc on land, before being  despatched with a secret weapon.

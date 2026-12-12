@@ -6,6 +6,10 @@ tags:
 - L
 - film
 title: "George A. Romero - Land  of the Dead"
+creator: "George A. Romero"
+work: "Land of the Dead"
+filedBy: work
+sortKey: "Land of the Dead"
 ---
 
 Effective zombie gore-fest, featuring a zombie attack on Pittsburgh.

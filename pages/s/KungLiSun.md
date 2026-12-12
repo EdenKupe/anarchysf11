@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Kung Li Sun - Begin the World Over"
+creator: "Kung Li Sun"
+work: "Begin the World Over"
+filedBy: creator
+sortKey: "Sun, Kung Li"
 ---
 
 Alternate history in which the revolution in Haiti is taken to the mainland US, and Charleston is seized by black and indigenous forces. Reads as YA, but not marketed as such.

@@ -6,6 +6,10 @@ tags:
 - G
 - book
 title: "Stuart Gordon - Fire in the Abyss"
+creator: "Stuart Gordon"
+work: "Fire in the Abyss"
+filedBy: creator
+sortKey: "Gordon, Stuart"
 ---
 
 Sir Humfrey Gylberte and other figures from the past are  plunged into 1990 by a US Navy experiment. 'Humf', as he becomes, eventually  throws in his lot with the lorry people, who are a sort of hippie-anarchic  travelling community. This is apparently in fulfilment of the Egyptian priestess  Tari's sense of their destiny. An earlier exchange with Humf had outlined this:

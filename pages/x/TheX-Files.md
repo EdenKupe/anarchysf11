@@ -6,6 +6,10 @@ tags:
 - X
 - TV
 title: "Chris Carter - The  X-Files"
+creator: "Chris Carter"
+work: "The X-Files"
+filedBy: work
+sortKey: "X-Files, The"
 ---
 
 Features an FBI team focusing on bizarre, inexplicable, and seemingly paranormal cases. The Fall 2017 issue of _Fifth Estate_ has a two-page article by Jason Rodgers, entitled 'The X Files: Subversive ideas & Recuperative Media'. Rodgers concludes that "The program dealt with issues that provided a set of mythological themes and useful concepts that were not subversive to hegemony, but might now be used subversively."

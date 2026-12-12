@@ -6,6 +6,10 @@ tags:
 - T
 - book
 title: "Sherri Tepper - The Gate to Women's Country"
+creator: "Sherri Tepper"
+work: "The Gate to Women's Country"
+filedBy: creator
+sortKey: "Tepper, Sherri"
 ---
 
 Included in the Think Galactic <a href="http://thinkgalactic.org/reading-lists/by-author/">reading list</a>.

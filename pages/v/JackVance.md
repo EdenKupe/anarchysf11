@@ -7,6 +7,10 @@ tags:
 - book
 title: "Jack Vance - The Dying Earth (1950); The Languages of Pao (1968, rev. 1979);
   Emphyrio (1969); Wyst: Alastor 1716 (1978)"
+creator: "Jack Vance"
+work: "The Dying Earth (1950); The Languages of Pao (1968, rev. 1979); Emphyrio (1969); Wyst: Alastor 1716 (1978)"
+filedBy: creator
+sortKey: "Vance, Jack"
 ---
 
 <a href="https://dalspace.library.dal.ca/bitstream/handle/10222/84428/BrandonHachey2024.pdf?sequence=1&isAllowed=y">Brandon Hachey</a>'s 2024 masters dissertation looks at 'Climate Crisis Defeatism and Green Anarchism in Jack Vance’s _The Dying Earth_.'

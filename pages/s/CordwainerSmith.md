@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Cordwainer Smith - Instrumentality serie"
+creator: "Cordwainer Smith"
+work: "Instrumentality serie"
+filedBy: creator
+sortKey: "Smith, Cordwainer"
 ---
 
 Smith's series, most recently assembled in two volumes (_Norstrilia_, and  _The Rediscovery of Man: The Complete Short Fiction of Cordwainer Smith_), is an unfinished future history, mainly featuring 'underpeople'—humans  made from animal stock—in an unusual Chinese-influenced quasi-mythic narrative  style. The stories are variable in quality, but some are superlative sf;  nevertheless, they are basically right-wing in political orientation. Included  in the _Red Planets_ reading list.

@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "Steven Lisberger - Tron"
+creator: "Steven Lisberger"
+work: "Tron"
+filedBy: work
+sortKey: "Tron"
 ---
 
 In its day a pioneering film for its use of computer  graphics, but it's now of little more than antiquarian interest.

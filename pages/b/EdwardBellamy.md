@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Edward Bellamy - Looking Backward  2000–1887 (1888);  Equality (1897)"
+creator: "Edward Bellamy"
+work: "Looking Backward 2000–1887 (1888); Equality (1897)"
+filedBy: creator
+sortKey: "Bellamy, Edward"
 ---
 
 In Bellamy's influential utopia <em>Looking Backward</em>  the economy of the future United States is highly organized, workers being  organized in an industrial army. We learn that 

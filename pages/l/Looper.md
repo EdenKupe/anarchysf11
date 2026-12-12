@@ -6,6 +6,10 @@ tags:
 - L
 - film
 title: "Rian Johnson - Looper"
+creator: "Rian Johnson"
+work: "Looper"
+filedBy: work
+sortKey: "Looper"
 ---
 
 Time travel tale with initial promise, marred by spurious  and unnecessary telekinesis and irrelevant sentimentality.

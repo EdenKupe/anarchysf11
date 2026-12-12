@@ -6,6 +6,10 @@ tags:
 - R
 - book
 title: "Kim Stanley Robinson, ed. - Future Primitive: The New Ecotopias"
+creator: "Kim Stanley Robinson, ed."
+work: "Future Primitive: The New Ecotopias"
+filedBy: creator
+sortKey: "Robinson, Kim Stanley, ed."
 ---
 
 Anthology of 'notable short works of utopian fiction and dystopian fiction,  incorporating elements of primitivism and of eco-anarchism.' (<a href="http://en.wikipedia.org/wiki/Future_Primitive:_The_New_Ecotopias">Wikipedia</a>)

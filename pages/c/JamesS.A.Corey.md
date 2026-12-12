@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "James S.A. Corey - The Expanse"
+creator: "James S.A. Corey"
+work: "The Expanse"
+filedBy: creator
+sortKey: "Corey, James S.A."
 ---
 
 _The Expanse_ is a series of novels which was written by James S.A. Corey (the pen name of Ty Franck and Daniel Abraham) but also adapted into a TV series by the writers.

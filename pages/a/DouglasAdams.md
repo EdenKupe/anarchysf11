@@ -6,6 +6,10 @@ tags:
 - A
 - book
 title: "Douglas Adams - The Hitchhiker's Guide to the Galaxy series"
+creator: "Douglas Adams"
+work: "The Hitchhiker's Guide to the Galaxy series"
+filedBy: creator
+sortKey: "Adams, Douglas"
 ---
 
 Notably, David Graeber discusses the first two books in the series (_The Hitchhiker's Guide to the Galaxy_ and _The Restaurant at the End of the Universe_) in his _Bullshit Jobs_. In particular, he focuses on Adams's satirical representation of telephone sanitizers, hairdressers, advertising executives, and second-hand car salesmen, questioning the degree to which these are indeed bullshit jobs. He says:

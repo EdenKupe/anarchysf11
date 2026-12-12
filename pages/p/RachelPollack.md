@@ -6,6 +6,10 @@ tags:
 - P
 - book
 title: "Rachel Pollack - Unquenchable Fire (1988)"
+creator: "Rachel Pollack"
+work: "Unquenchable Fire (1988)"
+filedBy: creator
+sortKey: "Pollack, Rachel"
 ---
 
 Pollack was the subject of a <a href="https://www.fifthestate.org/archive/380-spring-2009/rachel-pollack-willing-change-everything/">profile article</a> by Cara Hoffman, in _Fifth Estate_ #380. She notes 

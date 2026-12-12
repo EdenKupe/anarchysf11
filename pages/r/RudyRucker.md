@@ -8,6 +8,10 @@ tags:
 title: "Rudy Rucker - Spacetime Donuts (1981); Software  (1982); The Sex Sphere (1983);
   Master of Space and Time (1984); Wetware (1988); Freeware (1997); Realware (2000);
   Postsingular (2007); Hylozoic (2009); Surfing the Gnarl plus (2012)"
+creator: "Rudy Rucker"
+work: "Spacetime Donuts (1981); Software (1982); The Sex Sphere (1983); Master of Space and Time (1984); Wetware (1988); Freeware (1997); Realware (2000); Postsingular (2007); Hylozoic (2009); Surfing the Gnarl plus (2012)"
+filedBy: creator
+sortKey: "Rucker, Rudy"
 ---
 
 _Spacetime Donuts_ is a dystopian story involving the psychological liberation of a supercomputer leading to the breakdown of authoritarian society. Rucker is on record as saying  "What I wanted to do with that book was to make a strong anarchist statement" (Vernon: 25). There is a decent amount of hip talk of smashing the government, and the book is certainly good anarchic entertainment, but the whole is not very profound, and not as strong as Rucker evidently intended.

@@ -6,6 +6,10 @@ tags:
 - E
 - book
 title: "Ruthanna Emrys - A Half-Built Garden"
+creator: "Ruthanna Emrys"
+work: "A Half-Built Garden"
+filedBy: creator
+sortKey: "Emrys, Ruthanna"
 ---
 
 In a future North America where the nation state has all but withered away, and though corporations still hold sway much of society is now organised around the maintenance of river watersheds, an alien spacecraft 

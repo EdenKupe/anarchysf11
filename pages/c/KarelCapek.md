@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Karel Čapek - R.U.R. (1920); War with the Newts (1936)"
+creator: "Karel Čapek"
+work: "R.U.R. (1920); War with the Newts (1936)"
+filedBy: creator
+sortKey: "Čapek, Karel"
 ---
 
 It has been said that Čapek had to leave school "when it  was discovered that he was a member of a secret anarchist society". (<a href="http://www.highbeam.com/doc/1G2-2507200096.html">Gale</a>)  He has also been quoted as saying (but at what date is unknown) "I think I am  slowly becoming an anarchist, that this is only another label for my privateness,  and I think that you will understand this in the sense of being against  collectivity." (<a href="https://en.wikiquote.org/wiki/Karel_Čapek">Wikiquote</a>)

@@ -8,6 +8,10 @@ tags:
 title: "Emile Pataud and Emile Pouget - How We Shall Bring about the Revolution:
   Syndicalism and the Co-operative Commonwealth (original title Comment nous ferons
   la Révolution)"
+creator: "Emile Pataud and Emile Pouget"
+work: "How We Shall Bring about the Revolution: Syndicalism and the Co-operative Commonwealth (original title Comment nous ferons la Révolution)"
+filedBy: creator
+sortKey: "Pataud, Emile and Emile Pouget"
 ---
 
 Plodding but worthy  attempt at describing how the syndicalist revolution took place in a near-future  France. The clunky English translation doesn't help.

@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Paul Johansson - Atlas  Shrugged: Part I"
+creator: "Paul Johansson"
+work: "Atlas Shrugged: Part I"
+filedBy: work
+sortKey: "Atlas Shrugged: Part I"
 ---
 
 Adaptation of the 1957 Ayn Rand novel; parts II and III  were released in 2012 and 2014 respectively.

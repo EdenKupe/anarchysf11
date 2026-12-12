@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "George Pal - The Time Machine"
+creator: "George Pal"
+work: "The Time Machine"
+filedBy: work
+sortKey: "The Time Machine"
 ---
 
 Dumbed down version of the Wells story.

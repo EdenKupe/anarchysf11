@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Joss Whedon - The Avengers"
+creator: "Joss Whedon"
+work: "The Avengers"
+filedBy: work
+sortKey: "Avengers, The"
 ---
 
 Marvel action: corny but successful. Rocha and Rocha's _Joss Whedon, Anarchist_ [see bibliography] gives an anarchist take:

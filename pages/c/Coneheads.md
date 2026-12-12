@@ -6,6 +6,10 @@ tags:
 - C
 - film
 title: "Steve Barron - Coneheads"
+creator: "Steve Barron"
+work: "Coneheads"
+filedBy: work
+sortKey: "Coneheads"
 ---
 
 Ludicrous tale of cone-headed aliens stranded on earth.  What humour there is is very American.

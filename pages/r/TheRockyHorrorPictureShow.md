@@ -6,6 +6,10 @@ tags:
 - R
 - film
 title: "Jim Sharman - The Rocky Horror Picture Show"
+creator: "Jim Sharman"
+work: "The Rocky Horror Picture Show"
+filedBy: work
+sortKey: "Rocky Horror Picture Show, The"
 ---
 
 Cult transgressive musical affectionately referencing  classic SF and horror movies for comic effect.

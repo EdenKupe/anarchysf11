@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Leonard Nimoy - Star Trek IV: The Voyage Home"
+creator: "Leonard Nimoy"
+work: "Star Trek IV: The Voyage Home"
+filedBy: work
+sortKey: "Star Trek IV: The Voyage Home"
 ---
 
 Summoned home to Earth to face trial for their actions in  the previous film, the former crew of the USS _Enterprise_ finds the planet  under threat from an alien probe attempting to contact now-extinct humpback  whales. The crew travel back to 20th century Earth returning with two humpbacks,  whose presence satisfies the alien probe, which withdraws.

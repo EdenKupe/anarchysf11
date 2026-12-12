@@ -6,6 +6,10 @@ tags:
 - O
 - film
 title: "Bong Joon Ho - Okja"
+creator: "Bong Joon Ho"
+work: "Okja"
+filedBy: work
+sortKey: "Okja"
 ---
 
 GM giant pig and the young girl it's grown up with survive corporate machinations, supported (albeit unsuccessfully) by the ALF. Listed on the Facebook Anarchist Film Group page, where it has scores of likes, and only warmly positive comments.

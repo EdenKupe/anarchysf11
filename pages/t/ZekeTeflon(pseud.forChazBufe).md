@@ -6,6 +6,10 @@ tags:
 - T
 - book
 title: "Zeke Teflon (pseud. for Chaz Bufe) - Free Radicals: A Novel of Utopia and  Dystopia"
+creator: "Zeke Teflon (pseud. for Chaz Bufe)"
+work: "Free Radicals: A Novel of Utopia and Dystopia"
+filedBy: creator
+sortKey: "Teflon, Zeke (pseud. for Chaz Bufe)"
 ---
 
 A fast-paced journey through a series of isolated  communities of political and religious extremists on a prison planet. One such,  with which the author's sympathies clearly lie, is the anarchist community of  New Harmony.

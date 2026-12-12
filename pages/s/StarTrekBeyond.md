@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Justin Lin - Star Trek Beyond"
+creator: "Justin Lin"
+work: "Star Trek Beyond"
+filedBy: work
+sortKey: "Star Trek Beyond"
 ---
 
 Thirteenth film in the franchise, and really not very  noteworthy: lots of action, but a token storyline, little character interest,  and very little in the way of food for thought.

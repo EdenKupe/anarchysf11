@@ -6,6 +6,10 @@ tags:
 - B
 - other
 title: "Gregory Benford"
+creator: "Gregory Benford"
+work: ""
+filedBy: creator
+sortKey: "Benford, Gregory"
 ---
 
 In 1980 Benford said, in an interview with Charles Platt,  that

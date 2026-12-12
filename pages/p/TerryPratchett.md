@@ -6,6 +6,10 @@ tags:
 - P
 - book
 title: "Terry Pratchett - Feet of Clay (1996); Night Watch (2002)"
+creator: "Terry Pratchett"
+work: "Feet of Clay (1996); Night Watch (2002)"
+filedBy: creator
+sortKey: "Pratchett, Terry"
 ---
 
 Just two of Pratchett's long-running Discworld series: more fantasy than sf, but too good to omit here, showcasing British-flavoured dark humour.

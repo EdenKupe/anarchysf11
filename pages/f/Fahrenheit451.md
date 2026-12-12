@@ -6,6 +6,10 @@ tags:
 - F
 - film
 title: "François Truffaut - Fahrenheit 451"
+creator: "François Truffaut"
+work: "Fahrenheit 451"
+filedBy: work
+sortKey: "Fahrenheit 451"
 ---
 
 Based on the Bradbury novel of the same name, the film  takes place in a dystopian future in which a fireman, whose duty it is not to  extinguish fires but to burn books, takes to reading and rebels against the  regime.

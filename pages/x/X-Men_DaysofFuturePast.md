@@ -6,6 +6,10 @@ tags:
 - X
 - film
 title: "Bryan Singer - X-Men: Days of Future Past"
+creator: "Bryan Singer"
+work: "X-Men: Days of Future Past"
+filedBy: work
+sortKey: "X-Men: Days of Future Past"
 ---
 
 The superhero Wolverine travels back in time to 1973 to  change history and prevent an event that would, by 2023, enable an army of  robotic 'sentinels' to eliminate all mutants from the face of the Earth.

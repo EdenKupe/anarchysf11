@@ -6,6 +6,10 @@ tags:
 - Z
 - book
 title: "Pamela Zoline - 'The Heat Death of the Universe'"
+creator: "Pamela Zoline"
+work: "'The Heat Death of the Universe'"
+filedBy: creator
+sortKey: "Zoline, Pamela"
 ---
 
 Superb new wave story viewing a housewife's routine of domestic drudgery as an analogue of entropy itself.

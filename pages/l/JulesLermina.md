@@ -6,6 +6,10 @@ tags:
 - L
 - book
 title: "Jules Lermina - Mysteryville"
+creator: "Jules Lermina"
+work: "Mysteryville"
+filedBy: creator
+sortKey: "Lermina, Jules"
 ---
 
 Lost race story: a group of persecuted Huguenots build a new society, and a new Paris, in the Gobi desert, but it's so isolated that its history diverges radically from the 18th century to the alternate present. Technology has developed on far-fetched and whimsical lines. Society itself has the feel of a conventional utopia, but without the substance.

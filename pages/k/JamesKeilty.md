@@ -6,6 +6,10 @@ tags:
 - K
 - book
 title: "James Keilty - 'The People of Prashad'"
+creator: "James Keilty"
+work: "'The People of Prashad'"
+filedBy: creator
+sortKey: "Keilty, James"
 ---
 
 This is simply an old-fashioned utopia, with much  emphasis on an entire language constructed by the author. In Prashad there is no  institutionalised government or religion, no police or criminal law, no formal  authority of any kind; there is, however, much emphasis on the family as the  base element of their society, 'family' being interpreted loosely. The only  accepted rule of behaviour is that if you see something that needs doing, you do  it. The utopia of Prashad, in other words, is essentially anarchic.

@@ -7,6 +7,10 @@ tags:
 - book
 title: "John Shirley - Transmaniacon (1979); Three-Ring Psychus (1980);  New Taboos
   plus (2013)"
+creator: "John Shirley"
+work: "Transmaniacon (1979); Three-Ring Psychus (1980); New Taboos plus (2013)"
+filedBy: creator
+sortKey: "Shirley, John"
 ---
 
 The protagonist of _Transmaniacon_  is described as "punk, anarchic, exorbitant, his mind evacuated of normal  constraints, death-loving." (<a href="http://www.sf-encyclopedia.com/Entry/shirley_john">SFE</a>)

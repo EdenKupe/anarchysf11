@@ -7,6 +7,10 @@ tags:
 - book
 title: "Claudie Arsenault and Brenda J. Pierson, eds - Wings of Renewal. A  Solarpunk
   Dragon Anthology"
+creator: "Claudie Arsenault and Brenda J. Pierson, eds"
+work: "Wings of Renewal. A Solarpunk Dragon Anthology"
+filedBy: creator
+sortKey: "Arsenault, Claudie and Brenda J. Pierson, eds"
 ---
 
 Pretty much what the title says, the anthology is  overwhelmingly fantasy, though with a solarpunk cast.

@@ -7,6 +7,10 @@ tags:
 - book
 title: "Richard (K.) Morgan - Altered Carbon (2002); Broken Angels (2003); Market
   Forces  (2004); Woken Furies (2005); Black Man (2007; aka Thirteen); Thin Air (2018)"
+creator: "Richard (K.) Morgan"
+work: "Altered Carbon (2002); Broken Angels (2003); Market Forces (2004); Woken Furies (2005); Black Man (2007; aka Thirteen); Thin Air (2018)"
+filedBy: creator
+sortKey: "Morgan, Richard"
 ---
 
 _Altered Carbon_, _Broken Angels_, and _Woken Furies_ together constitute a trilogy described by <a href="http://seesharppress.wordpress.com/2013/10/24/anarchist-science-fiction-favorite-novels/"> Teflon</a> as having "distinct anarchist undertones". Clinton Fry, on  the Facebook Anarchists and Science Fiction page, wrote that _Woken Furies_ "is  about as good as sci fi gets. There are good bits in there about the nature of  power, anarchism, the inherent failures of central planning technocracy....lots  of good stuff."

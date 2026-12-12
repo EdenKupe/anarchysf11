@@ -6,6 +6,10 @@ tags:
 - F
 - book
 title: "George Foy - The Memory of Fire"
+creator: "George Foy"
+work: "The Memory of Fire"
+filedBy: creator
+sortKey: "Foy, George"
 ---
 
 "Governments and corporations wage war against anarchist enclaves." (Dan Clore)

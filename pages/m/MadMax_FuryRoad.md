@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "George Miller - Mad Max: Fury Road"
+creator: "George Miller"
+work: "Mad Max: Fury Road"
+filedBy: work
+sortKey: "Mad Max: Fury Road"
 ---
 
 Fourth in the series; strong on action, the story  unimpressive.

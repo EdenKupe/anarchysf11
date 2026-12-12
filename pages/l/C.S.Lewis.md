@@ -6,6 +6,10 @@ tags:
 - L
 - book
 title: "C.S. Lewis - Out of the Silent Planet  (1938); That Hideous Strength (1945)"
+creator: "C.S. Lewis"
+work: "Out of the Silent Planet (1938); That Hideous Strength (1945)"
+filedBy: creator
+sortKey: "Lewis, C.S."
 ---
 
 _Out of the Silent Planet_ is the first part in  Lewis's theological space trilogy. For <a href="http://thelibertarianliquidationist.com/2014/06/10/anarchy-by-c-s-lewis-pt-2/"> Justin Fowler</a> there are "hints of a subtle anarchist philosophy threaded  throughout", and the novel is "a simply delicious work of literature that  libertarians may treasure forever."

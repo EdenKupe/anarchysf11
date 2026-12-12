@@ -6,6 +6,10 @@ tags:
 - C
 - film
 title: "Vincenzo Natali - Cube"
+creator: "Vincenzo Natali"
+work: "Cube"
+filedBy: work
+sortKey: "Cube"
 ---
 
 Kafkaesque allegory of a group of people who mysteriously  find themselves trapped within industrialized cubic rooms, with hatchways on all  six faces leading into similar rooms, some being rigged with lethal traps, and  all apparently contained within another vast cube, within which the compartments  move about.

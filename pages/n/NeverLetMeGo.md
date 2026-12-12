@@ -6,6 +6,10 @@ tags:
 - N
 - film
 title: "Mark Romanek - Never  Let Me Go"
+creator: "Mark Romanek"
+work: "Never Let Me Go"
+filedBy: work
+sortKey: "Never Let Me Go"
 ---
 
 Melancholic dystopia set in an alternate England in which life expectancy has  been extended beyond 100 by the expedient of breeding clones for their body  parts; three such clones struggle to come to terms with this, while embroiled in  a love triangle that gives them little satisfaction.

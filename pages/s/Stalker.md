@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Andrei Tarkovsky - Stalker"
+creator: "Andrei Tarkovsky"
+work: "Stalker"
+filedBy: work
+sortKey: "Stalker"
 ---
 
 Screenplay by Arkady and Boris Strugatski,  based on their 1972 novel _Roadside Picnic_. Depicts an  expedition led by a professional guide known as the 'Stalker' to  take his two clients, a melancholic writer fearing loss of  inspiration and a professor conducting research but with a covert  agenda, to a site known simply as the 'Zone', which has a Room  within it with the supposed ability to fulfil a person's innermost  desires. The trio travels through unnerving areas filled with sundry  debris and traps while engaging in arguments, facing the fact that  the 'Zone' itself appears sentient, while their path through it can  be sensed but not seen. In the original novel it's made clear that  the Zone contains abandoned debris from a visit by aliens, like  picnic litter.

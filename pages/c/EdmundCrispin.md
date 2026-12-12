@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Edmund Crispin - Best SF series"
+creator: "Edmund Crispin"
+work: "Best SF series"
+filedBy: creator
+sortKey: "Crispin, Edmund"
 ---
 
 "Finally I must make some acknowledgement to Mr Edmund  Crispin, whose anthologies of science fiction for Faber and Faber are still the  finest of their kind, and whose introductory essays I have shamelessly  pillaged." (Pilgrim 1963)

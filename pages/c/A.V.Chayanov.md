@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "A.V. Chayanov - The Journey of my Brother Alexei to the Land of Peasant Utopia"
+creator: "A.V. Chayanov"
+work: "The Journey of my Brother Alexei to the Land of Peasant Utopia"
+filedBy: creator
+sortKey: "Chayanov, A.V."
 ---
 
 Alexei dozes off while reading Herzen, and wakes in a peasants' utopia, which is described with some charm;  if it was all a dream remains uncertain, as the work is unfinished.

@@ -6,6 +6,10 @@ tags:
 - H
 - film
 title: "Francis Lawrence - The Hunger Games: Mockingjay – Part 1"
+creator: "Francis Lawrence"
+work: "The Hunger Games: Mockingjay – Part 1"
+filedBy: work
+sortKey: "Hunger Games: Mockingjay – Part 1, The"
 ---
 
 Second sequel to _The Hunger Games_, and the first  half of the final part of the trilogy. Katniss reluctantly becomes the symbol of  a mass rebellion against the Capitol, fighting to save the man she loves as well  as the districts in rebellion.

@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Nicholas Meyer - Star Trek II: The Wrath of Khan"
+creator: "Nicholas Meyer"
+work: "Star Trek II: The Wrath of Khan"
+filedBy: work
+sortKey: "Star Trek II: The Wrath of Khan"
 ---
 
 When the genetically engineered Khan escapes from a  15-year exile to pursue his adversary Admiral Kirk, like Ahab and the whale, the  crew of the _Enterprise_ must prevent him acquiring a terraforming device  named Genesis. Closer to the spirit of the original TV series than the first  movie of the series.

@@ -6,6 +6,10 @@ tags:
 - E
 - film
 title: "John Carpenter - Escape from L.A."
+creator: "John Carpenter"
+work: "Escape from L.A."
+filedBy: work
+sortKey: "Escape from L.A."
 ---
 
 A near future Los Angeles has been separated from the  mainland by an earthquake, and is now being used as an internment camp and  general people dump for anyone in the US deemed morally unfit. A criminal is  tasked with a race against time, to retrieve a superweapon and the President's  runaway daughter. Vaguely comedic, but mostly just silly.

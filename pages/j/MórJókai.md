@@ -7,6 +7,10 @@ tags:
 - book
 title: "Mór Jókai - A jövö század regénye - 'The Novel of the Next Century' (not
   yet translated into English)"
+creator: "Mór Jókai"
+work: "A jövö század regénye - 'The Novel of the Next Century' (not yet translated into English)"
+filedBy: creator
+sortKey: "Jókai, Mór"
 ---
 
 Included in Nettlau's [Esbozo de Historia de las Utopías](https://materialesfopep.files.wordpress.com/2015/05/max-nettlau-esbozo-de-historia-de-las-utopc3adas.pdf).

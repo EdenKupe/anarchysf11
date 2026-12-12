@@ -3,9 +3,13 @@ date: git Last Modified
 layout: libdoc_page.liquid
 permalink: seb-doubinsky/index.html
 tags:
-- S
+- D
 - book
 title: "Seb Doubinsky - The Song of Synth"
+creator: "Seb Doubinsky"
+work: "The Song of Synth"
+filedBy: creator
+sortKey: "Doubinsky, Seb"
 ---
 
 A former radical hacker struggles with memory and identity as a user of a new DNA-based drug that generates context-based hallucinations like a hyper-real augmented reality.

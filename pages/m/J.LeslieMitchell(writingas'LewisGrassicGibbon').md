@@ -7,6 +7,10 @@ tags:
 - book
 title: "J. Leslie Mitchell (writing as 'Lewis Grassic Gibbon') - Three Go Back
   (1932); Gay Hunter (1934)"
+creator: "J. Leslie Mitchell (writing as 'Lewis Grassic Gibbon')"
+work: "Three Go Back (1932); Gay Hunter (1934)"
+filedBy: creator
+sortKey: "Mitchell, J. Leslie (writing as Lewis Grassic Gibbon')"
 ---
 
 In _Three Go Back_ "A transatlantic airship goes through a timewarp and crashes into a mountain of Atlantis. The three survivors are found by a tribe of Basque-speaking Cro-Magnons, whose society has no government, property, war, superstition, clothing, or other vices of civilization." (Dan Clore) The novel is surprisingly effective, and Mitchell's portrayal of the Cro-Magnon society is sympathetic and passionate.

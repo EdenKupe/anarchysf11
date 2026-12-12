@@ -7,6 +7,10 @@ tags:
 - film
 title: "Chris McCawley, Jim Morrison, Jim Munroe, and Tate Young - Ghosts with Shit
   Jobs"
+creator: "Chris McCawley, Jim Morrison, Jim Munroe, and Tate Young"
+work: "Ghosts with Shit Jobs"
+filedBy: work
+sortKey: "Ghosts with Shit Jobs"
 ---
 
 Set in 2040 Toronto, after the economic collapse of the  West and the ascendancy of China, this is a mock documentary about ridiculous  jobs held by Americans, supposedly made for the amusement of a Chinese audience.  Each storyline has a different director. The jobs featured are a digital  janitor, who has to manually cover up logos for copyright reasons in a future  version of StreetView; a couple who assemble robot baby dolls for the children  of the wealthy; two collectors of spider silk; and a human spammer who makes a  living by mentioning brands and products in casual conversation.

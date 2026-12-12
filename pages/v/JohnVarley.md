@@ -6,6 +6,10 @@ tags:
 - V
 - book
 title: "John Varley - 'The Persistence of Vision' (1978); The Golden Globe"
+creator: "John Varley"
+work: "'The Persistence of Vision' (1978); The Golden Globe"
+filedBy: creator
+sortKey: "Varley, John"
 ---
 
 Jesse S. Cohn, in his 2024 _Hot Equations_, speculates that "'The Persistence of Vision' could be said to fetishize the condition of the deaf and blind [ . . . ] by using that condition as a prosthesis for the 'true' disability that is language itself [ . . . ]. The hitchhiker discovers, in their intimate, signless communion [ . . . ], a utopian alternative to the world of empty signifiers." (130)

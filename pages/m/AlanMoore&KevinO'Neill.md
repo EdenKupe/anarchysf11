@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Alan Moore & Kevin O'Neill - The League of Extraordinary Gentlemen"
+creator: "Alan Moore & Kevin O'Neill"
+work: "The League of Extraordinary Gentlemen"
+filedBy: creator
+sortKey: "Moore, Alan & Kevin O'Neill"
 ---
 
 Steampunk-flavoured comic-book series, recycling  characters from sundry Victorian writers, including Wells, Stoker, Doyle, Verne,  Rohmer, Stevenson, and Haggard, also owing a debt to Michael Moorcock.

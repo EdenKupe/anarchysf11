@@ -8,6 +8,10 @@ tags:
 title: "Liu Cixin - The Three-Body Problem (English translation by Ken Liu first
   published in 2014; first serialised in 科幻世界 (Science Fiction World) 2008, first
   book publication as 三体, 2008)"
+creator: "Liu Cixin"
+work: "The Three-Body Problem (English translation by Ken Liu first published in 2014; first serialised in 科幻世界 (Science Fiction World) 2008, first book publication as 三体, 2008)"
+filedBy: creator
+sortKey: "Liu Cixin"
 ---
 
 First volume of a remarkable breakout Chinese trilogy. Killjoy commented on it on the Facebook Anarchism and Science Fiction Forum in 2017: "It's definitely not a ringing endorsement of communist china. (nor is it a hamfisted dystopian critique of it.)", and overall "I loved it". . . .

@@ -6,6 +6,10 @@ tags:
 - L
 - film
 title: "Slava Tsukerman - Liquid Sky"
+creator: "Slava Tsukerman"
+work: "Liquid Sky"
+filedBy: work
+sortKey: "Liquid Sky"
 ---
 
 Tiny alien spacecraft lands on a roof in New York, then feeds off endorphins produced during the orgasms of sundry characters. Punk/New Wave, with excruciating synthesiser music.

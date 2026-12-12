@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "Nicholas Meyer - Time After Time"
+creator: "Nicholas Meyer"
+work: "Time After Time"
+filedBy: work
+sortKey: "Time After Time"
 ---
 
 H.G. Wells, having built a time machine, pursues Jack the  Ripper into the future, finding 1979 not quite the socialist utopia he'd  expected. Old-fashioned but still entertaining.

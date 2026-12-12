@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Louky Bersianik - The Euguélionne"
+creator: "Louky Bersianik"
+work: "The Euguélionne"
+filedBy: creator
+sortKey: "Bersianik, Louky"
 ---
 
 Part 3 appears to express anarchist sympathies (<a href="http://feministsf.org/quotes/bersianik.html">feministsf.org</a>). Included in  Killjoy's list (see bibliography) of stories that feature sympathetic  anarchist characters.

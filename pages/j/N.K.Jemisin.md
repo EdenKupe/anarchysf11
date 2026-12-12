@@ -7,6 +7,10 @@ tags:
 - book
 title: "N.K. Jemisin - The Fifth Season (2015); The Obelisk Gate (2016); The Stone
   Sky (2017); How Long 'Til Black Future Month? (2018)"
+creator: "N.K. Jemisin"
+work: "The Fifth Season (2015); The Obelisk Gate (2016); The Stone Sky (2017); How Long 'Til Black Future Month? (2018)"
+filedBy: creator
+sortKey: "Jemisin, N.K."
 ---
 
 The three novels—collectively _The Broken Earth_ trilogy—concern lead characters who can mentally control geological forces, on a planet afflicted with periodic catastrophic climate change.

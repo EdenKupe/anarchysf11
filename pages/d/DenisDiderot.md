@@ -6,6 +6,10 @@ tags:
 - D
 - book
 title: "Denis Diderot - 'A Supplement to Bougainville's Voyage'"
+creator: "Denis Diderot"
+work: "'A Supplement to Bougainville's Voyage'"
+filedBy: creator
+sortKey: "Diderot, Denis"
 ---
 
 Short utopian account of society in Tahiti which,  according to <a href="http://www.sf-encyclopedia.com/entry/diderot_denis">SFE</a>,  "prefigures much Anthropological SF in its debate on Natural Man."

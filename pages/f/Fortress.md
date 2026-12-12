@@ -6,6 +6,10 @@ tags:
 - F
 - film
 title: "Stuart Gordon - Fortress"
+creator: "Stuart Gordon"
+work: "Fortress"
+filedBy: work
+sortKey: "Fortress"
 ---
 
 Escape story set in a future semi-automated  private-enterprise underground prison and an authoritarian United States  operating a draconian one child policy.

@@ -6,6 +6,10 @@ tags:
 - G
 - book
 title: "Tom Godwin - 'The Cold Equations'"
+creator: "Tom Godwin"
+work: "'The Cold Equations'"
+filedBy: creator
+sortKey: "Godwin, Tom"
 ---
 
 This much-anthologised tale is discussed in a long paragraph of Jesse Cohn's 

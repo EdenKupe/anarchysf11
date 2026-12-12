@@ -6,6 +6,10 @@ tags:
 - E
 - film
 title: "David Cronenberg - eXistenZ"
+creator: "David Cronenberg"
+work: "eXistenZ"
+filedBy: work
+sortKey: "eXistenZ"
 ---
 
 Unconvincing take on the theme of where simulation stops  and reality begins, using videogaming in place of Chuang Tzu's famous butterfly  dream.

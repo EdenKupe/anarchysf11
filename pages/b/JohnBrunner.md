@@ -7,6 +7,10 @@ tags:
 - book
 title: "John Brunner - Stand on Zanzibar  (1968); The Sheep Look Up   (1972); The
   Shockwave Rider (1975); The Crucible of Time (1983)"
+creator: "John Brunner"
+work: "Stand on Zanzibar (1968); The Sheep Look Up (1972); The Shockwave Rider (1975); The Crucible of Time (1983)"
+filedBy: creator
+sortKey: "Brunner, John"
 ---
 
 In his 1964 essay on political attitudes in SF Brunner  envisaged an automated anarchistic society as a possibility worth exploring in SF  (Brunner 1964: 125). Interviewed in 1979, he said that  "if you had to classify me, you'd have to put me in some vague area like 'fellow-travelling idealistic anarchist.'"  (Platt: 276)

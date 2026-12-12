@@ -6,6 +6,10 @@ tags:
 - F
 - book
 title: "Mick Farren - Protectorate (1984); Their Master's War (1987); Armageddon Crazy (1989)"
+creator: "Mick Farren"
+work: "Protectorate (1984); Their Master's War (1987); Armageddon Crazy (1989)"
+filedBy: creator
+sortKey: "Farren, Mick"
 ---
 
 In _Protectorate_ an authoritarian society on Earth is itself subject to alien overlordship, while the aliens themselves are at war with other aliens. For <a href="https://seesharppress.wordpress.com/2015/01/05/a-few-favorite-atheist-science-fiction-novels-and-books-on-cults/">Zeke Teflon</a> at See Sharp Press it is "Not one of Farren's better novels, but worth reading if you can find a copy for a buck or two."

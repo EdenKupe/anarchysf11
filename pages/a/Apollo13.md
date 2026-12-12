@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Ron Howard - Apollo 13"
+creator: "Ron Howard"
+work: "Apollo 13"
+filedBy: work
+sortKey: "Apollo 13"
 ---
 
 Dramatisation of the near disaster of the  Apollo 13 lunar mission. Convincing and suspenseful, even though the ending's so  familiar.

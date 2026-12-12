@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Scotto Moore - Battle of the Linguist Mages"
+creator: "Scotto Moore"
+work: "Battle of the Linguist Mages"
+filedBy: creator
+sortKey: "Moore, Scotto"
 ---
 
 Overly-complicated narrative depending too much on gaming, but readable enough. Part of the storyline involves an anarchist resistance. Anarchism doesn't, however, feature heavily, although at one point a character sneaks in a quick plug, almost as subliminal propaganda:

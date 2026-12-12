@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Joss Whedon - Serenity"
+creator: "Joss Whedon"
+work: "Serenity"
+filedBy: work
+sortKey: "Serenity"
 ---
 
 Space Western; a repackaging of what had been  intended as the second series of TV's _Firefly_.

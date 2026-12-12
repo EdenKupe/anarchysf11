@@ -6,6 +6,10 @@ tags:
 - L
 - book
 title: "Jack London - The Iron Heel (1907);  'The Enemy of All the World' (1908)"
+creator: "Jack London"
+work: "The Iron Heel (1907); 'The Enemy of All the World' (1908)"
+filedBy: creator
+sortKey: "London, Jack"
 ---
 
 London had knowledge of the anarchist movement of his time, writing sympathetically here of the Haymarket martyrs ("ferocious and wanton judicial murder"—Penguin edn: 163), greatly admiring Louise Michel, and encountering Emma Goldman in person in 1897 and 1909. Goldman wrote that "As the artist he did not fail to see the beauties of anarchism, even if he did insist that society would have to pass through socialism before reaching the higher stage of anarchism." (Goldman 1931: 468) He was asked to write a preface for Alexander Berkman's _Prison Memoirs of an Anarchist_, which he did, though it was then refused, as he had taken the opportunity to propound the superiority of his own views over those of the anarchists. According to Goldman,

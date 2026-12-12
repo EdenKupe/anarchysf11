@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Jim Munroe - Angry Young Spaceman"
+creator: "Jim Munroe"
+work: "Angry Young Spaceman"
+filedBy: creator
+sortKey: "Munroe, Jim"
 ---
 
 Jim Munroe has been an anarchist since his teenage years,  has his own <a href="http://nomediakings.org/">publishing label</a>, and  proactively supports self-publishing. His is one of the featured interviews in _Mythmakers and  Lawbreakers_.

@@ -7,6 +7,10 @@ tags:
 - book
 title: "Robert Collino - 'Panurge au pays des machines' (1940); Essais fantastiques
   du Dr Rob (1966)"
+creator: "Robert Collino"
+work: "'Panurge au pays des machines' (1940); Essais fantastiques du Dr Rob (1966)"
+filedBy: creator
+sortKey: "Collino, Robert"
 ---
 
 Collino, who wrote as 'Ixigrec', was a militant individualist anarchist, who wrote for a number of French anarchist periodicals, and who also wrote these two science fiction works, of which the later appears not to have been translated.

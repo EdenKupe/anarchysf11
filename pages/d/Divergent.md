@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "Neil Burger - Divergent"
+creator: "Neil Burger"
+work: "Divergent"
+filedBy: work
+sortKey: "Divergent"
 ---
 
 In a post-apocalyptic Chicago everyone is pigeon-holed as  one of five factions, based on personality testing; the central character is  found 'divergent', as she straddles several factions.

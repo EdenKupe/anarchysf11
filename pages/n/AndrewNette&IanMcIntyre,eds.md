@@ -7,6 +7,10 @@ tags:
 - book
 title: "Andrew Nette & Ian McIntyre, eds - Dangerous Visions and New Worlds: Radical
   Science Fiction, 1950-1985"
+creator: "Andrew Nette & Ian McIntyre, eds"
+work: "Dangerous Visions and New Worlds: Radical Science Fiction, 1950-1985"
+filedBy: creator
+sortKey: "Nette, Andrew & Ian McIntyre, eds"
 ---
 
 Very interesting and informative non-fiction work, which received a 2-page review by Rich Dana in _Fifth Estate_ #411, Spring 2022.

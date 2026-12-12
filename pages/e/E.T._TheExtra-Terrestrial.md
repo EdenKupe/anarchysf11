@@ -6,6 +6,10 @@ tags:
 - E
 - film
 title: "Steven Spielberg - E.T.: The  Extra-Terrestrial"
+creator: "Steven Spielberg"
+work: "E.T.: The Extra-Terrestrial"
+filedBy: work
+sortKey: "E.T.: The Extra-Terrestrial"
 ---
 
 A boy befriends an alien stranded on Earth and helps it to return to its home  world, while evading the attention of the authorities.

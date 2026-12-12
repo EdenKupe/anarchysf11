@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Lorraine Schein -  The Lady Anarchist Café: Poems and Stories"
+creator: "Lorraine Schein"
+work: "The Lady Anarchist Café: Poems and Stories"
+filedBy: creator
+sortKey: "Schein, Lorraine"
 ---
 
 This short collection merited a full two-page review by Jim Feast in _Fifth Estate_, Fall 2022. Feast notes that "This writer has toiled for years within stultifying bureaucratic confines of the workaday world while maintaining sharp anarchist perspectives in her creative endeavours", and for the reviewer "_The Lady Anarchist Café_ mixes sardonic poems about the insanity and inanity of corporate office work with fetching sci fi stories of an escape to a (usually) more pleasurable future."

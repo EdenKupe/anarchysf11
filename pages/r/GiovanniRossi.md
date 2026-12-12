@@ -7,6 +7,10 @@ tags:
 - book
 title: "Giovanni Rossi - Un Comune Socialista (1874-1891); Il Parana nel XX Secolo (1897, Parana
   in the Twentieth Century)"
+creator: "Giovanni Rossi"
+work: "Un Comune Socialista (1874-1891); Il Parana nel XX Secolo (1897, Parana in the Twentieth Century)"
+filedBy: creator
+sortKey: "Rossi, Giovanni"
 ---
 
 Rossi was an Italian anarchist who founded a utopian community (La Cecília) in Brazil, which only lasted four years.

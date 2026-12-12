@@ -6,6 +6,10 @@ tags:
 - L
 - book
 title: "R.A. Lafferty - Past Master"
+creator: "R.A. Lafferty"
+work: "Past Master"
+filedBy: creator
+sortKey: "Lafferty, R.A."
 ---
 
 Nick Mamatas, in _The BASTARD Chronicles 2015_, notes of this curious novel that "The horrifying irony is that probably the best science fictional investigation of utopia is explicitly religious" . . . .

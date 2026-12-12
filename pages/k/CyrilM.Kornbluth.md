@@ -7,6 +7,10 @@ tags:
 - book
 title: "Cyril M. Kornbluth - Not This August  (1955; aka Christmas Eve); The Syndic
   (1963)"
+creator: "Cyril M. Kornbluth"
+work: "Not This August (1955; aka Christmas Eve); The Syndic (1963)"
+filedBy: creator
+sortKey: "Kornbluth, Cyril M."
 ---
 
 <a href="https://libcom.org/files/Rad%20America%20V3%20I4.pdf">Arthur Maglin</a>  contrasted _Not This August_ with _The Syndic_, finding the former  "reactionary" and tainted by "race prejudice and fear of communism", while the  latter "outlines a working, socialistic society".

@@ -6,6 +6,10 @@ tags:
 - C
 - film
 title: "Marc Caro and Jean-Pierre Jeunet - The City of Lost Children"
+creator: "Marc Caro and Jean-Pierre Jeunet"
+work: "The City of Lost Children"
+filedBy: work
+sortKey: "City of Lost Children, The"
 ---
 
 Demented scientist kidnaps children to steal their dreams,  but finds inevitably that they only have nightmares. Surreal, oneiric steampunk.

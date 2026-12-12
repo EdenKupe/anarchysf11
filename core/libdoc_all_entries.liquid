@@ -29,7 +29,7 @@ eleventyExcludeFromCollections: true
             <ul class="m-0 pl-0 ls-none">
                 {% for item in group.items %}
                     <li class="pt-1 pb-1">
-                        <a href="{{ item.page.url }}" class="fs-4 fvs-wght-400 td-none c-neutral-900">{{ item.data.title }}</a>
+                        <a href="{{ item.page.url }}" class="fs-4 fvs-wght-400 td-none c-neutral-900">{% include "anarchysf_entry_label", entry: item %}</a>
                     </li>
                 {% endfor %}
             </ul>

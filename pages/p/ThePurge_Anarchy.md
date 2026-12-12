@@ -6,6 +6,10 @@ tags:
 - P
 - film
 title: "James DeMonaco - The Purge: Anarchy"
+creator: "James DeMonaco"
+work: "The Purge: Anarchy"
+filedBy: work
+sortKey: "Purge: Anarchy, The"
 ---
 
 Sequel to _The Purge_. On Purge Night a mother and daughter, a young couple, and a purger bent  on revenge join forces after finding themselves on the city streets, trying to  survive the chaos and violence that ensues.

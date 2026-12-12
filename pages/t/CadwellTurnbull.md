@@ -6,6 +6,10 @@ tags:
 - T
 - book
 title: "Cadwell Turnbull - 'When the Rains Come Back'"
+creator: "Cadwell Turnbull"
+work: "'When the Rains Come Back'"
+filedBy: creator
+sortKey: "Turnbull, Cadwell"
 ---
 
 Explicitly anarchist short story, republished at <a href="https://anarchistnews.org/content/when-rains-come-back-cadwell-turnbull">

@@ -7,6 +7,10 @@ tags:
 - book
 title: "Marge Piercy - Dance the Eagle to Sleep  (1970); Woman on the Edge of Time
   (1976);  He, She and It aka Body of Glass (1991)"
+creator: "Marge Piercy"
+work: "Dance the Eagle to Sleep (1970); Woman on the Edge of Time (1976); He, She and It aka Body of Glass (1991)"
+filedBy: creator
+sortKey: "Piercy, Marge"
 ---
 
 _Dance the Eagle to Sleep_ tells of an attempt by a  group of student revolutionaries to set up a communistic alternative society  within an oppressive near future USA. Very much of its period. It was deemed  "pretty good" by a contributor to Anarchy 101's <a href="http://anarchy101.org/4872/what-is-your-favorite-anarchist-novel">What  is your favorite anarchist novel?</a> As of September 2018, it's included in  Nick Mamatas's <a href="https://storybundle.com/anarchist">Anarchist StoryBundle</a>.

@@ -8,6 +8,10 @@ tags:
 title: "James Tiptree, Jr - 'The Women Men Don't See' (1973); 'Houston, Houston,
   Do  You Read?' (1976); 'The Screwfly Solution' (1977, as by Racoona Sheldon);  Brightness
   Falls from the Air (1985)"
+creator: "James Tiptree, Jr"
+work: "'The Women Men Don't See' (1973); 'Houston, Houston, Do You Read?' (1976); 'The Screwfly Solution' (1977, as by Racoona Sheldon); Brightness Falls from the Air (1985)"
+filedBy: creator
+sortKey: "Tiptree, James, Jr"
 ---
 
 Vittorio Curtoni in 1978 referred to the first two of  these stories as  "powerful metaphors of the female position in the world of today . . . "

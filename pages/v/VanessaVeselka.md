@@ -6,6 +6,10 @@ tags:
 - V
 - book
 title: "Vanessa Veselka - Zazen"
+creator: "Vanessa Veselka"
+work: "Zazen"
+filedBy: creator
+sortKey: "Veselka, Vanessa"
 ---
 
 Personal ruminations on what to do in a near-future dystopian America verging on war. The <a href="https://www.penguinrandomhouse.com/books/678115/zazen-by-vanessa-veselka/">publishers</a> quote Cara Hoffman, founding editor, <em>The Anarchist Review of 

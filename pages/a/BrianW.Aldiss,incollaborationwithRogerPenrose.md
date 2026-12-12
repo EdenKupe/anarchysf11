@@ -7,6 +7,10 @@ tags:
 - book
 title: "Brian W. Aldiss, in collaboration with Roger Penrose - White Mars; or, The  Mind
   Set Free. A 21st-Century Utopia (1999)"
+creator: "Brian W. Aldiss, in collaboration with Roger Penrose"
+work: "White Mars; or, The Mind Set Free. A 21st-Century Utopia (1999)"
+filedBy: creator
+sortKey: "Aldiss, Brian W., in collaboration with Roger Penrose"
 ---
 
 A Mars colony is cut off from contact with Earth, and seeks to create a new utopian society from scratch; meanwhile there are parallel stories regarding the discovery that the Martian mountain Olympus Mons is  actually a gigantic sentient being, the quest for the particle we now know to be  the Higgs boson, and the nature of consciousness. As a novel it's a  disappointing failure through trying to cram so much into too small a space. Nevertheless, the utopian aspects have definite interest.

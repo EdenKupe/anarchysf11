@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Dan Clore - "
+creator: "Dan Clore"
+work: ""
+filedBy: creator
+sortKey: "Clore, Dan"
 ---
 
 Dan Clore published online a list of '<a href="https://web.archive.org/web/20090319164931/http:/www.nolanchart.com/article4700.html">Anarchist & Libertarian Socialist Societies in Utopian & Science Fiction</a>' as early as 2001, and a revised version as '<a href="https://web.archive.org/web/20090319164931/http:/www.nolanchart.com/article4700.html">Essential 

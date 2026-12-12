@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Yakov Protazanov - Aelita"
+creator: "Yakov Protazanov"
+work: "Aelita"
+filedBy: work
+sortKey: "Aelita"
 ---
 
 Influential early SF film, but more style than substance. An engineer dreams of travelling to Mars by rocket, falling in love with its queen Aelita, then leading an uprising to establish a Union of Soviet Socialist Martian Republics. 'Quaint' might be the word.

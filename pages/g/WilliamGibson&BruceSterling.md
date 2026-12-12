@@ -6,6 +6,10 @@ tags:
 - G
 - book
 title: "William Gibson & Bruce Sterling - The Difference Engine"
+creator: "William Gibson & Bruce Sterling"
+work: "The Difference Engine"
+filedBy: creator
+sortKey: "Gibson, William & Bruce Sterling"
 ---
 
 Included in  Killjoy's list (see bibliography) of stories that feature sympathetic  anarchist characters.

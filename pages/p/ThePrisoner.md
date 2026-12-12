@@ -6,6 +6,10 @@ tags:
 - P
 - TV
 title: "Patrick McGoohan - The Prisoner"
+creator: "Patrick McGoohan"
+work: "The Prisoner"
+filedBy: work
+sortKey: "Prisoner, The"
 ---
 
 "I am not a number. I am a free man!"

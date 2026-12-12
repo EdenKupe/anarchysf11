@@ -6,6 +6,10 @@ tags:
 - S
 - TV
 title: "Gene Roddenberry - Star Trek: The Next Generation"
+creator: "Gene Roddenberry"
+work: "Star Trek: The Next Generation"
+filedBy: work
+sortKey: "Star Trek: The Next Generation"
 ---
 
 The first sequel TV series, set nearly a century after the  action of the original. Episode 18 of series 3, 'Allegiance', includes an alien  described as an anarchist who rejects any kind of authority; the stereotype is  the crudest, with the alien being essentially feral, wolf-like, and inclined to  unprovoked violence.

@@ -6,6 +6,10 @@ tags:
 - N
 - film
 title: "William F. Claxton - Night of the Lepus"
+creator: "William F. Claxton"
+work: "Night of the Lepus"
+filedBy: work
+sortKey: "Night of the Lepus"
 ---
 
 Preposterous story of killer giant rabbits.

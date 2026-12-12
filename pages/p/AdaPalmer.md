@@ -6,6 +6,10 @@ tags:
 - P
 - book
 title: "Ada Palmer - Too Like the Lightning"
+creator: "Ada Palmer"
+work: "Too Like the Lightning"
+filedBy: creator
+sortKey: "Palmer, Ada"
 ---
 
 This is the first volume of an innovative and (perhaps overly?) complex tetralogy, in course of publication. Notably it features a post-capitalist world 400 years hence in which the nation state no longer exists, discussion of religion is disallowed, and gender attribution is largely irrelevant. Organisation is organised by macro-scale affinity groups operating sundry polities which people can opt into or out of. There is also much interplay with the world of the 18th century Enlightenment, with intelligent discussion of notable figures such as Diderot and de Sade.

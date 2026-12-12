@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "Christopher Nolan - The Dark Knight"
+creator: "Christopher Nolan"
+work: "The Dark Knight"
+filedBy: work
+sortKey: "Dark Knight, The"
 ---
 
 Bruce Wayne/Batman, Lieutenant James Gordon and  enthusiastic new District Attorney Harvey Dent seek to eliminate  organized crime in Gotham City, but the sociopathic Joker carries out a  dastardly scheme to turn Dent into a villain and Batman into a public  enemy. According to <a href="http://www.sf-encyclopedia.com/entry/batman_film">SFE</a>, this  film is "Widely regarded as the finest Superhero film ever made".

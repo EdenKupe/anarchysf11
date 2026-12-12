@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "John Hackett - The Third World War: August 1985: A Future History"
+creator: "John Hackett"
+work: "The Third World War: August 1985: A Future History"
+filedBy: creator
+sortKey: "Hackett, John"
 ---
 
 This well-known future-war story, by a team of top-rank  militarists, involves a limited nuclear engagement in which Birmingham and Minsk  are destroyed; the war concludes with Communism wiped off the face of the earth.

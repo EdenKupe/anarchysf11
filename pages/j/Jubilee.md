@@ -6,6 +6,10 @@ tags:
 - J
 - film
 title: "Derek Jarman - Jubilee"
+creator: "Derek Jarman"
+work: "Jubilee"
+filedBy: work
+sortKey: "Jubilee"
 ---
 
 More or less coincident with the silver jubilee of the  UK's Queen Elizabeth II, Queen Elizabeth I is transported forward in time by  John Dee, to experience a punk view of an anarchic London.

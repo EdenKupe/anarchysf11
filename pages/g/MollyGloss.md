@@ -6,6 +6,10 @@ tags:
 - G
 - book
 title: "Molly Gloss - The Dazzle of Day"
+creator: "Molly Gloss"
+work: "The Dazzle of Day"
+filedBy: creator
+sortKey: "Gloss, Molly"
 ---
 
 Quakerism and Esperanto (again) in space, but  disappointingly cool as sf, no matter how well written. Included in the <a href="http://thinkgalactic.org/reading-lists/by-author/">Think Galactic</a>  reading list.

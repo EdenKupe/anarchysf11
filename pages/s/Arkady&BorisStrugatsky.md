@@ -7,6 +7,10 @@ tags:
 - book
 title: "Arkady & Boris Strugatsky - Hard to be a God (1964); Roadside Picnic (1971);
   The Doomed City (1989)"
+creator: "Arkady & Boris Strugatsky"
+work: "Hard to be a God (1964); Roadside Picnic (1971); The Doomed City (1989)"
+filedBy: creator
+sortKey: "Strugatsky, Arkady & Boris"
 ---
 
 The earlier two novels were recommended by Zeke <a href="https://seesharppress.wordpress.com/2017/09/11/review-the-doomed-city-by-arkady-and-boris-strugatsky/"> Teflon</a> in 2017 as entry points for readers new to the Strugatsky brothers.  Both are included in Bould's _Red Planets_  reading list.

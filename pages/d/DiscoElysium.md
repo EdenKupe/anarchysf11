@@ -6,6 +6,10 @@ tags:
 - D
 - other
 title: "Robert Kurvitz - Disco Elysium"
+creator: "Robert Kurvitz"
+work: "Disco Elysium"
+filedBy: work
+sortKey: "Disco Elysium"
 ---
 
 Created by Estonian studio Za/um, this is a dialogue-heavy video game set in a fictional world.

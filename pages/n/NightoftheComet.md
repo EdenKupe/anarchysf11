@@ -6,6 +6,10 @@ tags:
 - N
 - film
 title: "Thom Eberhardt - Night of the Comet"
+creator: "Thom Eberhardt"
+work: "Night of the Comet"
+filedBy: work
+sortKey: "Night of the Comet"
 ---
 
 Earth passes through the tail of a comet, reducing most of  humanity to red dust, but leaving a few zombies, some unscrupulous scientists,  and a couple of teenage girls and a boy they meet, who outwit the bad guys, with  irrepressible good humour.

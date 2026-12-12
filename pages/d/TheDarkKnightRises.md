@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "Christopher Nolan - The Dark Knight Rises"
+creator: "Christopher Nolan"
+work: "The Dark Knight Rises"
+filedBy: work
+sortKey: "Dark Knight Rises, The"
 ---
 
 Set eight years after the previous film, Batman comes out of  retirement to take on the imposing figure of Bane, and save Gotham  City from nuclear destruction; Catwoman is also featured, and Robin  introduced.

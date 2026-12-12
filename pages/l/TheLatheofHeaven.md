@@ -6,6 +6,10 @@ tags:
 - L
 - film
 title: "David Loxton and Fred Barzyk - The Lathe of Heaven"
+creator: "David Loxton and Fred Barzyk"
+work: "The Lathe of Heaven"
+filedBy: work
+sortKey: "Lathe of Heaven, The"
 ---
 
 Adaptation of Ursula Le Guin's novel of the same name. Le Guin herself worked on the movie as creative consultant, and it's said to be the only adaptation of one of her works with which she was happy.

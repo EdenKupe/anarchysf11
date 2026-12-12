@@ -6,6 +6,10 @@ tags:
 - K
 - book
 title: "Dani Kollin and Eytan Kollin - The Unincorporated Man"
+creator: "Dani Kollin and Eytan Kollin"
+work: "The Unincorporated Man"
+filedBy: creator
+sortKey: "Kollin, Dani and Eytan Kollin"
 ---
 
 Depicts a 24th century world in which everyone is literally an individual corporation, in which they themselves may be just one shareholder among many. A 21st century character is revived from cryonic storage, and as the only unincorporated human is able to inspire a global revolution, to overthrow this system.

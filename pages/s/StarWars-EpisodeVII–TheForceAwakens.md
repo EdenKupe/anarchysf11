@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "J.J. Abrams - Star Wars: Episode VII – The Force Awakens"
+creator: "J.J. Abrams"
+work: "Star Wars: Episode VII – The Force Awakens"
+filedBy: work
+sortKey: "Star Wars: Episode VII – The Force Awakens"
 ---
 
 The first instalment of the sequel trilogy; seen as a  return to form.

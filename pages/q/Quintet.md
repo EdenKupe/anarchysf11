@@ -6,6 +6,10 @@ tags:
 - Q
 - film
 title: "Robert Altman - Quintet"
+creator: "Robert Altman"
+work: "Quintet"
+filedBy: work
+sortKey: "Quintet"
 ---
 
 Atmospheric post-apocalyptic drama set in the arctic tundra of a new ice age,  featuring the players of a deadly game.

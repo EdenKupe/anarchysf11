@@ -6,6 +6,10 @@ tags:
 - U
 - TV
 title: "R.T. Thorne - Utopia Falls"
+creator: "R.T. Thorne"
+work: "Utopia Falls"
+filedBy: work
+sortKey: "Utopia Falls"
 ---
 
 Canadian YA dystopian future fiction, unlucky enough to launch just as the Covid pandemic began, leading to its never reaching a second season, though this had clearly been the intention. Somewhat simplistic, but probably no more so than much YA fiction. Not anarchist, but clearly leftist, intersectional, and activist.

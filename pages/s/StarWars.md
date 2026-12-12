@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "George Lucas - Star  Wars (later retitled Star Wars: Episode IV – A New Hope)"
+creator: "George Lucas"
+work: "Star Wars (later retitled Star Wars: Episode IV – A New Hope)"
+filedBy: work
+sortKey: "Star Wars (later retitled Star Wars: Episode IV – A New Hope)"
 ---
 
 The Rebel Alliance, led by Princess Leia, attempts to  destroy the Galactic Empire's space station, the Death Star.

@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Christopher Brown - Tropic of Kansas"
+creator: "Christopher Brown"
+work: "Tropic of Kansas"
+filedBy: creator
+sortKey: "Brown, Christopher"
 ---
 
 Included in Teflon's <a href="https://seesharppress.wordpress.com/2013/10/24/anarchist-science-fiction-favorite-novels/">Anarchist Science Fiction: Essential Novels</a>, where it's described as "A 

@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "John Barnes - The Man who Pulled down the Sky"
+creator: "John Barnes"
+work: "The Man who Pulled down the Sky"
+filedBy: creator
+sortKey: "Barnes, John"
 ---
 
 ". . . full of crypto-Anarchism', according to a poster to anarchysf. 'The dominant space colony is organized into IWW divisions so to speak.  Each group of seven lives together makes communal decisions and lives bisexually with each other as a family unit comprised of seven. The main character is sent back to Earth to start an uprising that is organized along anarcho-communal lines against the Earth Administration."

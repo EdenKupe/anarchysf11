@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "David Cronenberg - Scanners"
+creator: "David Cronenberg"
+work: "Scanners"
+filedBy: work
+sortKey: "Scanners"
 ---
 
 Mutant telepaths vying for power.

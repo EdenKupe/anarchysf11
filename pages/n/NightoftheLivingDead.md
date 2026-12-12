@@ -6,6 +6,10 @@ tags:
 - N
 - film
 title: "George A. Romero - Night of the Living Dead"
+creator: "George A. Romero"
+work: "Night of the Living Dead"
+filedBy: work
+sortKey: "Night of the Living Dead"
 ---
 
 Classic zombie movie, the newly dead apparently revivified  by unexplained radiation from a returning Venus probe.

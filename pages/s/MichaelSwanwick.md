@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Michael Swanwick - Vacuum Flowers (1987); The Iron Dragon's Daughter (1994)"
+creator: "Michael Swanwick"
+work: "Vacuum Flowers (1987); The Iron Dragon's Daughter (1994)"
+filedBy: creator
+sortKey: "Swanwick, Michael"
 ---
 
 _Vacuum Flowers_ is included in the <a href="http://www.librarything.com/work/188249/book/50433890">56aInfoshop</a>  library. In the first chapter there are throwaway references to streets named  Bakuninstrasse and Kropotkinkorridor, as well as a Berkmangallerie, but nothing  further is made of these.

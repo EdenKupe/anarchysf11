@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Richard Kelly - Southland Tales"
+creator: "Richard Kelly"
+work: "Southland Tales"
+filedBy: work
+sortKey: "Southland Tales"
 ---
 
 Really, don't waste your time with this movie, for which  I'm not going to provide even a single sentence plot summary. It's incoherent  drivel.

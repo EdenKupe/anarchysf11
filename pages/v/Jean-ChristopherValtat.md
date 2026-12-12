@@ -6,6 +6,10 @@ tags:
 - V
 - book
 title: "Jean-Christopher Valtat - Aurorarama (2010); Luminous Chaos (2013)"
+creator: "Jean-Christopher Valtat"
+work: "Aurorarama (2010); Luminous Chaos (2013)"
+filedBy: creator
+sortKey: "Valtat, Jean-Christopher"
 ---
 
 _Aurorarama_ is polished steampunk set in a 'New Venice' in the Arctic c. 1908. Some characters are anarchists, but of the 'propaganda by the deed' school in favour at the time (or in steampunk time): a trope acknowledged by the author as "clichéd", in an interview published as postscript to the novel. Valtat further says:

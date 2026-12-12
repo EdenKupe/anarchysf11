@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Denis Villeneuve - Arrival"
+creator: "Denis Villeneuve"
+work: "Arrival"
+filedBy: work
+sortKey: "Arrival"
 ---
 
 First contact story, featuring contrasting perceptions of time, based on a short story by Ted Chiang.

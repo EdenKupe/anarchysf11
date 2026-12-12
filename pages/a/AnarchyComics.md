@@ -6,6 +6,10 @@ tags:
 - A
 - other
 title: "Anarchy Comics"
+creator: ""
+work: "Anarchy Comics"
+filedBy: work
+sortKey: "Anarchy Comics"
 ---
 
 Just four issues were published, but all are still entertaining. There are comic  strips with SF content in three of the four, most notably by Paul Mavrides and  Jay Kinney.

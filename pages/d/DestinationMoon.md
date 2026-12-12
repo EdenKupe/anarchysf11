@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "Irving Pichel - Destination Moon"
+creator: "Irving Pichel"
+work: "Destination Moon"
+filedBy: work
+sortKey: "Destination Moon"
 ---
 
 Historically important as the first serious attempt at portraying a mission to  the moon, a major difference from what eventually happened in the 1960s being  that in the film it was private enterprise that ran the show. Loosely based on _Rocketship Galileo_, by Robert Heinlein, who acted as technical advisor to  the film

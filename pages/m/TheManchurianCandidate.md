@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Jonathan Demme - The Manchurian Candidate"
+creator: "Jonathan Demme"
+work: "The Manchurian Candidate"
+filedBy: work
+sortKey: "Manchurian Candidate, The"
 ---
 
 Second film version of the Richard Condon novel; political  thriller about Gulf War veterans with implanted nanotech command devices that  will oblige them to kill when prompted, with one of the vets intended for a  presidential assassin.

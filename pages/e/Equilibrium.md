@@ -6,6 +6,10 @@ tags:
 - E
 - film
 title: "Kurt Wimmer - Equilibrium"
+creator: "Kurt Wimmer"
+work: "Equilibrium"
+filedBy: work
+sortKey: "Equilibrium"
 ---
 
 Multiply-derivative and pointless dystopian yarn, so corny  it's boring.

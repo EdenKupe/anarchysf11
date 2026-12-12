@@ -7,6 +7,10 @@ tags:
 - book
 title: "Michael Chabon - The Amazing Adventures of Kavalier & Clay (2000); The Yiddish
   Policemen's Union (2007)"
+creator: "Michael Chabon"
+work: "The Amazing Adventures of Kavalier & Clay (2000); The Yiddish Policemen's Union (2007)"
+filedBy: creator
+sortKey: "Chabon, Michael"
 ---
 
 <em>Kavalier & Clay </em>isn't sf, but superhero comic books are centre stage to the novel, set in the so-called Golden Age of the genre. Endorsed by <a href="http://www.openculture.com/2016/05/books-that-ursula-k-le-guin-likes-and-wants-you-to-read.html"> Ursula Le Guin</a>, who in 2007 wrote 

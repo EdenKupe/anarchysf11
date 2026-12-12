@@ -6,6 +6,10 @@ tags:
 - Q
 - film
 title: "Geoff Murphy - The  Quiet Earth"
+creator: "Geoff Murphy"
+work: "The Quiet Earth"
+filedBy: work
+sortKey: "Quiet Earth, The"
 ---
 
 A cataclysmic event that has caused humankind to disappear overnight leaves  three survivors, all of whom had died at the moment of the "effect" and been  reborn, one being a scientist who had taken an overdose in guilt at his part in  causing the catastrophe.

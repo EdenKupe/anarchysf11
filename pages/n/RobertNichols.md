@@ -6,6 +6,10 @@ tags:
 - N
 - book
 title: "Robert Nichols - Daily Lives in Nghsi-Altai (1977–9);  Red Shift (1977)"
+creator: "Robert Nichols"
+work: "Daily Lives in Nghsi-Altai (1977–9); Red Shift (1977)"
+filedBy: creator
+sortKey: "Nichols, Robert"
 ---
 
 _Daily Lives_ is a short tetralogy, set in a near-future alternate-world central Asian land. Strong on ecological and (unusually) traditional-religious values, the anarchist influence is explicitly acknowledged. Written in a fragmented, poetic and impressionistic style, it's an interesting and important modern utopia. _Daily Lives_ is preceded by an introductory work, _Red Shift_, in  which characters include 'Errico Malatesta' and 'Sandy Berkman'.

@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Rivers Solomon - An Unkindness of Ghosts (2017); Sorrowland (2021)"
+creator: "Rivers Solomon"
+work: "An Unkindness of Ghosts (2017); Sorrowland (2021)"
+filedBy: creator
+sortKey: "Solomon, Rivers"
 ---
 
 _Unkindness_ depicts rebellion against tyranny aboard a generation starship. Fairly familiar territory, but this is an exceptional debut novel with a very original take, and a fierce and feisty protagonist.

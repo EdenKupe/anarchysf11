@@ -6,6 +6,10 @@ tags:
 - R
 - book
 title: "Philip Reeve - Mortal Engines"
+creator: "Philip Reeve"
+work: "Mortal Engines"
+filedBy: creator
+sortKey: "Reeve, Philip"
 ---
 
 YA novel set in a post-apocalyptic world in which cities have been mounted on  wheels and are roaming the world predating on each other; London is the featured  'traction city'.

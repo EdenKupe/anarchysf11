@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "Stephen Tolkin - Daybreak"
+creator: "Stephen Tolkin"
+work: "Daybreak"
+filedBy: work
+sortKey: "Daybreak"
 ---
 
 Resistance grows in a near-future where people with an HIV-like  infection are held in a quarantine more like a concentration camp.

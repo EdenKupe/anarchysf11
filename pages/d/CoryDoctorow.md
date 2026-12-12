@@ -9,6 +9,10 @@ title: "Cory Doctorow - Down and Out in the Magic  Kingdom (2003);  Someone Come
   to Town, Someone Leaves Town (2005);  Little Brother  (2008);  Makers (2009);  For
   the Win (2010);  The Great Big Beautiful Tomorrow (2011);  Pirate  Cinema (2013);  Homeland
   (2013); Walkaway (2017); Radicalized (2019); The Lost Cause (2023)"
+creator: "Cory Doctorow"
+work: "Down and Out in the Magic Kingdom (2003); Someone Comes to Town, Someone Leaves Town (2005); Little Brother (2008); Makers (2009); For the Win (2010); The Great Big Beautiful Tomorrow (2011); Pirate Cinema (2013); Homeland (2013); Walkaway (2017); Radicalized (2019); The Lost Cause (2023)"
+filedBy: creator
+sortKey: "Doctorow, Cory"
 ---
 
 The two earlier novels were both recommended by <a href="http://nwsfsnews.blogspot.com/2009/10/i-wanna-read-sf-anarchy.html"> Common Action</a> at the panel "Beyond The Dispossessed: Anarchism and Science  Fiction" at the Seattle Anarchist Bookfair in October 2009.

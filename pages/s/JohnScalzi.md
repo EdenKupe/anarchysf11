@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "John Scalzi - Fuzzy Nation (2011); Redshirts (2012); Lock In (2014)"
+creator: "John Scalzi"
+work: "Fuzzy Nation (2011); Redshirts (2012); Lock In (2014)"
+filedBy: creator
+sortKey: "Scalzi, John"
 ---
 
 _Fuzzy Nation_ is a re-envisioning of H. Beam Piper's *Little Fuzzy*. A fine comic SF novel, highly recommended by Zeke Teflon at the [See Sharp Press blog](https://seesharppress.wordpress.com/2015/11/27/recommended-science-fiction-books-as-holiday-gifts/).

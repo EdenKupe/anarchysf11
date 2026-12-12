@@ -6,6 +6,10 @@ tags:
 - W
 - film
 title: "Barry Shear - Wild in the Streets"
+creator: "Barry Shear"
+work: "Wild in the Streets"
+filedBy: work
+sortKey: "Wild in the Streets"
 ---
 
 A pop teen idol builds a mass movement, gets the law  changed, and winds up President of the USA at the age of 24, implementing the  countercultural lifestyle of the era.

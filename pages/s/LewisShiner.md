@@ -7,6 +7,10 @@ tags:
 - book
 title: "Lewis Shiner - Frontera (1984); Deserted Cities of the Heart (1988); Slam
   (1990)"
+creator: "Lewis Shiner"
+work: "Frontera (1984); Deserted Cities of the Heart (1988); Slam (1990)"
+filedBy: creator
+sortKey: "Shiner, Lewis"
 ---
 
 _Frontera_ was one of the first cyberpunk novels, and  was among those discussed by Donahoo and Etheridge in their 1992 <a href="https://books.google.co.uk/books?id=jIOa_XhDNLMC&amp;pg=PT168&amp;lpg=PT168&amp;dq=&quot;Lewis+Shiner+and+the+'Good'+Anarchist&quot;&amp;source=bl&amp;ots=SuW2VPiDhP&amp;sig=5ZFAdy0B4exQxb9dbLGAD9kzuBU&amp;hl=en&amp;sa=X&amp;ei=FtuZVIXIFam07gaFy4HYDg&amp;ved=0CCMQ6AEwAA#v=onepage&amp;q=&quot;Lewis Shin"> 'Lewis Shiner and the "Good" Anarchist'</a>.

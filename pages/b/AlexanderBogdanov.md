@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Alexander Bogdanov - Red Star"
+creator: "Alexander Bogdanov"
+work: "Red Star"
+filedBy: creator
+sortKey: "Bogdanov, Alexander"
 ---
 
 Socialist utopia on Mars, written by an early Bolshevik not long after the 1905  revolution.

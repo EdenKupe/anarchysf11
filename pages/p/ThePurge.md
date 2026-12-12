@@ -6,6 +6,10 @@ tags:
 - P
 - film
 title: "James DeMonaco - The  Purge"
+creator: "James DeMonaco"
+work: "The Purge"
+filedBy: work
+sortKey: "Purge, The"
 ---
 
 On Purge Night, when the near-future US government  legalises crime for 12 hours in the hope of reducing the numbers of proles, a  wealthy family find themselves the focus of attention of a group of marauding  resentful neighbours.

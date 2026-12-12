@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "Frank Herbert - Dune novels"
+creator: "Frank Herbert"
+work: "Dune novels"
+filedBy: creator
+sortKey: "Herbert, Frank"
 ---
 
 Herbert was  "immensely  and constantly critical of government", lived on a sustainable land project, and  "developed the idea of technopeasantry, a precursor to post-civilized theory and  the appropriate technology movements" (Killjoy, 2009). The Dune novels were among the first to explore  ecological sf.

@@ -6,6 +6,10 @@ tags:
 - O
 - film
 title: "Keiichi Sugiyama - Origin: Spirits of the Past (銀色の髪のアギト)"
+creator: "Keiichi Sugiyama"
+work: "Origin: Spirits of the Past (銀色の髪のアギト)"
+filedBy: work
+sortKey: "Origin: Spirits of the Past (銀色の髪のアギト)"
 ---
 
 Global civilisation has collapsed, following a failed  attempt at geo-engineering, which covers the world in sentient trees.  Individuals brought forward from the past seek to reverse the process, but  eventually realise the future is to live in harmony with the mutant trees.

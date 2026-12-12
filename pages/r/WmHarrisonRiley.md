@@ -6,6 +6,10 @@ tags:
 - R
 - book
 title: "Wm Harrison Riley - 'A Visitor from Luna'"
+creator: "Wm Harrison Riley"
+work: "'A Visitor from Luna'"
+filedBy: creator
+sortKey: "Riley, Wm Harrison"
 ---
 
 Short published in _Freedom_. The lunar visitor is disappointed with Earth, and moves on.

@@ -7,6 +7,10 @@ tags:
 - film
 title: "Roger Corman - Gas-s-s-s,  or It Became Necessary to Destroy the World in
   Order to Save It"
+creator: "Roger Corman"
+work: "Gas-s-s-s, or It Became Necessary to Destroy the World in Order to Save It"
+filedBy: work
+sortKey: "Gas-s-s-s, or It Became Necessary to Destroy the World in Order to Save It"
 ---
 
 Feeble countercultural light comedy, set in a world where  everyone over the age of 25 has been killed by a leak of poison gas.

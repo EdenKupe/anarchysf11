@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Anthony Burgess - A Clockwork Orange (1962); 1985 (1978)"
+creator: "Anthony Burgess"
+work: "A Clockwork Orange (1962); 1985 (1978)"
+filedBy: creator
+sortKey: "Burgess, Anthony"
 ---
 
 Burgess himself responded in the pages of <em>Freedom</em> to a review by Nicolas Walter of the film of his book. The novel concerns a violent delinquent youth who is forcibly conditioned to non-violent behaviour at the cost of his absorbing pleasure in music; he is eventually reconditioned to his old behaviour patterns. The near-anarchistic moral of the story is made explicit by Burgess in his later work, _1985_, which includes comments on <em>A Clockwork Orange</em>:

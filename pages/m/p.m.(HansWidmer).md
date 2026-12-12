@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "p.m. (Hans Widmer) - bolo'bolo (1983); Akiba"
+creator: "p.m. (Hans Widmer)"
+work: "bolo'bolo (1983); Akiba"
+filedBy: creator
+sortKey: "M., P. (Hans Widmer)"
 ---
 
 _bolo'bolo_ is an interesting speculative utopia, more an  extended essay than a work of fiction—but certainly worth reading in this  context. Killjoy  says it is "considered one of the primary anarchist utopia novels", and in  2013 the same critic wrote that "P.M.'s society is perhaps the one I'm most  drawn to" . . .

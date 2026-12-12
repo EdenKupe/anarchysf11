@@ -12,6 +12,10 @@ title: "Michael Moorcock - The Black Corridor (1969); Breakfast in the Ruins. A 
   Nomad of Time (1982, comprising The Warlord of the Air (1971), The Land Leviathan
   (1974), and The Steel Tsar (1981)); The Opium General and Other Stories (1984);
   The Dancers at the End of Time (1993—originally published in three volumes, 1972–1976)"
+creator: "Michael Moorcock"
+work: "The Black Corridor (1969); Breakfast in the Ruins. A Novel of Inhumanity (1971); The Adventures of Una Persson and Catherine Cornelius in the Twentieth Century. A Romance (1976); The Cornelius Chronicles (1977); Gloriana, or The Unfulfill'd Queen (1978); The Entropy Tango. A Comic Romance (1980); The Nomad of Time (1982, comprising The Warlord of the Air (1971), The Land Leviathan (1974), and The Steel Tsar (1981)); The Opium General and Other Stories (1984); The Dancers at the End of Time (1993—originally published in three volumes, 1972–1976)"
+filedBy: creator
+sortKey: "Moorcock, Michael"
 ---
 
 Michael Moorcock, described by Vittorio Curtoni as a "bizarre beatnik figure" (25), has been involved in politics for much of his life, having been first attracted, by his own account, by the anarchist movement of the 1950s (Moorcock 1983: 12). At that time he used to attend anarchist meetings in Brylcreemed hair, blazer, tie and flannels, rather than orthodox bohemian wear; contrariwise he would wear beatnik clothes to a church fete (ibid.: 75). He later joined successively Labour, Liberal, and Labour parties, finally reverting to anarchism.

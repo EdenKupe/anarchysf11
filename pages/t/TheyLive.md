@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "John Carpenter - They Live"
+creator: "John Carpenter"
+work: "They Live"
+filedBy: work
+sortKey: "They Live"
 ---
 
 B-movie-style satirical take on aliens  controlling the world through broadcast media, exposed by a group  with special sunglasses that reveal the aliens' true form and expose  the ubiquitous subliminal commands to obey, consume, reproduce, and  conform. Unsubtle, and too much action at the expense of developing  the concept.

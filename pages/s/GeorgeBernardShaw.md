@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "George Bernard Shaw - Back to Methuselah"
+creator: "George Bernard Shaw"
+work: "Back to Methuselah"
+filedBy: creator
+sortKey: "Shaw, George Bernard"
 ---
 
 Shaw was familiar with anarchist literature—references to Godwin, Bakunin, Proudhon, Kropotkin, Tucker, and Tolstoy abound in his work; among these he was on fairly close personal terms with Kropotkin and Tucker; and in the 1880s he was familiar with British anarchists such as Charlotte Wilson, Henry Seymour and Joseph Lane.

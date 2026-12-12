@@ -6,6 +6,10 @@ tags:
 - R
 - film
 title: "Alex Cox - Repo Man"
+creator: "Alex Cox"
+work: "Repo Man"
+filedBy: work
+sortKey: "Repo Man"
 ---
 
 Increasingly improbable adventures of a repo  man in Los Angeles involving government agents and, apparently,  aliens. Full of "punk aesthetics and black humour", as <a href="http://www.sf-encyclopedia.com/entry/repo_man">SFE</a> puts  it.

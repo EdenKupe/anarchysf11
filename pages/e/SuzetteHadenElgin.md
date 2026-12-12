@@ -6,6 +6,10 @@ tags:
 - E
 - book
 title: "Suzette Haden Elgin - Native Tongue"
+creator: "Suzette Haden Elgin"
+work: "Native Tongue"
+filedBy: creator
+sortKey: "Elgin, Suzette Haden"
 ---
 
 A patriarchal dystopia in which the significant novum is the development by women of a distinct language for their exclusive use. 

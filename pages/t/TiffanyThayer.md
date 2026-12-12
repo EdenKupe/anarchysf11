@@ -6,6 +6,10 @@ tags:
 - T
 - book
 title: "Tiffany Thayer - Doctor Arnoldi"
+creator: "Tiffany Thayer"
+work: "Doctor Arnoldi"
+filedBy: creator
+sortKey: "Thayer, Tiffany"
 ---
 
 _Doctor Arnoldi_ is an extreme black comedy, in which the premise is that not only do people stop dying, but they become unkillable, so that in very little time at all the world is covered in living corpses, society completely disintegrates, and the survivors enthusiastically embrace cannibalism, before others escape the planet by rocket.

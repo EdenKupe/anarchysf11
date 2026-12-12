@@ -6,6 +6,10 @@ tags:
 - P
 - film
 title: "Anja Kirschner - Polly II - Plan for a Revolution in Docklands"
+creator: "Anja Kirschner"
+work: "Polly II - Plan for a Revolution in Docklands"
+filedBy: work
+sortKey: "Polly II - Plan for a Revolution in Docklands"
 ---
 
 Ambitious <a href="https://vimeo.com/553524915">short film</a> set in a submerged Docklands in east London, with a cast of local amateur actors and housing activists. The Polly reference is to the sequel to John Gay's 1727 _Beggar's Opera_. The imagined insurrection is easily read as a comment on the social struggles against gentrification and privatisation.

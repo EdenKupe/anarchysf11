@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Jack Williamson - 'The Equalizer' (1947); 'With Folded Hands . . .' (1947)"
+creator: "Jack Williamson"
+work: "'The Equalizer' (1947); 'With Folded Hands . . .' (1947)"
+filedBy: creator
+sortKey: "Williamson, Jack"
 ---
 
 In 'The Equalizer' an interstellar task force returns to earth after 20 years in space, to find the world transformed by the discovery of a cheap and limitless power source—governments and nations have been rendered superfluous in what is, loosely, an anarchist utopia made possible by technology. There is an administration called the Brotherhood, however, subscribed to voluntarily, and with unpaid elected officers, whose functions are exclusively constructive—running schools, hospitals, libraries, &c.

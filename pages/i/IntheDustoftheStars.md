@@ -6,6 +6,10 @@ tags:
 - I
 - film
 title: "Gottfried Kolditz - In the Dust of the Stars"
+creator: "Gottfried Kolditz"
+work: "In the Dust of the Stars"
+filedBy: work
+sortKey: "In the Dust of the Stars"
 ---
 
 A spaceship responds to a mayday call from a distant  planet, and on arrival finds an apparently contented hedonistic society, then  discovers that in fact the mayday was sent by the enslaved indigenous  population. The slaves revolt.

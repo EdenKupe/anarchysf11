@@ -7,6 +7,10 @@ tags:
 - book
 title: "Ricardo Mella - 'La nueva utopía (novela imaginaria)' ('The New Utopia
   (imaginary novel)'; not yet translated)"
+creator: "Ricardo Mella"
+work: "'La nueva utopía (novela imaginaria)' ('The New Utopia (imaginary novel)'; not yet translated)"
+filedBy: creator
+sortKey: "Mella, Ricardo"
 ---
 
 Nettlau describes it as "collectiviste  anarchiste". Ramos-Gorostiza, quoted in  <a href="http://publish.lib.umd.edu/scifi/article/view/278/41"> Rodríguez</a>, notes that,  for Mella "the new order is fundamentally urban. New Utopia is a 'great city'  and a modern one. It has solid and functional aesthetics and iron and electrical  forces that are its defining features." This utopia lacks any narrative framework.

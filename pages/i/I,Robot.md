@@ -6,6 +6,10 @@ tags:
 - I
 - film
 title: "Alex Proyas - I, Robot"
+creator: "Alex Proyas"
+work: "I, Robot"
+filedBy: work
+sortKey: "I, Robot"
 ---
 
 Taken at face value, this is a reasonably thoughtful film about robot  consciousness and will, only claiming to be "suggested by" the classic short  story collection by Isaac Asimov, though it uses the names of some of Asimov's  characters, and the famous three laws of robotics are strongly featured.

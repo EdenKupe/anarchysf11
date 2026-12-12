@@ -6,6 +6,10 @@ tags:
 - F
 - book
 title: "Dave Freer - Cloud-Castles"
+creator: "Dave Freer"
+work: "Cloud-Castles"
+filedBy: creator
+sortKey: "Freer, Dave"
 ---
 
 Coming of age yarn set in the upper atmosphere of a gas giant, warmly humorous, and written in Australian English, befitting the essentially anti-authoritarian Australian culture depicted. Winner of the 2023 

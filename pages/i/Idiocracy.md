@@ -6,6 +6,10 @@ tags:
 - I
 - film
 title: "Mike Judge - Idiocracy"
+creator: "Mike Judge"
+work: "Idiocracy"
+filedBy: work
+sortKey: "Idiocracy"
 ---
 
 Satire in which two people take part in an experiment in suspended animation,  only to wake up 500 years later in a vacuous dystopia where commercialism and  anti-intellectualism have run rampant, and society is devoid of any sense of  justice or human rights.

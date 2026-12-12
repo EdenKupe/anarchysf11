@@ -6,6 +6,10 @@ tags:
 - MISC.
 - film
 title: "Terry Gilliam - 12 Monkeys"
+creator: "Terry Gilliam"
+work: "12 Monkeys"
+filedBy: work
+sortKey: "12 Monkeys"
 ---
 
 A time traveller sent back to 1996 to trace  the source of a virus that had wiped out five billion people is  haunted by his childhood memory of seeing the fatal shooting of his  own adult self. A feature-length re-envisioning of Chris Marker's  1962 short _La Jetée_.

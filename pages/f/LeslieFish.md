@@ -6,6 +6,10 @@ tags:
 - F
 - book
 title: "Leslie Fish - The Weight"
+creator: "Leslie Fish"
+work: "The Weight"
+filedBy: creator
+sortKey: "Fish, Leslie"
 ---
 
 Fan-published anarchist and feminist _Star Trek_ novel,  now virtually unobtainable. There's much on this at <a href="https://fanlore.org/wiki/The_Weight_Collected">fanlore.org</a>. 

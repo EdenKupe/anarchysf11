@@ -6,6 +6,10 @@ tags:
 - R
 - film
 title: "Gareth Edwards - Rogue One:     A Star Wars Story"
+creator: "Gareth Edwards"
+work: "Rogue One: A Star Wars Story"
+filedBy: work
+sortKey: "Rogue One: A Star Wars Story"
 ---
 
 Set immediately before the original film, _Rogue One_ follows a group of rebels on a mission to steal the plans for the Death Star  from the Empire's military Keep.

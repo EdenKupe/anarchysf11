@@ -6,6 +6,10 @@ tags:
 - E
 - book
 title: "Greg Egan - Permutation City (1994); Distress (1995); Diaspora (1997)"
+creator: "Greg Egan"
+work: "Permutation City (1994); Distress (1995); Diaspora (1997)"
+filedBy: creator
+sortKey: "Egan, Greg"
 ---
 
 <em>Permutation City</em> is  among books cited by Nick Mamatas in <em>The BASTARD Chronicles 2015</em> as hard  SF overwhelmed by religious allegory.

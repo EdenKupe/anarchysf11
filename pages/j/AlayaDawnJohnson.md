@@ -6,6 +6,10 @@ tags:
 - J
 - book
 title: "Alaya Dawn Johnson - The Summer Prince"
+creator: "Alaya Dawn Johnson"
+work: "The Summer Prince"
+filedBy: creator
+sortKey: "Johnson, Alaya Dawn"
 ---
 
 Richly-imagined YA novel set in a future matriarchal state in Brazil.

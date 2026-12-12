@@ -8,6 +8,10 @@ tags:
 title: "Eugen Richter - Pictures of the Socialistic  Future (Freely Adapted from
   Bebel) (1894; first published in 1891 as Sozialdemokratische Zukunftsbilder: frei
   nach Bebel"
+creator: "Eugen Richter"
+work: "Pictures of the Socialistic Future (Freely Adapted from Bebel) (1894; first published in 1891 as Sozialdemokratische Zukunftsbilder: frei nach Bebel"
+filedBy: creator
+sortKey: "Richter, Eugen"
 ---
 
 Surprisingly effective early  dystopia, depicting a diarist's progressive disenchantment with a near-future  socialist state.

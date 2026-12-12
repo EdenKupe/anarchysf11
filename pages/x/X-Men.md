@@ -6,6 +6,10 @@ tags:
 - X
 - film
 title: "Bryan Singer - X-Men"
+creator: "Bryan Singer"
+work: "X-Men"
+filedBy: work
+sortKey: "X-Men"
 ---
 
 A handful of mutants with superhuman powers  are fearfully distrusted by normal humans. Two mutants are drawn  into a conflict between two groups of mutants that have radically  different approaches to bringing about the acceptance of  mutant-kind.

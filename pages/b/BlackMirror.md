@@ -6,6 +6,10 @@ tags:
 - B
 - TV
 title: "Charlie Brooker - Black Mirror"
+creator: "Charlie Brooker"
+work: "Black Mirror"
+filedBy: work
+sortKey: "Black Mirror"
 ---
 
 Superlative near-future anthology series, each episode  free-standing, with different casts.

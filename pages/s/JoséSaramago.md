@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "José Saramago - Blindness (1995); Seeing (2004)"
+creator: "José Saramago"
+work: "Blindness (1995); Seeing (2004)"
+filedBy: creator
+sortKey: "Saramago, José"
 ---
 
 In _Blindness_ everyone suddenly and inexplicably  goes blind, and their world rapidly becomes a foul and smelly place where  everyone simply fends for themselves as best they can. In a _Guardian_ interview copied to the anarchysf mailing list in 2004 Ursula Le Guin, asked to  recommend modern authors who best represent the spirit of the Tao, singled out  Saramago for mention: "I think part of what appeals to me so much in the novels  of José Saramago is that his people go along with events without trying to  "master" them—they do by not doing. The woman who is  the central character of _Blindness_ is truly a great hero to me."

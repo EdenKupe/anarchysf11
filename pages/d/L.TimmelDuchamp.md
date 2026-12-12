@@ -7,6 +7,10 @@ tags:
 - book
 title: "L. Timmel Duchamp - The Marq'ssan Cycle   —Alanya to Alanya (2005),  Renegade
   (2006), Tsunami (2007),  Blood in the Fruit (2007), Stretto (2007)"
+creator: "L. Timmel Duchamp"
+work: "The Marq'ssan Cycle —Alanya to Alanya (2005), Renegade (2006), Tsunami (2007), Blood in the Fruit (2007), Stretto (2007)"
+filedBy: creator
+sortKey: "Duchamp, L. Timmel"
 ---
 
 Included in  Killjoy's list (see bibliography) of stories that explore anarchist societies. Also recommended by <a href="http://nwsfsnews.blogspot.com/2009/10/i-wanna-read-sf-anarchy.html"> Common Action</a> at the panel 'Beyond The Dispossessed: Anarchism and Science  Fiction' at the Seattle Anarchist Bookfair in October 2009.

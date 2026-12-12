@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "Mike Hodges - The Terminal Man"
+creator: "Mike Hodges"
+work: "The Terminal Man"
+filedBy: work
+sortKey: "The Terminal Man"
 ---
 
 An experiment in mind control on an individual with brain  damage, aimed at intercepting his potential violent behaviour while fitting,  goes badly wrong.

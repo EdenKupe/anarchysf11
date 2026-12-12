@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "Elio Petri - The Tenth Victim (La decima vittima)"
+creator: "Elio Petri"
+work: "The Tenth Victim (La decima vittima)"
+filedBy: work
+sortKey: "The Tenth Victim (La decima vittima)"
 ---
 
 Loose adaptation of Robert Sheckley's 'The Seventh  Victim'. Legalised murder as a game with a $1 million payoff.

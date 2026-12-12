@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "Gabriel Range - Death of a President"
+creator: "Gabriel Range"
+work: "Death of a President"
+filedBy: work
+sortKey: "Death of a President"
 ---
 
 (Then) near-future docudrama about the  assassination of US President George W. Bush.

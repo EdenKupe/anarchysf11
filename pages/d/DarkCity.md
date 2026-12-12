@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "Alex Proyas - Dark City"
+creator: "Alex Proyas"
+work: "Dark City"
+filedBy: work
+sortKey: "Dark City"
 ---
 
 An amnesiac man who finds himself suspected of  murder attempts to discover his true identity and clear his name  while on the run from the police and the mysterious 'Strangers'. It  transpires that he's really aboard an alien habitat, where the  hive-mind of the Strangers is/are seeking to understand the human  concepts of individuality and personality. Defeating the Strangers,  he remakes the world based on 'his' childhood memories, which were  themselves illusions implanted by the Strangers.

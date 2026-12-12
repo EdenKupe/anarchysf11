@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Ridley Scott - Alien"
+creator: "Ridley Scott"
+work: "Alien"
+filedBy: work
+sortKey: "Alien"
 ---
 
 Ferocious scary alien stalks and  kills the crew of a spaceship.

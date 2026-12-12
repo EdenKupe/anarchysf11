@@ -6,6 +6,10 @@ tags:
 - F
 - TV
 title: "Joss Whedon - Firefly"
+creator: "Joss Whedon"
+work: "Firefly"
+filedBy: work
+sortKey: "Firefly"
 ---
 
 Space western set in 2517, featuring the activities—licit  and illicit—of the motley crew of a 'Firefly-class' spaceship, in a star system  controlled by the Alliance, apparently a fusion of the two surviving  superpowers, the USA and China.

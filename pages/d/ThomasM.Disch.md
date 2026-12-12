@@ -6,6 +6,10 @@ tags:
 - D
 - book
 title: "Thomas M. Disch - Camp Concentration (1968); 'Mutability' (1978)"
+creator: "Thomas M. Disch"
+work: "Camp Concentration (1968); 'Mutability' (1978)"
+filedBy: creator
+sortKey: "Disch, Thomas M."
 ---
 
 Vittorio Curtoni, writing in 1978, considered _Camp  Concentration_ to be "very fine". It concerns the experimental  treatment of American concentration-camp inmates with a syphilis-derived drug  which enhances intelligence but accelerates death. In 2019 <a href="https://www.anarchistnews.org/content/frr-books-podcast-camp-concentration-thomas-disch">anarchistnews.org</a> published a podcast centred on the novel. In the same year <a href="https://sfbay-anarchists.org/2019/04/">Nev</a>, of the Berkeley Anarchist Study Group, described this novel as "one of the most underrated and unknown novels written by a self identifying anarchist", 

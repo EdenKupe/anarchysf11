@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "George A. Romero - Dawn of the Dead"
+creator: "George A. Romero"
+work: "Dawn of the Dead"
+filedBy: work
+sortKey: "Dawn of the Dead"
 ---
 
 Gory zombie film. <a href="http://www.sf-encyclopedia.com/entry/dawn_of_the_dead"><i> SFE</i></a> insists it is true sf, as Romero is interested in  zombies the way an SF writer might be interested in aliens.

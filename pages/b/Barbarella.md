@@ -6,6 +6,10 @@ tags:
 - B
 - film
 title: "Roger Vadim - Barbarella"
+creator: "Roger Vadim"
+work: "Barbarella"
+filedBy: work
+sortKey: "Barbarella"
 ---
 
 What may once have seemed adventurous and futuristic pastiche now seems simply dated, a curiosity of the 60s.

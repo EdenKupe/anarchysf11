@@ -9,6 +9,10 @@ title: "Franz Kafka - 'Metamorphosis' ('Die Verwandlung', 1915; 1st English tran
   1937); 'In the Penal Colony' ('In der Strafkolonie', 1919; 1st English translation
   1941); The Trial (Der Process / Der Prozeß, 1925; 1st English translation) 1937;
   The Castle (Das Schloß, 1926; 1st English translation 1930)"
+creator: "Franz Kafka"
+work: "'Metamorphosis' ('Die Verwandlung', 1915; 1st English translation 1937); 'In the Penal Colony' ('In der Strafkolonie', 1919; 1st English translation 1941); The Trial (Der Process / Der Prozeß, 1925; 1st English translation) 1937; The Castle (Das Schloß, 1926; 1st English translation 1930)"
+filedBy: creator
+sortKey: "Kafka, Franz"
 ---
 
 'Metamorphosis' describes a worker who wakes up to find he's become an insect. In 2025 _Freedom News_ reprinted an article by the director of a Greek dramatisation of this famous fable, on <a href="https://freedomnews.org.uk/2025/04/06/kafka-in-the-21st-century/">Kafka in the 21st Century</a>. Tasos Sagris concludes "A hundred years after Kafka's death, our performance has shown that the great Czech author remains more 

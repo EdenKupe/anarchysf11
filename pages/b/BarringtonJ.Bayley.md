@@ -7,6 +7,10 @@ tags:
 - book
 title: "Barrington J. Bayley - Annihilation Factor (1964); The Soul of the  Robot
   (1974)"
+creator: "Barrington J. Bayley"
+work: "Annihilation Factor (1964); The Soul of the Robot (1974)"
+filedBy: creator
+sortKey: "Bayley, Barrington J."
 ---
 
 _Annihilation Factor_ includes the character Castor Krakhno, based on Nestor Makhno. (Dan Clore). Included in Killjoy's list of stories  (see bibliography) that feature sympathetic  anarchist characters. The Krakhno character, however, is largely a caricature 19th century villainous  anarchist, about whom even the author seems ambivalent. The anarchism, such as  it is, is both nihilist and individualist.

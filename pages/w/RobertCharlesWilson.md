@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Robert Charles Wilson - Mysterium (1994); The Affinities (2015)"
+creator: "Robert Charles Wilson"
+work: "Mysterium (1994); The Affinities (2015)"
+filedBy: creator
+sortKey: "Wilson, Robert Charles"
 ---
 
 _Mysterium_ is a curious blend of alternate history and Gnostic dystopia. Recommended by <a href="https://seesharppress.wordpress.com/2015/01/05/a-few-favorite-atheist-science-fiction-novels-and-books-on-cults/">Teflon</a>: "A perceptive, well written novel about an alternate-reality American religious police state, and the casual arrogance, self-righteousness, callousness, intrusiveness, and brutality of those who run such religious states."

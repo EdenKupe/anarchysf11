@@ -6,6 +6,10 @@ tags:
 - H
 - film
 title: "Bruce Pittman - Harrison Bergeron"
+creator: "Bruce Pittman"
+work: "Harrison Bergeron"
+filedBy: work
+sortKey: "Harrison Bergeron"
 ---
 
 Made for TV, and based on the Vonnegut short story, but  considerably reworked. Good, but the 2009 version (entitled  _2081_, q.v.), which reverted to the original, is  appreciably better.

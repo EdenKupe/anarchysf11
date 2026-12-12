@@ -7,6 +7,10 @@ tags:
 - book
 title: "Nick Mamatas - Sensation (2011); The People's Republic of Everything (2018);
   The Planetbreaker's Son Plus (2021); The Second Shooter (2021)"
+creator: "Nick Mamatas"
+work: "Sensation (2011); The People's Republic of Everything (2018); The Planetbreaker's Son Plus (2021); The Second Shooter (2021)"
+filedBy: creator
+sortKey: "Mamatas, Nick"
 ---
 
 Blurb to _Sensation_: "When Julia Hernandez leaves her husband, shoots a  real estate developer, and then vanishes without a trace, she slips out of the  world she knew and into the Simulacrum—a place where human history is both  guided and thwarted by the conflict between a species of anarchist wasps and a  collective of hyperintelligent spiders."  

@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "Mike Jackson - Threads"
+creator: "Mike Jackson"
+work: "Threads"
+filedBy: work
+sortKey: "Threads"
 ---
 
 TV film depicting the impact of nuclear war, through the eyes of residents of Sheffield. Very much in the vein of the 1966 _The War Game_.

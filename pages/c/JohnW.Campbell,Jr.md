@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "John W. Campbell, Jr - 'Constitution for Utopia'"
+creator: "John W. Campbell, Jr"
+work: "'Constitution for Utopia'"
+filedBy: creator
+sortKey: "Campbell, John W., Jr"
 ---
 
 This is a typically  controversial editorial by <em>Analog</em>'s most influential editor.  Characteristically, he says the creation of utopia is "an engineering problem,  and should be approached as such." (5)

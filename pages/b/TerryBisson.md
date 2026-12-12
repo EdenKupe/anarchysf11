@@ -7,6 +7,10 @@ tags:
 - book
 title: "Terry Bisson - Fire on the Mountain (1988); TVA Baby and other stories (2011);
   Any Day Now (2012)"
+creator: "Terry Bisson"
+work: "Fire on the Mountain (1988); TVA Baby and other stories (2011); Any Day Now (2012)"
+filedBy: creator
+sortKey: "Bisson, Terry"
 ---
 
 <em>Fire on the Mountain</em> is socialist rather than anarchist, but is an astonishingly convincing alternate history predicated on John Brown's success in the raid at Harper's Ferry in 1859. Of very real interest. It has recently been reviewed in the Winter 2019 <em>Fifth Estate</em> by RB, who finds fault with Bisson's understanding of the true history of the raid, and dislikes what he sees as "Bisson's utopia: a technocratic mega-state that valorizes total domination of nature." In 2025 the Anarchist Federation reprinted an 

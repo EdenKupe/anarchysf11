@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "Michael Herz and Lloyd Kaufman - The Toxic Avenger"
+creator: "Michael Herz and Lloyd Kaufman"
+work: "The Toxic Avenger"
+filedBy: work
+sortKey: "The Toxic Avenger"
 ---
 
 Superhero movie, in which a wimpy janitor falls into a  barrel of toxic waste and mutates. Supposedly comedy horror, but truly dire and  utterly humourless. In the words of <a href="vhttp://www.sf-encyclopedia.com/entry/toxic_avenger_the">SFE</a> "The  Toxic Avenger's deliberate tastelessness is uninteresting because pointless."

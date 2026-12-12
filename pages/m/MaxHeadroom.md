@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Rocky Morton and Annabel Jankel; TV series - Max Headroom"
+creator: "Rocky Morton and Annabel Jankel; TV series"
+work: "Max Headroom"
+filedBy: work
+sortKey: "Max Headroom"
 ---
 
 Cyberpunk satire on network news, featuring a  computer-generated host. Episode 8, 'War', centres on a terrorist group called  the 'White Brigade' dedicated to "neo-radicalistic anarcho-syndicalism"; their  fanatical leader is actually in a commercial relationship with one of the TV  news networks.

@@ -7,6 +7,10 @@ tags:
 - book
 title: "Gerson Lodi-Ribeiro, ed. - Solarpunk: Ecological and Fantastical Stories
   in a  Sustainable World"
+creator: "Gerson Lodi-Ribeiro, ed."
+work: "Solarpunk: Ecological and Fantastical Stories in a Sustainable World"
+filedBy: creator
+sortKey: "Lodi-Ribeiro, Gerson, ed."
 ---
 
 The  first solarpunk anthology, published in Brazil. Described by the publisher as a collection of  optimistic science fiction stories which envision a world run on renewable  energies. Quite a diverse collection, with none of the authors known to me, but  overall—despite its good intentions—rather disappointing.

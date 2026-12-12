@@ -9,6 +9,10 @@ title: "Dennis Danvers - The Fourth World (2000); The Watch: Being the Unauthori
   Sequel to Peter A. Kropotkin's Memoirs of a Revolutionist—as Imparted to Dennis
   Danvers by Anchee Mahur, Traveler from a Distant Future; or, A Science Fiction Novel
   (2002)"
+creator: "Dennis Danvers"
+work: "The Fourth World (2000); The Watch: Being the Unauthorized Sequel to Peter A. Kropotkin's Memoirs of a Revolutionist—as Imparted to Dennis Danvers by Anchee Mahur, Traveler from a Distant Future; or, A Science Fiction Novel (2002)"
+filedBy: creator
+sortKey: "Danvers, Dennis"
 ---
 
 Although it will be _The Watch_ that is of  most interest to anarchists, Danvers's previous novel, _The Fourth  World_, is also a refreshing left-libertarian take on a possible  future, in which Chiapas and the Zapatistas are centre-stage. For <a href="http://seesharppress.wordpress.com/2013/10/24/anarchist-science-fiction-favorite-novels/"> Teflon</a>, the novel "deserves to have sold better than it did."

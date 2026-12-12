@@ -6,6 +6,10 @@ tags:
 - I
 - film
 title: "Don Siegel - Invasion of the Body Snatchers"
+creator: "Don Siegel"
+work: "Invasion of the Body Snatchers"
+filedBy: work
+sortKey: "Invasion of the Body Snatchers"
 ---
 
 Alien plant spores have fallen to earth and grown into  large seed pods, each one capable of duplicating a human. As each pod reaches  full development, it assimilates the appearance and persona of each sleeping  person placed near it, but the replicas are without emotion.

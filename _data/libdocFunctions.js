@@ -31,9 +31,21 @@ function tagRank(tag) {
 function compareTags(a, b) {
     return tagRank(a) - tagRank(b) || a.localeCompare(b, 'en', { sensitivity: 'base' });
 }
-// Sort key: ignore leading quotes/punctuation so 'The Xipehuz' sorts under X
-function entryTitle(item) {
-    return String(item.data.title || item.page.fileSlug || '').replace(/^[^\p{L}\p{N}]+/u, '');
+// Entries carry creator / work / filedBy / sortKey front matter. Ben's filing rule:
+// books under the creator's surname ("Le Guin, Ursula K."), screen works and games
+// under the work title ("Matrix, The"). sortKey holds that filing form.
+function entrySortKey(item) {
+    return String(item.data.sortKey || item.data.title || item.page.fileSlug || '').replace(/^[^\p{L}\p{N}]+/u, '');
+}
+function compareEntries(a, b) {
+    return entrySortKey(a).localeCompare(entrySortKey(b), 'en', { sensitivity: 'base', numeric: true });
+}
+const LIGATURES = { 'Æ': 'AE', 'æ': 'ae', 'Œ': 'OE', 'œ': 'oe', 'ß': 'ss', 'Ø': 'O', 'ø': 'o', 'Ł': 'L', 'ł': 'l' };
+function sortKeyLetter(key) {
+    const plain = String(key).replace(/[ÆæŒœßØøŁł]/g, c => LIGATURES[c]).normalize('NFKD').replace(/[^\x00-\x7F]/g, '');
+    const m = plain.match(/[A-Za-z0-9]/);
+    if (!m) return null;
+    return /[0-9]/.test(m[0]) ? MISC_LETTER_TAG : m[0].toUpperCase();
 }
 // END ANARCHYSF TAG HELPERS
 
@@ -76,6 +88,9 @@ export default {
         }
     },
     filters: {
+        sortEntries: function(items) {
+            return [...(items || [])].sort(compareEntries);
+        },
         sanitizeJson: async function(value) {
             // Remove back slashes
             value = value.replaceAll('\\', '');
@@ -211,8 +226,13 @@ export default {
                 groups.get(letter).push(item);
             });
             return [...groups.keys()].sort(compareTags).map(function(letter) {
-                const items = groups.get(letter).sort(function(a, b) {
-                    return entryTitle(a).localeCompare(entryTitle(b), 'en', { sensitivity: 'base', numeric: true });
+                const items = groups.get(letter).sort(compareEntries);
+                items.forEach(function(item) {
+                    if (!item.data.sortKey) {
+                        console.warn(`[anarchysf] ${item.inputPath}: missing sortKey`);
+                    } else if (sortKeyLetter(item.data.sortKey) !== letter) {
+                        console.warn(`[anarchysf] ${item.inputPath}: tagged ${letter} but sortKey "${item.data.sortKey}" files under ${sortKeyLetter(item.data.sortKey)}`);
+                    }
                 });
                 return { letter: letter, items: items };
             });

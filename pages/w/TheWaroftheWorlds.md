@@ -6,6 +6,10 @@ tags:
 - W
 - film
 title: "Byron Haskin - The War of the Worlds"
+creator: "Byron Haskin"
+work: "The War of the Worlds"
+filedBy: work
+sortKey: "War of the Worlds, The"
 ---
 
 Loosely based on the H.G. Wells novel, with  quite a few liberties taken.

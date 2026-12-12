@@ -6,6 +6,10 @@ tags:
 - J
 - film
 title: "Chris Marker - La Jetée"
+creator: "Chris Marker"
+work: "La Jetée"
+filedBy: work
+sortKey: "Jetée, La"
 ---
 
 Influential black and white 28 minute short almost  entirely composed of photographic stills, telling an enigmatic tale of time  travel.

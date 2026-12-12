@@ -7,6 +7,10 @@ tags:
 - book
 title: "Ed Finn and Kathryn Cramer, eds - Hieroglyph. Stories and Visions  for a
   Better Future"
+creator: "Ed Finn and Kathryn Cramer, eds"
+work: "Hieroglyph. Stories and Visions for a Better Future"
+filedBy: creator
+sortKey: "Finn, Ed and Kathryn Cramer, eds"
 ---
 
 Bright and optimistic anthology, which has been seen as  one of the founding anthologies of solarpunk.

@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "George Miller - Mad Max  2, aka The Road Warrior"
+creator: "George Miller"
+work: "Mad Max 2, aka The Road Warrior"
+filedBy: work
+sortKey: "Mad Max 2, aka The Road Warrior"
 ---
 
 Also in a post-apocalypse Australia, an embittered loner  contracts to help a small, petroleum-rich community escape a band of marauders. 

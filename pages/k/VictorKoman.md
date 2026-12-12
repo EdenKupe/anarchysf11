@@ -7,6 +7,10 @@ tags:
 - book
 title: "Victor Koman - The Jehovah Contract  (1987);  Soloman's Knife (1989); Kings
   of the High Frontier (1996)"
+creator: "Victor Koman"
+work: "The Jehovah Contract (1987); Soloman's Knife (1989); Kings of the High Frontier (1996)"
+filedBy: creator
+sortKey: "Koman, Victor"
 ---
 
 All were Prometheus Award winners.

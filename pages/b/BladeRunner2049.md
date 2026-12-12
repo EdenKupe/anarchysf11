@@ -6,6 +6,10 @@ tags:
 - B
 - film
 title: "Denis Villeneuve - Blade Runner 2049"
+creator: "Denis Villeneuve"
+work: "Blade Runner 2049"
+filedBy: work
+sortKey: "Blade Runner 2049"
 ---
 
 A young blade runner seeks out the elusive former blade  runner Rick Deckard, after uncovering a mystery concerning a replicant who had  apparently given birth.

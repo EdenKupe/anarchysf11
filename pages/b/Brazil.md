@@ -6,6 +6,10 @@ tags:
 - B
 - film
 title: "Terry Gilliam - Brazil"
+creator: "Terry Gilliam"
+work: "Brazil"
+filedBy: work
+sortKey: "Brazil"
 ---
 
 Dystopian satire, drawing much from Orwell's <em>Nineteen Eighty-Four</em>, but also from Kafka, with an appealing  flavour of steampunk.

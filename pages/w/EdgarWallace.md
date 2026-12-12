@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Edgar Wallace - The Council of Justice"
+creator: "Edgar Wallace"
+work: "The Council of Justice"
+filedBy: creator
+sortKey: "Wallace, Edgar"
 ---
 
 The second in the author's _Four Just Men_ series. Principally melodramatic crime fiction, but this instalment has yet another anarchist airship bombs London cliché, with the endearing twist that it's 

@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "B.F. Skinner - Walden Two"
+creator: "B.F. Skinner"
+work: "Walden Two"
+filedBy: creator
+sortKey: "Skinner, B.F."
 ---
 
 _Walden Two_ is a provocative utopia based on experimentation in  behavioural engineering. It's provocative because it's presented as a <em>e</em>utopia,  to be admired, whereas many people, and most anarchists, would regard  behavioural engineering as nightmarish totalitarian control. Frazier, Skinner's  mouthpiece, denies "that freedom exists at all" (Macmillan pb edn, New York,  1962: 257). In 1980 Skinner explained that

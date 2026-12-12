@@ -6,6 +6,10 @@ tags:
 - N
 - film
 title: "Michael Radford - Nineteen Eighty-Four"
+creator: "Michael Radford"
+work: "Nineteen Eighty-Four"
+filedBy: work
+sortKey: "Nineteen Eighty-Four"
 ---
 
 Second film version of Orwell's novel, with a definitive  performance by John Hurt as Winston Smith, managing also to look like Orwell  himself.

@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "Charles Band - Trancers"
+creator: "Charles Band"
+work: "Trancers"
+filedBy: work
+sortKey: "Trancers"
 ---
 
 Criminal with obscure psychic powers travels back to 1985  intending to kill the ancestors of his political opponents in 2247, but is  stopped by a detective using the same time-travel technique, namely invading the  mind of an ancestor of his own.

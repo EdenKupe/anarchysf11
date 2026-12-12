@@ -6,6 +6,10 @@ tags:
 - N
 - book
 title: "Annalee Newitz - Autonomous (2017); The Future of Another Timeline (2019)"
+creator: "Annalee Newitz"
+work: "Autonomous (2017); The Future of Another Timeline (2019)"
+filedBy: creator
+sortKey: "Newitz, Annalee"
 ---
 
 _Autonomous_ marks an impressive debut novel, with a 22nd century tale of autonomous robots, indentured humans, drug piracy and anti-corporate activism.

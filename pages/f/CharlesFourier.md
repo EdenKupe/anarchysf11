@@ -8,6 +8,10 @@ tags:
 title: "Charles Fourier - The Theory of the Four Movements (1808); The  Utopian Vision
   of Charles Fourier. Selected texts on work, love and passionate attraction (1971),
   ed. Jonathan Beecher & Richard Bienvenu"
+creator: "Charles Fourier"
+work: "The Theory of the Four Movements (1808); The Utopian Vision of Charles Fourier. Selected texts on work, love and passionate attraction (1971), ed. Jonathan Beecher & Richard Bienvenu"
+filedBy: creator
+sortKey: "Fourier, Charles"
 ---
 
 <em>The Theory of the Four Movements</em> is an extraordinary work of early libertarian socialism, a  mix of a penetrating critique of developing capitalism and a fanciful  quasi-prophetic visionary cosmogony. The fullest anarchist discussion is  probably that by Don LaCoss, originally published in <em>Fifth Estate</em> in  2003, and now available at <a href="https://theanarchistlibrary.org/library/don-lacoss-charles-fourier-prefigures-our-total-refusal"> The Anarchist Library</a>. LaCoss gives an accurate summary of this work:

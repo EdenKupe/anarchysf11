@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Michael Crichton - Jurassic Park"
+creator: "Michael Crichton"
+work: "Jurassic Park"
+filedBy: creator
+sortKey: "Crichton, Michael"
 ---
 
 Classic techno-thriller centred on a theme park stocked with dinosaurs recreated from ancient DNA. 

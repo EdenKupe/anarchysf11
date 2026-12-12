@@ -6,6 +6,10 @@ tags:
 - V
 - book
 title: "Yanis Varoufakis - Another Now. Dispatches from an Alternative Present"
+creator: "Yanis Varoufakis"
+work: "Another Now. Dispatches from an Alternative Present"
+filedBy: creator
+sortKey: "Varoufakis, Yanis"
 ---
 
 Very effective science fictional utopia, not anarchist per se (Varoufakis describes himself as a libertarian Marxist), but presenting a well thought out post-capitalist near future (2025), with explicit nods in the direction of anarcho-syndicalism. Not a prescriptive utopia, either, but more ambiguous, like Le Guin's. See Varoufakis's <a href="https://www.yanisvaroufakis.eu/2020/09/05/another-now-my-political-science-fiction-novel-depicting-a-fully-fledged-socialism-we-could-have-had-the-guardian/">

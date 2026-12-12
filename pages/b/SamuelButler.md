@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Samuel Butler - Erewhon (1872); Erewhon Revisited (1901)"
+creator: "Samuel Butler"
+work: "Erewhon (1872); Erewhon Revisited (1901)"
+filedBy: creator
+sortKey: "Butler, Samuel"
 ---
 
 <em>Erewhon</em> is a satirical utopia with dystopian  elements, set in New Zealand. Established Western conventions are  overturned—criminals are cured, but sickness punished; churches have become  musical banks; machines have been banned because of fears of their possible role  as evolutionary successors to Homo sapiens. The satire was familiar reading to a number of  anarchists: Marie-Louise Berneri, Angel Cappelletti, Alex Comfort, Ethel Mannin, Herbert Read,  and George Woodcock all refer to it. In this satire, for Cappelletti, "is shown  the singular taste of the author for inverting ideas and values commonly  accepted, pleasure in turning the world upside down, and a caustic and  subversive use of paradox" . . . (Cappelletti 1966: 27) Gabriel Kuhn, editor of Gustav Landauer's _Revolution and Other Writings_, notes that parts of _Erewhon_ were published in three issues of his paper _Der Sozialist_, and although no translator is named it is "very likely" that it was Landauer himself (n166 on p60).

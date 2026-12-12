@@ -6,6 +6,10 @@ tags:
 - S
 - publisher
 title: "See Sharp Press - See Sharp Press"
+creator: "See Sharp Press"
+work: "See Sharp Press"
+filedBy: work
+sortKey: "See Sharp Press"
 ---
 
 A <a href="https://www.seesharppress.com/index.html">publication house</a> that in recent years has principally focused on anarchist, atheist, and science fiction titles. It's especially noteworthy for its blog 

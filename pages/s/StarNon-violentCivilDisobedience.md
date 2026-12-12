@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Franklin López - Star Non-violent Civil Disobedience"
+creator: "Franklin López"
+work: "Star Non-violent Civil Disobedience"
+filedBy: work
+sortKey: "Star Non-violent Civil Disobedience"
 ---
 
 5 minute short: an alternate take on _Star Wars_ as  if the driving force was environmental activism rather than violent resistance.

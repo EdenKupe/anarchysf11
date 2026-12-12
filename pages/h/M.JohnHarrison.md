@@ -7,6 +7,10 @@ tags:
 - book
 title: "M. John Harrison - 'The Ash Circus' (1971); The Centauri Device (1975);
   Light (2002)"
+creator: "M. John Harrison"
+work: "'The Ash Circus' (1971); The Centauri Device (1975); Light (2002)"
+filedBy: creator
+sortKey: "Harrison, M. John"
 ---
 
 'The Ash Circus' is a short story featuring Moorcock's  character Jerry Cornelius; there is brief reference to William Godwin.

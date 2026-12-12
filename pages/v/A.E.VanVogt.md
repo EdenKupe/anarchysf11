@@ -7,6 +7,10 @@ tags:
 - book
 title: "A.E. Van Vogt - Slan (1946); null-A series (1948–1985); The Weapon Shops
   of Isher (1951); The Weapon Makers (1952); The Anarchistic Colossus (1977)"
+creator: "A.E. Van Vogt"
+work: "Slan (1946); null-A series (1948–1985); The Weapon Shops of Isher (1951); The Weapon Makers (1952); The Anarchistic Colossus (1977)"
+filedBy: creator
+sortKey: "Vogt, A.E. Van"
 ---
 
 _Slan_'s "political message still rings  loud and clear." . . . "entertaining as hell, and it leaves a philosophic  aftertaste that lingers pleasantly." (<a href="http://wconger.liberty.me/2014/08/10/top-10-sci-fi-liberty-novels-you-probably-havent-read/">Conger</a>)

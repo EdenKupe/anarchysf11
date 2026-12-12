@@ -6,6 +6,10 @@ tags:
 - O
 - film
 title: "Boris Sagal - The  Omega Man"
+creator: "Boris Sagal"
+work: "The Omega Man"
+filedBy: work
+sortKey: "Omega Man, The"
 ---
 
 After the destruction of most of humanity by biological  warfare, a survivor battles against a group of anti-technology albino mutants.

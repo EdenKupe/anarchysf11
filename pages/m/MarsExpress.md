@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Jérémie Périn - Mars Express"
+creator: "Jérémie Périn"
+work: "Mars Express"
+filedBy: work
+sortKey: "Mars Express"
 ---
 
 Impressive French animation. 23rd century Mars: a robot revolt and exodus.

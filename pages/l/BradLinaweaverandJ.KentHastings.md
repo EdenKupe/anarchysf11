@@ -7,6 +7,10 @@ tags:
 - book
 title: "Brad Linaweaver and J. Kent Hastings - Anarquía. An Alternate History of
   the Spanish Civil War"
+creator: "Brad Linaweaver and J. Kent Hastings"
+work: "Anarquía. An Alternate History of the Spanish Civil War"
+filedBy: creator
+sortKey: "Linaweaver, Brad and J. Kent Hastings"
 ---
 
 This is something  genuinely new, and without real precedent that I know of. The premise is that,  instead of being squeezed out of the equation, the Spanish anarchists prevail,  thanks to an alternate Wernher von Braun, who—with Hedy Lamarr—designs a  rocket-based weapon which he puts in their hands. Prominent in the novel, too,  are George Orwell, Ernest Hemingway, Konrad Zuse, and an imaginary pulp science  fiction writer. The book is so well-researched, and the mise-en-scène so  comparatively unfamiliar, that it is easy to suspend disbelief, in uncertainty  as to what relates to our history and what to the alternate history  presented.

@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Jo Walton - Farthing (2006); Ha'penny (2007)"
+creator: "Jo Walton"
+work: "Farthing (2006); Ha'penny (2007)"
+filedBy: creator
+sortKey: "Walton, Jo"
 ---
 
 _Farthing_ is the first in Walton's Small Changes sequence, an old-school crime novel, set in an alternate Britain of the 1940s.

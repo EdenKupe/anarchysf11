@@ -7,6 +7,10 @@ tags:
 - film
 title: "Irvin Kershner - Star Wars: Episode V – The Empire Strikes Back (formerly
   known as The Empire Strikes Back)"
+creator: "Irvin Kershner"
+work: "Star Wars: Episode V – The Empire Strikes Back (formerly known as The Empire Strikes Back)"
+filedBy: work
+sortKey: "Star Wars: Episode V – The Empire Strikes Back (formerly known as The Empire Strikes Back)"
 ---
 
 Second outing in the franchise.

@@ -6,6 +6,10 @@ tags:
 - Z
 - book
 title: "George Zebrowski - Macrolife (1979; rev. 1990)"
+creator: "George Zebrowski"
+work: "Macrolife (1979; rev. 1990)"
+filedBy: creator
+sortKey: "Zebrowski, George"
 ---
 
 Ambitious novel, set consecutively in (a then future) 2021, 3000, and a hundred billion years in the future: Stapledonian in scale.

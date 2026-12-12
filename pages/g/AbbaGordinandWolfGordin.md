@@ -7,6 +7,10 @@ tags:
 - book
 title: "Abba Gordin and Wolf Gordin - Анархия в мечте. Страна-Анархия (Anarchy in
   a Dream: The Land of Anarchy)"
+creator: "Abba Gordin and Wolf Gordin"
+work: "Анархия в мечте. Страна-Анархия (Anarchy in a Dream: The Land of Anarchy)"
+filedBy: creator
+sortKey: "Gordin, Abba and Wolf Gordin"
 ---
 
 The Gordin brothers were very actively involved in the Russian anarchist movement in the period of the revolution, and subsequent years. Victor Serge wrote the following of them in 1921:

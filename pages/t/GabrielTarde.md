@@ -6,6 +6,10 @@ tags:
 - T
 - book
 title: "Gabriel Tarde - Underground Man"
+creator: "Gabriel Tarde"
+work: "Underground Man"
+filedBy: creator
+sortKey: "Tarde, Gabriel"
 ---
 
 _Underground Man_ is a stifling and unpleasant  authoritarian utopia, set in the far future, after the sun has cooled. For  Berneri it was "more concerned with the discussion of philosophical ideas than  the presentation of any ideal commonwealth" (Berneri 1950: 293).

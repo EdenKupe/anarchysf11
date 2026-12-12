@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "James Cameron - Aliens"
+creator: "James Cameron"
+work: "Aliens"
+filedBy: work
+sortKey: "Aliens"
 ---
 
 Second instalment in the <em>Alien</em> franchise, the film follows the lead character Ripley as she returns to the  planet where her crew first encountered the hostile alien, this time accompanied  by a unit of space marines.

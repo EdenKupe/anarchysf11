@@ -6,6 +6,10 @@ tags:
 - H
 - film
 title: "Volker Schlöndorff - The Handmaid's Tale"
+creator: "Volker Schlöndorff"
+work: "The Handmaid's Tale"
+filedBy: work
+sortKey: "Handmaid's Tale, The"
 ---
 
 Margaret Atwood's dystopia, adapted for the screen. In a  patriarchal theocracy, the tiny minority of fertile women are in effect enslaved  as breeders. After a failed escape, the story follows one woman up to the point  of her next escape, the degree of success of which is left uncertain.

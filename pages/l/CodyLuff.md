@@ -6,6 +6,10 @@ tags:
 - L
 - book
 title: "Cody Luff - Ration"
+creator: "Cody Luff"
+work: "Ration"
+filedBy: creator
+sortKey: "Luff, Cody"
 ---
 
 Dystopian vision of a world in which all men have died, and the women survivors resort to desperate measures to get their calories. In a literal sense it reads more as the narration of a nightmare, than a work of science fiction.

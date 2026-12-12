@@ -6,6 +6,10 @@ tags:
 - V
 - book
 title: "Jeff VanderMeer - Annihilation; Authority; Acceptance"
+creator: "Jeff VanderMeer"
+work: "Annihilation; Authority; Acceptance"
+filedBy: creator
+sortKey: "VanderMeer, Jeff"
 ---
 
 New Weird trilogy (assembled as _Area X: The Southern Reach Trilogy_), telling of an anomalous and apparently alien 'Area X', somewhere in Florida. Later filmed as _Annihilation_ (q.v.).

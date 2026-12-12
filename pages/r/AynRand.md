@@ -6,6 +6,10 @@ tags:
 - R
 - book
 title: "Ayn Rand - Anthem  (1938; abridged 1946); Atlas Shrugged (1957)"
+creator: "Ayn Rand"
+work: "Anthem (1938; abridged 1946); Atlas Shrugged (1957)"
+filedBy: creator
+sortKey: "Rand, Ayn"
 ---
 
 Rand was far from being an anarchist  (she once describe anarchy, as a political concept, as "a naive floating  abstraction"), but her immense influence on the libertarian right and the anarcho-capitalists can't be denied. (Rand 1963) Murray Rothbard, a leading influence  on the development of anarcho-capitalism, asserted in his 1973 work _For a New  Liberty_ that "her philosophical influence remains prodigious on the great  bulk of libertarian youth" (15). Robert Shea was among those influenced, noting that "Rand's ideas were fundamental to the creation of the Libertarian Party and drew many people to the small 'l' libertarian movement. Her influence made itself felt as well among anarchists, as distinguished from libertarians, though she herself denounced anarchists (_Every Day is a GOOD Day_: 191).

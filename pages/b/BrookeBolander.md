@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Brooke Bolander - The Only Harmless Great Thing"
+creator: "Brooke Bolander"
+work: "The Only Harmless Great Thing"
+filedBy: creator
+sortKey: "Bolander, Brooke"
 ---
 
 Unusual novelette engaging with two historical atrocities, the radiation poisoning of the New Jersey radium girls and the 1903 exhibition of the electrocution of Topsy the elephant, entangled with the notion of luminous elephants serving as warders of future toxic waste dumps.

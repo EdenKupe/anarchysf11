@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Francis Bacon - New Atlantis: A Work Unfinished"
+creator: "Francis Bacon"
+work: "New Atlantis: A Work Unfinished"
+filedBy: creator
+sortKey: "Bacon, Francis"
 ---
 
 Short piece of utopian speculation, described by <a href="http://www.sf-encyclopedia.com/entry/bacon_francis">SFE</a> as "a  remarkably accurate assessment of the potential of the scientific renaissance."

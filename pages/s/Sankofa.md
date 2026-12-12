@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Haile Gerima - Sankofa"
+creator: "Haile Gerima"
+work: "Sankofa"
+filedBy: work
+sortKey: "Sankofa"
 ---
 
 An African-American model on a photo-shoot in Ghana visits the Cape Coast slave  castle, where traditional drumming transports her back, as it were in a trance,  to the era of the trans-Atlantic slave trade and plantation slavery.

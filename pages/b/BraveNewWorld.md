@@ -6,6 +6,10 @@ tags:
 - B
 - TV
 title: "David Wiener, Grant Morrison, and Brian Taylor - Brave New World"
+creator: "David Wiener, Grant Morrison, and Brian Taylor"
+work: "Brave New World"
+filedBy: work
+sortKey: "Brave New World"
 ---
 
 A considerable and stylish re-imagining of the Huxley novel, but cancelled after a single series, with the final episode rather rushed to conclusion.

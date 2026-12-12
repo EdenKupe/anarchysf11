@@ -6,6 +6,10 @@ tags:
 - Z
 - film
 title: "Michael Campus - Z.P.G. (aka Zero Population Growth)"
+creator: "Michael Campus"
+work: "Z.P.G. (aka Zero Population Growth)"
+filedBy: work
+sortKey: "Z.P.G. (aka Zero Population Growth)"
 ---
 
 In a smog-bound overpopulated future, the world's  authorities proclaim a 30-year moratorium on procreation, breach of which  constitutes a capital crime. Would-be parents are provided with animatronic  surrogate offspring. A couple flouts the law.

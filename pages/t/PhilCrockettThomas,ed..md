@@ -6,6 +6,10 @@ tags:
 - T
 - book
 title: "Phil Crockett Thomas, ed. - Abolition Science Fiction"
+creator: "Phil Crockett Thomas, ed."
+work: "Abolition Science Fiction"
+filedBy: creator
+sortKey: "Thomas, Phil Crockett, ed."
 ---
 
 Interesting collection of (very) short stories written by activists and scholars involved in prison abolition and transformative justice in the UK, interspersed with material for creative writing workshops on these themes.

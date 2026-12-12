@@ -7,6 +7,10 @@ tags:
 - book
 title: "Mary Shelley - Frankenstein: or, The Modern Prometheus  (1818, rev. 1831);  The
   Last Man (1826)"
+creator: "Mary Shelley"
+work: "Frankenstein: or, The Modern Prometheus (1818, rev. 1831); The Last Man (1826)"
+filedBy: creator
+sortKey: "Shelley, Mary"
 ---
 
 In one respect Mary Shelley is the prime example of association between SF and anarchism: for the mother of science fiction was daughter to the father of anarchism, William Godwin, and wife to the Godwinian Percy Bysshe Shelley. Critical opinions differ, however, as to how much Godwin's philosophy influenced her works, or for that matter P.B. Shelley's own brand of Godwinism.  Though the influence on her upbringing must have been considerable, she chose to  keep her distance from radicalism. As she wrote in her journal, "I believe we  are sent here to educate ourselves, and that self-denial, and disappointment,  and self-control, are a part of our education; that it is not by taking away all  restraining law that our improvement is to be achieved; and, though many things  need great amendment, I can by no means go so far as my friends would have me."  (quoted in Spark 1952: 5) It seems likely that this reflects the strongly feminist influence of Mary Shelley's mother, Mary Wollstonecraft.

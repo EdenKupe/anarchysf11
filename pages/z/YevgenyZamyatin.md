@@ -6,6 +6,10 @@ tags:
 - Z
 - book
 title: "Yevgeny Zamyatin - We (1920), The Dragon and Other Stories (1966)"
+creator: "Yevgeny Zamyatin"
+work: "We (1920), The Dragon and Other Stories (1966)"
+filedBy: creator
+sortKey: "Zamyatin, Yevgeny"
 ---
 
 A reviewer in the _Cienfuegos Press Anarchist Review_ in 1976 described Zamyatin as  "one of the most important political satirists in modern times. One of the last  thinking writers of any talent that Russia has produced."

@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "Joseph Losey - The Damned (vt These Are the Damned)"
+creator: "Joseph Losey"
+work: "The Damned (vt These Are the Damned)"
+filedBy: work
+sortKey: "Damned (vt These Are the Damned), The"
 ---
 
 A radiation accident gives rise to the birth of nine ice-cold radioactive children, who become the subject of a secret experiment to find a way to breed humans who can survive the inevitable nuclear war.

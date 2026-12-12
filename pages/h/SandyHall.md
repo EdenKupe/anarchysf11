@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "Sandy Hall - The Godmothers"
+creator: "Sandy Hall"
+work: "The Godmothers"
+filedBy: creator
+sortKey: "Hall, Sandy"
 ---
 
 _The Godmothers_ has two interwoven plots. In one, a  contemporary feminist circle takes on Toronto capitalism; in the other, a future  where women run the world communication network is threatened by reactionary  forces. The two are uneasily linked telepathically with past witchcraft and a  zone outside of space-time. Though strongly feminist, it's not even libertarian.

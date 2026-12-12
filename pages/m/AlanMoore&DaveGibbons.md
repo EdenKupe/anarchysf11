@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Alan Moore & Dave Gibbons - Watchmen"
+creator: "Alan Moore & Dave Gibbons"
+work: "Watchmen"
+filedBy: creator
+sortKey: "Moore, Alan & Dave Gibbons"
 ---
 
 Alan Moore first got  involved in radical politics in the 1960s. Since his 20s he has seen himself as  an anarchist: "it seems to me that anarchy is the state that most naturally  obtains when you're talking about ordinary human beings living their lives in a  natural way." (Strangers in a Tangled Wilderness, 2007; republished in   Killjoy's _Mythmakers & Lawbreakers. Anarchist writers on fiction_.) In 2022 he

@@ -6,6 +6,10 @@ tags:
 - F
 - film
 title: "Joseph Sargent - The Forbin Project; aka Colossus, The Forbin Project"
+creator: "Joseph Sargent"
+work: "The Forbin Project; aka Colossus, The Forbin Project"
+filedBy: work
+sortKey: "Forbin Project; aka Colossus, The Forbin Project, The"
 ---
 
 US and Soviet supercomputers conspire to take over the world on behalf of humankind.

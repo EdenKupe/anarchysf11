@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Kathryn Bigelow - Strange Days"
+creator: "Kathryn Bigelow"
+work: "Strange Days"
+filedBy: work
+sortKey: "Strange Days"
 ---
 
 Set in the last two days of the 20th century, the film  follows the story of a dealer in illicit POV recordings of individuals' complete  sensory input as, while investigating the murder of a prostitute, he uncovers  the truth of the cop shooting of a black leader. Rather heavy-handed and  over-long, and the story-line—apart from the technological fillip—pretty  conventional, not to say old-fashioned.

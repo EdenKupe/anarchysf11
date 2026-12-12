@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Elvia Wilk - Oval"
+creator: "Elvia Wilk"
+work: "Oval"
+filedBy: creator
+sortKey: "Wilk, Elvia"
 ---
 
 In a near-future Berlin, a couple move into an eco-housing community on an artificial mountain. One of the partners invents a drug ('Oval') that promotes generosity, with a view to using it to counteract inequality. All doesn't quite go to plan.

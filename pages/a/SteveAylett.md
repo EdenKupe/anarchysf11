@@ -6,6 +6,10 @@ tags:
 - A
 - book
 title: "Steve Aylett - The Book Lovers (2024)"
+creator: "Steve Aylett"
+work: "The Book Lovers (2024)"
+filedBy: creator
+sortKey: "Aylett, Steve"
 ---
 
 Witty and exuberant anarchist-inflected steampunk, actively promoted by Michael Moorcock and Alan Moore. Aylett is a member of the Facebook Anarchism and Science Fiction Forum.

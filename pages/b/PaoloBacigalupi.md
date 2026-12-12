@@ -7,6 +7,10 @@ tags:
 - book
 title: "Paolo Bacigalupi - Pump Six and Other Stories  (2008); The Windup Girl (2009);
   The Water Knife (2014)"
+creator: "Paolo Bacigalupi"
+work: "Pump Six and Other Stories (2008); The Windup Girl (2009); The Water Knife (2014)"
+filedBy: creator
+sortKey: "Bacigalupi, Paolo"
 ---
 
 At <a href="http://worldbuilding.stackexchange.com/questions/17163/how-to-make-a-fictional-anarchist-society-believable-to-non-anarchists"> worldbuilding.stackexchange.com</a>, 'recognizer' suggests that, leaving aside  his environmental and technological themes, in _The Windup Girl_ and other works, Bacigalupi  "often addresses the conflicts between state power and private (corporate or  individual) power, and how these power relationships affect his protagonists." <a href="https://medium.com/@andrewdhudson/on-the-political-dimensions-of-solarpunk-c5a7b4bf8df4#.h3ytsz7b6"> Andrew Dana Hudson</a> sees _The Windup Girl_ as a vision of "solarpunk-gone-wrong". Teflon includes it in his <a href="https://seesharppress.wordpress.com/2013/10/24/anarchist-science-fiction-favorite-novels/"> Essential Novels</a>, where he describes it as "Antiauthoritarian and  anti-corporatist, but not specifically anarchist." It was recommended in a <a href="http://www.rudyrucker.com/blog/mp3/rucker_bisson_shirley_anarchist_book_fair_san_francisco_march_31_2012.mp3"> panel discussion</a> between Rudy Rucker, Terry Bisson and John Shirley at the  2012 San Francisco anarchist book fair. It's also included in the <a href="http://thinkgalactic.org/reading-lists/by-author/">Think Galactic</a>  reading list, as is _Pump Six and Other Stories_.

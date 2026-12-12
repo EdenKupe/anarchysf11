@@ -6,6 +6,10 @@ tags:
 - C
 - film
 title: "Steven Spielberg - Close Encounters of the Third Kind"
+creator: "Steven Spielberg"
+work: "Close Encounters of the Third Kind"
+filedBy: work
+sortKey: "Close Encounters of the Third Kind"
 ---
 
 The life of an ordinary blue-collar work changes forever  after an encounter with a UFO, leading eventually to first contact with the  aliens.

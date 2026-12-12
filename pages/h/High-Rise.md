@@ -6,6 +6,10 @@ tags:
 - H
 - film
 title: "Ben Wheatley - High-Rise"
+creator: "Ben Wheatley"
+work: "High-Rise"
+filedBy: work
+sortKey: "High-Rise"
 ---
 
 Based on the novel by J.G. Ballard, the film is set in a  luxury tower block in the 1970s. With all facilities located on-site, residents  gradually detach their lives from the outside world, the infrastructure begins  to fail, tensions become apparent, and the building soon descends entropically  into class war between upper and lower floors.

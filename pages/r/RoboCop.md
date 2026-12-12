@@ -6,6 +6,10 @@ tags:
 - R
 - film
 title: "Paul Verhoeven - RoboCop"
+creator: "Paul Verhoeven"
+work: "RoboCop"
+filedBy: work
+sortKey: "RoboCop"
 ---
 
 Set in a near-future crime-ridden Detroit, the  film concerns a police officer who is shot dead by a criminal gang  but subsequently revived by a megacorporation as a superhuman cyborg  law enforcer.

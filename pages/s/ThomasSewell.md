@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Thomas Sewell - Sharper Security"
+creator: "Thomas Sewell"
+work: "Sharper Security"
+filedBy: creator
+sortKey: "Sewell, Thomas"
 ---
 
 Anarcho-capitalist novel set in the relatively near future, featuring an Arizona of competing sovereign security companies. Decidedly subliterary.

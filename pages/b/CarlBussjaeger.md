@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Carl Bussjaeger - The  Anarchists"
+creator: "Carl Bussjaeger"
+work: "The Anarchists"
+filedBy: creator
+sortKey: "Bussjaeger, Carl"
 ---
 
 Libertarian SF collection.  Readable, and entertaining in parts.

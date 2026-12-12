@@ -7,6 +7,10 @@ tags:
 - book
 title: "Brian Francis Slattery - Liberation: Being the Adventures of the Slick Six
   After the  Collapse of the United States of America"
+creator: "Brian Francis Slattery"
+work: "Liberation: Being the Adventures of the Slick Six After the Collapse of the United States of America"
+filedBy: creator
+sortKey: "Slattery, Brian Francis"
 ---
 
 Included in  Killjoy's list of stories that feature sympathetic  anarchist characters.

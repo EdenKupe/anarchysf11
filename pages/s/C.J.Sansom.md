@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "C.J. Sansom - Dominion"
+creator: "C.J. Sansom"
+work: "Dominion"
+filedBy: creator
+sortKey: "Sansom, C.J."
 ---
 
 Weighty alternate history novel set in a 1952 in which the UK had surrendered to Germany in 1940, after Dunkirk.

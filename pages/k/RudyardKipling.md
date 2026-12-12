@@ -6,6 +6,10 @@ tags:
 - K
 - book
 title: "Rudyard Kipling - 'With the Night Mail' (1905); 'As Easy as A.B.C.' (1912)"
+creator: "Rudyard Kipling"
+work: "'With the Night Mail' (1905); 'As Easy as A.B.C.' (1912)"
+filedBy: creator
+sortKey: "Kipling, Rudyard"
 ---
 
 "Effective but reactionary" . . . (Moorcock 1978)

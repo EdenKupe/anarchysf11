@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Tom McGrath - Megamind"
+creator: "Tom McGrath"
+work: "Megamind"
+filedBy: work
+sortKey: "Megamind"
 ---
 
 Weakly humorous cartoon superhero film, strictly for  children.

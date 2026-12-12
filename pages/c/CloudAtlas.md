@@ -6,6 +6,10 @@ tags:
 - C
 - film
 title: "The Wachowskis and Tom Tykwer - Cloud  Atlas"
+creator: "The Wachowskis and Tom Tykwer"
+work: "Cloud Atlas"
+filedBy: work
+sortKey: "Cloud Atlas"
 ---
 
 Complex story set at six points in time, from 1849 through  2321, with the same six actors playing different roles in different threads, the  stories and characters having tenuous and serendipitous connections across all  timelines. Bold and engaging, despite its length.

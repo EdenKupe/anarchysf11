@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Gautam Bhatia - The Sentence; to be republished in 2027 as The Fifth Inflection"
+creator: "Gautam Bhatia"
+work: "The Sentence; to be republished in 2027 as The Fifth Inflection"
+filedBy: creator
+sortKey: "Bhatia, Gautam"
 ---
 
 Concerns a legal case in which a decision has to be made as to whether or not to revive a man who'd served a hundred years of the 'sleep of death', his sentence for an alleged assassination.

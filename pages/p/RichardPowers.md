@@ -6,6 +6,10 @@ tags:
 - P
 - book
 title: "Richard Powers - The Overstory"
+creator: "Richard Powers"
+work: "The Overstory"
+filedBy: creator
+sortKey: "Powers, Richard"
 ---
 
 Pulitzer Prize-winning novel about eco-activists engaged in direct action to preserve ancient forest, the sciences here being ecology and botany, with the author showing exceptional empathy for the interconnectedness of life.

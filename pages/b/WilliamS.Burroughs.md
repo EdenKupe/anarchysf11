@@ -8,6 +8,10 @@ tags:
 title: "William S. Burroughs - The Naked Lunch (1959); The Soft  Machine (1961/6);
   Nova Express (1966); The Ticket That Exploded  (1968); The Wild Boys (1969), Exterminator!
   (1974); Cities of the Red Night (1981),  Ghost of Chance (1991)"
+creator: "William S. Burroughs"
+work: "The Naked Lunch (1959); The Soft Machine (1961/6); Nova Express (1966); The Ticket That Exploded (1968); The Wild Boys (1969), Exterminator! (1974); Cities of the Red Night (1981), Ghost of Chance (1991)"
+filedBy: creator
+sortKey: "Burroughs, William S."
 ---
 
 Burroughs's work is difficult to describe or classify, but  most of his books have some SF interest, and among these all the above titles  have been referred to in anarchist publications. The most characteristic and  recurrent of his themes is stated succinctly in <em>The Naked Lunch</em>:

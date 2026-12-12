@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Richard Linklater - A Scanner Darkly"
+creator: "Richard Linklater"
+work: "A Scanner Darkly"
+filedBy: work
+sortKey: "Scanner Darkly, A"
 ---
 
 Fine film version of the Philip K. Dick novel, which was  in turn one of his finest. 

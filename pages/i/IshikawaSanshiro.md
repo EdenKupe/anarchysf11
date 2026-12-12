@@ -6,6 +6,10 @@ tags:
 - I
 - book
 title: "Ishikawa Sanshiro - Japan Fifty Years From Now (Go-jū  Nen ato no Nihon)"
+creator: "Ishikawa Sanshiro"
+work: "Japan Fifty Years From Now (Go-jū Nen ato no Nihon)"
+filedBy: creator
+sortKey: "Ishikawa Sanshiro"
 ---
 
 An anarchist vision of utopia, in  which "The Japan of the year 1996 embodies qualities of Ishikawa's anarchist  philosophy he developed all his life. Ishikawa casts himself as the character of  an old man (120 years-old!) discussing how anarchist revolution had been  achieved in Japan so many years ago." (<a href="https://open.library.ubc.ca/cIRcle/collections/ubctheses/831/items/1.0098971">Schnick</a>)

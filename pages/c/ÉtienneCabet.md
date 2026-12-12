@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Étienne Cabet - Travels in Icaria"
+creator: "Étienne Cabet"
+work: "Travels in Icaria"
+filedBy: creator
+sortKey: "Cabet, Étienne"
 ---
 
 Icaria proves to be a communist utopia of rather an authoritarian stamp.

@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Robert Anton Wilson & Robert Shea - Illuminatus!"
+creator: "Robert Anton Wilson & Robert Shea"
+work: "Illuminatus!"
+filedBy: creator
+sortKey: "Wilson, Robert Anton & Robert Shea"
 ---
 
 The _Illuminatus!_ trilogy has more to say about more varieties of anarchism than any other work of sf. It's a remarkable display of intersecting paranoid conspiracy theories, interwoven with elements of Verne, Rand and Lovecraft. A number of central characters are anarchists of one form or another. To select two: Simon Moon is a second-generation anarchist, son of an anarchist-pacifist devotee of Tolstoy and an anarcho-syndicalist Wobbly who follows Bakunin; he himself, child of the sixties, has become a Crazy, a yippie-type surrealist anarchist, for whom freedom will come not through love or force, as his parents argue, but through the imagination.  He believes that anarchism is only meaningful if it tackles reality itself,  holding that reality is "thermoplastic, not thermosetting, you know" (Sphere pb  edn, Vol. 1:114) Hagbard Celine shares some common ground with Moon: when asked  by Moon to name his game he replies "'Proving that government is a hallucination  in the minds of governors'" (1:189); however, although he considers his group to  be "'political non-Euclideans'" (1:87), the system he described in his _Never  Whistle While You're Pissing_, often quoted approvingly in _Illuminatus_,  is explicitly anarcho-capitalism; Celine also turns out to be an Illuminatus Primus,  amongst other things. More exotically, gorillas and dolphins (one of whom is a  character in the book) are all said to be anarchists (II: 29-30), as apparently were the ancient inhabitants of Atlantis  (II: 245).

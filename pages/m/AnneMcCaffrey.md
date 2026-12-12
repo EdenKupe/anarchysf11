@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Anne McCaffrey - To Ride Pegasus"
+creator: "Anne McCaffrey"
+work: "To Ride Pegasus"
+filedBy: creator
+sortKey: "McCaffrey, Anne"
 ---
 
 _Freedom_'s inadequate 1975 review missed the book's  central law-and-order message. (Brent 1975)

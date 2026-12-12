@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Nevil Shute - On the Beach"
+creator: "Nevil Shute"
+work: "On the Beach"
+filedBy: creator
+sortKey: "Shute, Nevil"
 ---
 
 With most of the world already dead from the nuclear  holocaust, Australians await the fallout; the central characters end up taking  suicide pills.

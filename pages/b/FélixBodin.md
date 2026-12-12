@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Félix Bodin - The Novel of the Future (first published as Le roman de l'avenir)"
+creator: "Félix Bodin"
+work: "The Novel of the Future (first published as Le roman de l'avenir)"
+filedBy: creator
+sortKey: "Bodin, Félix"
 ---
 
 Important to the history of sf, but otherwise of little interest now.

@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Joe Cornish - Attack the Block"
+creator: "Joe Cornish"
+work: "Attack the Block"
+filedBy: work
+sortKey: "Attack the Block"
 ---
 
 Centres on members of a teenage street gang  who have to defend themselves from a Guy Fawkes Night attack by  predatory alien invaders on a council estate tower block in south  London.

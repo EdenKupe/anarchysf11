@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Orson Scott Card - Seventh Son (1987)"
+creator: "Orson Scott Card"
+work: "Seventh Son (1987)"
+filedBy: creator
+sortKey: "Card, Orson Scott"
 ---
 
 Of the <em>Tales of Alvin Maker</em> series, beginning with <em>Seventh Son</em>, Toni Bloodworth, in a 2000 posting to the original AnarchySF mailing list, wrote:

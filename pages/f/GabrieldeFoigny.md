@@ -6,6 +6,10 @@ tags:
 - F
 - book
 title: "Gabriel de Foigny - The Southern Land, Known"
+creator: "Gabriel de Foigny"
+work: "The Southern Land, Known"
+filedBy: creator
+sortKey: "Foigny, Gabriel de"
 ---
 
 Proto-sf fantastic voyage, in which a traveller arrives in Australia, to find a utopia of hermaphrodites made possible in part because there can be no issues based on sexual dimorphism; the traveller fits in immediately, as he too is a  hermaphrodite.

@@ -6,6 +6,10 @@ tags:
 - M
 - TV
 title: "Sam Esmail - Mr.  Robot"
+creator: "Sam Esmail"
+work: "Mr. Robot"
+filedBy: work
+sortKey: "Mr. Robot"
 ---
 
 A disaffected hacker is recruited into a group seeking to  bring down capitalism by wiping out debt. There are numerous references on the  internet to the eponymous Mr Robot—the group's leader—being an 'anarchist', or  even an 'insurrectionary anarchist', but this isn't supported by the programme  content. Nonetheless, it's attractively anti-capitalist.

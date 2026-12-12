@@ -7,6 +7,10 @@ tags:
 - book
 title: "William F. Gibson - Neuromancer (1984); Idoru (1997); All Tomorrow's Parties
   (1999); Pattern Recognition (2003); Distrust That Particular Flavor (2012)"
+creator: "William F. Gibson"
+work: "Neuromancer (1984); Idoru (1997); All Tomorrow's Parties (1999); Pattern Recognition (2003); Distrust That Particular Flavor (2012)"
+filedBy: creator
+sortKey: "Gibson, William F."
 ---
 
 _Neuromancer_ is of course a cyberpunk classic. It is among the works of Gibson and Bruce Sterling that are discussed in Call (1999 - see bibliography), for whom this novel, in a way, "represents a crucial transition point between the modern and the postmodern."

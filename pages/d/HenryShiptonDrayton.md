@@ -7,6 +7,10 @@ tags:
 - book
 title: "Henry Shipton Drayton - In Oudemon: Reminiscences of an Unknown People by
   an Occasional Traveller"
+creator: "Henry Shipton Drayton"
+work: "In Oudemon: Reminiscences of an Unknown People by an Occasional Traveller"
+filedBy: creator
+sortKey: "Drayton, Henry Shipton"
 ---
 
 Futuristic utopia set in South America. "It is anarchistic  in that there is no authority except an advisory board, and communistic in that  the land is communally owned and there is little personal property." [Bleiler:  209]

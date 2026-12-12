@@ -6,6 +6,10 @@ tags:
 - C
 - film
 title: "Anthony Russo and Joe Russo - Captain America: Civil War"
+creator: "Anthony Russo and Joe Russo"
+work: "Captain America: Civil War"
+filedBy: work
+sortKey: "Captain America: Civil War"
 ---
 
 Lots of action and some pretty good effects, but basically  a silly story of too many superheroes fighting each other.

@@ -6,6 +6,10 @@ tags:
 - A
 - book
 title: "Alba Roja - Darlingtonia"
+creator: "Alba Roja"
+work: "Darlingtonia"
+filedBy: creator
+sortKey: "Alba Roja"
 ---
 
 Described by Francis Hines, in his 2021 PhD thesis <a href="https://www.academia.edu/69247545/Evading_Representation_The_Literature_of_Contemporary_U_S_Anarchism">_Evading Representation: The Literature of Contemporary U.S. Anarchism_</a>, 

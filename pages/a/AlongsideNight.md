@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "J. Neil Schulman - Alongside Night"
+creator: "J. Neil Schulman"
+work: "Alongside Night"
+filedBy: work
+sortKey: "Alongside Night"
 ---
 
 Film version of Schulman's novel, directed by the author.

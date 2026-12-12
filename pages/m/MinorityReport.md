@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Steven Spielberg - Minority Report"
+creator: "Steven Spielberg"
+work: "Minority Report"
+filedBy: work
+sortKey: "Minority Report"
 ---
 
 In the year 2054 a specialized police department apprehends criminals based on  the precognition of three psychics.

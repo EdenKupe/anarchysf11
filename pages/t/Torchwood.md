@@ -6,6 +6,10 @@ tags:
 - T
 - TV
 title: "Russell T. Davies - Torchwood"
+creator: "Russell T. Davies"
+work: "Torchwood"
+filedBy: work
+sortKey: "Torchwood"
 ---
 
 _Doctor Who_ spin-off, featuring a covert agency  called Torchwood which investigates extraterrestrial and supernatural incidents  on Earth.

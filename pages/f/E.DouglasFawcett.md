@@ -6,6 +6,10 @@ tags:
 - F
 - book
 title: "E. Douglas Fawcett - Hartmann the Anarchist"
+creator: "E. Douglas Fawcett"
+work: "Hartmann the Anarchist"
+filedBy: creator
+sortKey: "Fawcett, E. Douglas"
 ---
 
 In 1920 Hartmann, having invented a tough, light metal,  launches his aeronef the _Attila_ and mounts a raid on London. His object,  he says, is "to wreck civilization . . . We are Rousseaus who advocate a return  to a simpler life . . . We want no more 'systems,' or 'constitutions'—we shall  have anarchy." (Tangent edn: 83-4) Parliament, the Bank of England, the Stock  Exchange and St Paul's are destroyed, and the crew of the _Attila_ use  flamethrowers on the crowds in Farringdon St. However, less than a fifth of  London is destroyed, Hartmann hears no news of similar risings overseas, and on  learning that he has killed his own mother he blows up the _Attila_, with  himself and all on board. Order is restored, and the Empire recovers.

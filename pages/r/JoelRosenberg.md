@@ -6,6 +6,10 @@ tags:
 - R
 - other
 title: "Joel Rosenberg"
+creator: "Joel Rosenberg"
+work: ""
+filedBy: creator
+sortKey: "Rosenberg, Joel"
 ---
 
 From a 1985 convention report  <a href="http://users.bestweb.net/~jamesl/TarasW1992.html"> online</a>:

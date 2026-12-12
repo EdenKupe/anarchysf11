@@ -6,6 +6,10 @@ tags:
 - Z
 - film
 title: "Terry Gilliam - The Zero Theorem"
+creator: "Terry Gilliam"
+work: "The Zero Theorem"
+filedBy: work
+sortKey: "Zero Theorem, The"
 ---
 
 A reclusive computer geek is commissioned by 'The  Management' to work on a formula which would prove that life has no meaning.  Very much in the vein of _Brazil_. Eccentric, humorous, but darkly bleak.

@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Steven Lisberger - Slipstream"
+creator: "Steven Lisberger"
+work: "Slipstream"
+filedBy: work
+sortKey: "Slipstream"
 ---
 
 Bounty hunters and a runaway android, in a post-climate change world of constant  high winds.

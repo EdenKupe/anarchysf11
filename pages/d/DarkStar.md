@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "John Carpenter - Dark Star"
+creator: "John Carpenter"
+work: "Dark Star"
+filedBy: work
+sortKey: "Dark Star"
 ---
 
 Satirical space story. The Dark Star has been roaming space  on a mission to destroy 'unstable' planets, but after 20 years  systems are breaking down, and the crew are bored witless. Things go  completely belly-up. Lots of delicious black humour.

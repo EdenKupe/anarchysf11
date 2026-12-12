@@ -6,6 +6,10 @@ tags:
 - N
 - book
 title: "Chris Newport - The White Bones of Truth"
+creator: "Chris Newport"
+work: "The White Bones of Truth"
+filedBy: creator
+sortKey: "Newport, Chris"
 ---
 
 Recommended by <a href="http://nwsfsnews.blogspot.com/2009/10/i-wanna-read-sf-anarchy.html"> Common Action</a> at the panel "Beyond The Dispossessed: Anarchism and Science  Fiction" at the Seattle Anarchist Bookfair in October 2009.

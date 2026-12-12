@@ -6,6 +6,10 @@ tags:
 - G
 - film
 title: "Alain Bourret - The Glass Fortress"
+creator: "Alain Bourret"
+work: "The Glass Fortress"
+filedBy: work
+sortKey: "Glass Fortress, The"
 ---
 
 Disappointing French short, rather freely adapted from  Zamyatin's _We_, and stylistically derivative of _La Jetée_.

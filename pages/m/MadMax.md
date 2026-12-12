@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "George Miller - Mad Max"
+creator: "George Miller"
+work: "Mad Max"
+filedBy: work
+sortKey: "Mad Max"
 ---
 
 In a post-apocalypse Australia a cop seeks revenge on a  violent motorcycle gang.

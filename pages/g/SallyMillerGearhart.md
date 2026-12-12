@@ -6,6 +6,10 @@ tags:
 - G
 - book
 title: "Sally Miller Gearhart - The Wanderground"
+creator: "Sally Miller Gearhart"
+work: "The Wanderground"
+filedBy: creator
+sortKey: "Gearhart, Sally Miller"
 ---
 
 A future of sexual apartheid, with men in the cities and  women in the hills, seen exclusively from the women's point of view; the women  have developed nebulous psi powers and communicate freely with animals and birds  as well as each other.

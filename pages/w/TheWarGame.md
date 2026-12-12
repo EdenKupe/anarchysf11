@@ -6,6 +6,10 @@ tags:
 - W
 - film
 title: "Peter Watkins - The War Game"
+creator: "Peter Watkins"
+work: "The War Game"
+filedBy: work
+sortKey: "War Game, The"
 ---
 
 Made for TV depiction of what it might be like after a nuclear attack on England, deemed by the BBC too shocking to broadcast, so never aired on UK TV until 1985. That, at least, was the official line, but Bleart 

@@ -7,6 +7,10 @@ tags:
 - book
 title: "Harry Harrison - 'The Streets of Ashkelon' (1962; aka 'An Alien  Agony');
   Bill, the Galactic Hero (1965); The Stainless  Steel Rat Gets Drafted (1987)"
+creator: "Harry Harrison"
+work: "'The Streets of Ashkelon' (1962; aka 'An Alien Agony'); Bill, the Galactic Hero (1965); The Stainless Steel Rat Gets Drafted (1987)"
+filedBy: creator
+sortKey: "Harrison, Harry"
 ---
 
 For John Pilgrim the 1962 story ("this horrific little  tale") "poses the question of the amount of harm that the introduction of  religion would do to a race who had  managed to develop without any concept of the supernatural, or of God. The  author's standpoint here is that the harm would be enormous and irreparable" . .  . (Pilgrim 1963)

@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Bong Joon-ho - Snowpiercer"
+creator: "Bong Joon-ho"
+work: "Snowpiercer"
+filedBy: work
+sortKey: "Snowpiercer"
 ---
 
 Set aboard the globe-spanning _Snowpiercer_ train which holds the last remnants of humanity after an attempt at  engineering an end to climate change has reversed the warming too  far and created a new ice age. The train is stratified on class  lines, front to back, and the under-class tail-section passengers  rebel against the privileged few at the front of the train.

@@ -6,6 +6,10 @@ tags:
 - F
 - book
 title: "Anatole France - The White Stone  (1905);  Penguin Island (1908)"
+creator: "Anatole France"
+work: "The White Stone (1905); Penguin Island (1908)"
+filedBy: creator
+sortKey: "France, Anatole"
 ---
 
 The last quarter of <em>The White Stone</em> recounts a dream of a 23rd  century collectivist utopia in a federal Europe; there remains a strong  anarchist opposition, which is generally tolerated. For Marie-Louise Berneri "Anatole  France's utopian sketch in <em>La Pierre Blanche</em> has been rightly ignored, as  it is one of his dullest pieces of writing" . . . (Berneri 1949: 293)

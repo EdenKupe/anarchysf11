@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Missouri Williams - The Doloriad"
+creator: "Missouri Williams"
+work: "The Doloriad"
+filedBy: creator
+sortKey: "Williams, Missouri"
 ---
 
 Following an unspecified catastrophe, a small incestuous community, viewed from within, is essentially devolving. The novel was reviewed by Nick Mamatas, in _The Anarchist Review of Books_ #4, who concludes:

@@ -14,6 +14,10 @@ title: "Ursula K. Le Guin - Rocannon's World (1966); The Left Hand of Darkness (
   of the Inland Sea (1994); 'Solitude' (1994); Four Ways to Forgiveness (1995);
   The Telling (2000); The Birthday of the World, and Other Stories (2002); 'Notes
   from the Inner City' (2006); The Wild Girls plus (2011)"
+creator: "Ursula K. Le Guin"
+work: "Rocannon's World (1966); The Left Hand of Darkness (1969); The Lathe of Heaven (1971); 'Vaster than Empires and More Slow' (1971); 'The Ones Who Walk away from Omelas' (1973); The Dispossessed. An Ambiguous Utopia (1974); 'The Day before the Revolution' (1974); 'The New Atlantis' (1975); The Word for World is Forest (1972/1976); The Eye of the Heron (1978); The Compass Rose (1982); Always Coming Home (1985); Buffalo Gals and Other Animal Presences (1987); A Fisherman of the Inland Sea (1994); 'Solitude' (1994); Four Ways to Forgiveness (1995); The Telling (2000); The Birthday of the World, and Other Stories (2002); 'Notes from the Inner City' (2006); The Wild Girls plus (2011)"
+filedBy: creator
+sortKey: "Le Guin, Ursula K."
 ---
 
 In a 2008 interview Ursula Le Guin stated that she didn't consider herself an anarchist, because "I entirely lack the activist element". But when asked if she minded that a lot of anarchists claimed her, in approximately the same way they claimed Tolstoy, her response was "Of course I don't mind! I am touched and feel unworthy." (strangers, 2008; and republished in Killjoy's _Mythmakers & Lawbreakers. Anarchist writers on fiction_) Asked, in 2011, if she would describe herself as an anarchist (politically), her reply was "Politically, no; I vote, I'm a Democrat. But I find pacificist anarchist thought fascinating, stimulating, endlessly fruitful." (<a href="http://www.amazon.co.uk/reader/1604864036?_encoding=UTF8&amp;query=lovely art#reader_1604864036">'A Lovely Art'</a>, p91) Jamie Heckert, writing in _Fifth Estate_ in 2010, reflected:

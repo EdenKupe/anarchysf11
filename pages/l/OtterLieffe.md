@@ -7,6 +7,10 @@ tags:
 - book
 title: "Otter Lieffe - Margins and Murmurations (2017); Conserve and Control (2018);
   Dignity (2020)"
+creator: "Otter Lieffe"
+work: "Margins and Murmurations (2017); Conserve and Control (2018); Dignity (2020)"
+filedBy: creator
+sortKey: "Lieffe, Otter"
 ---
 
 Lieffe comes to SF with an unusual and rather refreshing perspective. _Margins and Murmurations_ (the first in a trilogy, each book of which is readable as a standalone novel) presents a not-too-distant future dystopia in which the LGBTQ+ community, sex workers, and disabled people are centre stage in the Resistance. _Conserve and Control_ is set in the same future, but further ahead (a hundred years from the publication date), and, in the author's words, the second book "looks superficially like a liberal utopia – all permaculture gardens and trans-inclusive corporations – but is very much the most sinister world I could find the power to write in 2018." _Dignity_ is at a nearer stage in the same future, when the pandemic of the 2020s is still within living memory; Lieffe says her intention was for _Dignity_ to be "the most utopic writing I could find within myself."

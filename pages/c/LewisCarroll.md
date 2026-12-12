@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Lewis Carroll - Alice's Adventures in Wonderland"
+creator: "Lewis Carroll"
+work: "Alice's Adventures in Wonderland"
+filedBy: creator
+sortKey: "Carroll, Lewis"
 ---
 
 So much a part of our cultural heritage that for years I  didn't include it in this listing. But it has been as familiar to anarchists as  to other readers, and was commented on by, for instance, Alex Comfort, Herbert  Read, and George Woodcock.

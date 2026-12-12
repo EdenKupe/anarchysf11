@@ -6,6 +6,10 @@ tags:
 - W
 - film
 title: "Alex Rivera - Why Cybraceros?"
+creator: "Alex Rivera"
+work: "Why Cybraceros?"
+filedBy: work
+sortKey: "Why Cybraceros?"
 ---
 
 Five-minute short, a spoof documentary  announcing a new programme by which Mexican farm labourers are not  required to migrate in person to the USA, but can control robotic  labourers over the Internet. Rivera writes:

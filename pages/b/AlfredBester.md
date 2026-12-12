@@ -7,6 +7,10 @@ tags:
 - book
 title: "Alfred Bester - The Demolished Man (1953); The Stars My Destination (a.k.a.
   Tiger! Tiger!) (1956)"
+creator: "Alfred Bester"
+work: "The Demolished Man (1953); The Stars My Destination (a.k.a. Tiger! Tiger!) (1956)"
+filedBy: creator
+sortKey: "Bester, Alfred"
 ---
 
 John Pilgrim wrote:

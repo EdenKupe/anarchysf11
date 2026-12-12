@@ -6,6 +6,10 @@ tags:
 - T
 - book
 title: "Dave Thorpe - Doc Chaos: The Chernobyl Effect"
+creator: "Dave Thorpe"
+work: "Doc Chaos: The Chernobyl Effect"
+filedBy: creator
+sortKey: "Thorpe, Dave"
 ---
 
 Described as an allegorical satire on the nuclear age, this was published by the anarchist Hooligan Press, and favourably reviewed in _Freedom_. (D.R. 1988)

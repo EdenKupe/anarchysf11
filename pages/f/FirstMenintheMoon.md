@@ -6,6 +6,10 @@ tags:
 - F
 - film
 title: "Nathan Juran - First Men in the Moon"
+creator: "Nathan Juran"
+work: "First Men in the Moon"
+filedBy: work
+sortKey: "First Men in the Moon"
 ---
 
 Adaptation of the Wells novel, brought up to date by  framing the story with a 1960s moon landing and the unexpected discovery there  of the British flag, with a note claiming the moon for Queen Victoria.

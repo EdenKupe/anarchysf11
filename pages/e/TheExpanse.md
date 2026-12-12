@@ -6,6 +6,10 @@ tags:
 - E
 - TV
 title: "Mark Fergus and Hawk Ostby - The  Expanse"
+creator: "Mark Fergus and Hawk Ostby"
+work: "The Expanse"
+filedBy: work
+sortKey: "Expanse, The"
 ---
 
 A police detective in the asteroid belt, the executive  officer of an interplanetary ice hauler, and an earth-bound UN executive slowly  uncover a conspiracy that threatens the Earth's rebellious colony on the  asteroid belt. Superior series with high production values.

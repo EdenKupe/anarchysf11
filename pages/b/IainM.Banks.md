@@ -10,6 +10,10 @@ title: "Iain M. Banks - The Wasp Factory (1984—as by Iain Banks), Transition (
   the Art  (1989; expanded as a collection 1991), Use of Weapons (1990), Excession
   (1996), Inversions  (1998);  Look to Windward (2000), Matter  (2008), Surface Detail
   (2010), The Hydrogen Sonata (2012); The Algebraist (2004)"
+creator: "Iain M. Banks"
+work: "The Wasp Factory (1984—as by Iain Banks), Transition (2009); Culture series—Consider Phlebas (1987), The Player of Games (1988), The State of the Art (1989; expanded as a collection 1991), Use of Weapons (1990), Excession (1996), Inversions (1998); Look to Windward (2000), Matter (2008), Surface Detail (2010), The Hydrogen Sonata (2012); The Algebraist (2004)"
+filedBy: creator
+sortKey: "Banks, Iain M."
 ---
 
 Banks's first published novel, _The Wasp Factory_, isn't science fiction by most people's understanding, though it was written in response to successive rejection slips for his earlier sf productions. In his (later) preface the author describes it as "a first-person narrative set on a remote Scottish nearly-island told by a normality-challenged teenage eccentric with severe violence issues", a form that "allowed me to treat it as something resembling science fiction." He says "it was supposed to be a pro-feminist, anti-militarist work, satirising religion and commenting on the way we're shaped by our surroundings and upbringing and the usually skewed information we're presented with by those in power." <a href="https://seesharppress.wordpress.com/2014/11/25/positive-science-fiction-iain-m-banks-culture-novels/">Zeke Teflon</a>, with whom I rarely disagree, says of the novel "While it’s very well written, it’s also horrifying and depressing. It’s one of the very few well written books I’ve encountered that I wouldn’t recommend and that I regret reading." For myself, I'm very glad to have read it, and would readily recommend it to anyone. It is authentically disturbing, and one of the reasons for this is surely that Banks introduced enough from his own life experience that the narrative carries genuine conviction.

@@ -7,6 +7,10 @@ tags:
 - book
 title: "Katherine Burdekin (writing as Murray Constantine) - Swastika Night (1937);
   The End of This Day's Business (1989; written 1935)"
+creator: "Katherine Burdekin (writing as Murray Constantine)"
+work: "Swastika Night (1937); The End of This Day's Business (1989; written 1935)"
+filedBy: creator
+sortKey: "Burdekin, Katherine (writing as Murray Constantine)"
 ---
 
 For Moorcock, _Swastika Night_ "seems to think that Christianity could conquer Hitler but is otherwise a pretty incisive projection of Nazism several hundred years in the future". (Moorcock 1978)

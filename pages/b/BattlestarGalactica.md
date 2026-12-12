@@ -7,6 +7,10 @@ tags:
 - film
 title: "Michael Rymer, developed by Ronald D. Moore - Battlestar Galactica; TV miniseries
   and four seasons, totalling 75 episodes"
+creator: "Michael Rymer, developed by Ronald D. Moore"
+work: "Battlestar Galactica; TV miniseries and four seasons, totalling 75 episodes"
+filedBy: work
+sortKey: "Battlestar Galactica; TV miniseries and four seasons, totalling 75 episodes"
 ---
 
 Acclaimed and successful re-envisioning of a poor 1978 series of the same name.

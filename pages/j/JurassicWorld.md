@@ -6,6 +6,10 @@ tags:
 - J
 - film
 title: "Colin Trevorrow - Jurassic World"
+creator: "Colin Trevorrow"
+work: "Jurassic World"
+filedBy: work
+sortKey: "Jurassic World"
 ---
 
 Fourth in the _Jurassic Park_ franchise. The dinosaur theme park descends  into chaos when a genetically engineered ahistorical dinosaur (the '_Indominus  rex_') breaks loose and goes on a rampage across the island.

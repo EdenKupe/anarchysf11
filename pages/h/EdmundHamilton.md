@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "Edmund Hamilton - 'The Island of Unreason'"
+creator: "Edmund Hamilton"
+work: "'The Island of Unreason'"
+filedBy: creator
+sortKey: "Hamilton, Edmund"
 ---
 
 "Those who commit 'breach of reason'—as, for example, by refusing the mate assigned to them by the Eugenic Board—are sentenced to spend time on the Island of Unreason, where there is  "no form of government"." (Dan Clore)

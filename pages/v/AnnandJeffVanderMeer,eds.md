@@ -7,6 +7,10 @@ tags:
 - book
 title: "Ann and Jeff VanderMeer, eds - Sisters of the Revolution. A Feminist  Speculative
   Fiction Anthology"
+creator: "Ann and Jeff VanderMeer, eds"
+work: "Sisters of the Revolution. A Feminist Speculative Fiction Anthology"
+filedBy: creator
+sortKey: "VanderMeer, Ann and Jeff, eds"
 ---
 
 A fine collection of stories, though only a  minority are science fiction per se.

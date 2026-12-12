@@ -8,6 +8,10 @@ tags:
 title: "Italo Calvino - Invisible Cities (1974; originally published in 1972 as Le
   cittá invisibili); If on a winter's night a traveller (1981; originally published
   in 1979 as Se una notte d'inverno un viaggiatore)"
+creator: "Italo Calvino"
+work: "Invisible Cities (1974; originally published in 1972 as Le cittá invisibili); If on a winter's night a traveller (1981; originally published in 1979 as Se una notte d'inverno un viaggiatore)"
+filedBy: creator
+sortKey: "Calvino, Italo"
 ---
 
 _Invisible Cities_ is not sf, but was nominated for a Nebula award in 1975, and merits mention in <a href="http://www.sf-encyclopedia.com/entry/calvino_italo">SFE</a>. Seen as a postmodern novel, it's presented as a conversation between Marco Polo and 

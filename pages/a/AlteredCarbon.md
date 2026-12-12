@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Laeta Kalogridis - Altered Carbon"
+creator: "Laeta Kalogridis"
+work: "Altered Carbon"
+filedBy: work
+sortKey: "Altered Carbon"
 ---
 
 Based on the novel by Richard Morgan. Received about a minute's discussion at the end of one of the anarchySF

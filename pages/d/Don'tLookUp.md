@@ -3,9 +3,13 @@ date: git Last Modified
 layout: libdoc_page.liquid
 permalink: adam-mckay/index.html
 tags:
-- L
+- D
 - film
 title: "Adam McKay - Don't Look Up"
+creator: "Adam McKay"
+work: "Don't Look Up"
+filedBy: work
+sortKey: "Don't Look Up"
 ---
 
 Well-intentioned but heavy-handed satire intended to call attention to the global climate crisis. The subject of much discussion on the Facebook Anarchist Film Group in December 2021: mixed opinions, but mostly negative.

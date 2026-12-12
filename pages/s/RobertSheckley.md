@@ -9,6 +9,10 @@ title: "Robert Sheckley - 'The Seventh Victim' (1953); 'Skulking Permit' (1954)
   ; 'A Ticket to Tranai' (1955);  Untouched by Human Hands (1955); 'Pilgrimage
   to Earth' (1956); 'The Prize  of Peril' (1958); 'The People Trap' (1968);  'The
   Resurrection Machine' (1989); 'Simul City' (1990)"
+creator: "Robert Sheckley"
+work: "'The Seventh Victim' (1953); 'Skulking Permit' (1954) ; 'A Ticket to Tranai' (1955); Untouched by Human Hands (1955); 'Pilgrimage to Earth' (1956); 'The Prize of Peril' (1958); 'The People Trap' (1968); 'The Resurrection Machine' (1989); 'Simul City' (1990)"
+filedBy: creator
+sortKey: "Sheckley, Robert"
 ---
 
 'The Seventh Victim' is among those cited in Curtoni's  bibliography.  It concerns a society in which murder has been institutionalised as,  paradoxically, a means of reducing crime. The 1966 novelisation (_The Tenth  Victim_), instanced by Curtoni, is distinctly inferior.

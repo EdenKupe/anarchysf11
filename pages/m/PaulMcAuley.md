@@ -7,6 +7,10 @@ tags:
 - book
 title: "Paul McAuley - Red Dust  (1993); Pasquale's Angel (1994); The Quiet War
   (2008); Gardens of the Sun (2009)"
+creator: "Paul McAuley"
+work: "Red Dust (1993); Pasquale's Angel (1994); The Quiet War (2008); Gardens of the Sun (2009)"
+filedBy: creator
+sortKey: "McAuley, Paul"
 ---
 
 _Red Dust_ is a complex novel set on a Chinese-run  Mars where terraforming is failing fast. One character is consistently referred  to as an anarchist, but little is made of this, the label apparently chiefly  intended to evoke the exotic.

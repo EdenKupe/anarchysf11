@@ -6,6 +6,10 @@ tags:
 - N
 - film
 title: "Hayao Miyazaki - Nausicaä of the Valley of the Wind (風の谷のナウシカ)"
+creator: "Hayao Miyazaki"
+work: "Nausicaä of the Valley of the Wind (風の谷のナウシカ)"
+filedBy: work
+sortKey: "Nausicaä of the Valley of the Wind (風の谷のナウシカ)"
 ---
 
 Set a thousand years after an environmental disaster, this  appealing anime film tells the story of Nausicaä, the young princess of the  Valley of the Wind, who is opposed by a neighbouring kingdom that seeks to  eradicate a jungle full of giant mutant insects, as she tries to resolve the  conflict amicably whilst protecting the local fauna.

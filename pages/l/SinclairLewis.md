@@ -6,6 +6,10 @@ tags:
 - L
 - book
 title: "Sinclair Lewis - Arrowsmith (1925); It Can't Happen Here (1935)"
+creator: "Sinclair Lewis"
+work: "Arrowsmith (1925); It Can't Happen Here (1935)"
+filedBy: creator
+sortKey: "Lewis, Sinclair"
 ---
 
 Paul Goodman drew attention to _Arrowsmith_ in his  1971 _New Reformation_, but found the idealised figure of the dedicated  scientific researcher "no longer believable". The book is almost fanatically  pro-science, and its uncritical attitude to vivisection is alienating.

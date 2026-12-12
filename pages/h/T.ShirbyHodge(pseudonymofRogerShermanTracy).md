@@ -7,6 +7,10 @@ tags:
 - book
 title: "T. Shirby Hodge (pseudonym of Roger Sherman Tracy) - The White Man's Burden.
   A Satirical Forecast"
+creator: "T. Shirby Hodge (pseudonym of Roger Sherman Tracy)"
+work: "The White Man's Burden. A Satirical Forecast"
+filedBy: creator
+sortKey: "Hodge, T. Shirby (pseudonym of Roger Sherman Tracy)"
 ---
 
 . . . "set in 5000 CE, by which  period the warlike and primitive white races have been restricted to North  America while, in black-dominated Africa, anarchism and scientific genius have  generated a utopian world." (<a href="http://www.sf-encyclopedia.com/Entry/hodge_t_shirby">SFE</a>)

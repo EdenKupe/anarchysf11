@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Kate Wilhelm - Where Late the Sweet Birds Sang"
+creator: "Kate Wilhelm"
+work: "Where Late the Sweet Birds Sang"
+filedBy: creator
+sortKey: "Wilhelm, Kate"
 ---
 
 Included in the Think Galactic <a href="http://thinkgalactic.org/reading-lists/by-author/">reading list</a>.

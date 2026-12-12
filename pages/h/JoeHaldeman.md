@@ -7,6 +7,10 @@ tags:
 - book
 title: "Joe Haldeman - The Forever War (1974); Buying Time (1989; aka The Long Habit
   of Living)"
+creator: "Joe Haldeman"
+work: "The Forever War (1974); Buying Time (1989; aka The Long Habit of Living)"
+filedBy: creator
+sortKey: "Haldeman, Joe"
 ---
 
 In Haldeman's best-known work, the war is not quite forever, but lasts over a thousand  years, and is entirely witnessed, thanks to relativistic effects, by one  trooper; the war (against the Taurans) is unsurprisingly shown to have been  entirely pointless.

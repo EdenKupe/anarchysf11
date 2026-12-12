@@ -6,6 +6,10 @@ tags:
 - F
 - book
 title: "E.M. Forster - 'The Machine Stops'"
+creator: "E.M. Forster"
+work: "'The Machine Stops'"
+filedBy: creator
+sortKey: "Forster, E.M."
 ---
 
 An early dystopia, in which Earth's future population, now living underground,  has become slave to, and is beginning to worship, the Machine; a rebel discovers  freedom above ground, but although those already living free survive, he is not  spared when society collapses on the breakdown of the Machine.

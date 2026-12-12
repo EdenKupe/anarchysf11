@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Lothar Mendes - The Man Who Could Work Miracles"
+creator: "Lothar Mendes"
+work: "The Man Who Could Work Miracles"
+filedBy: work
+sortKey: "Man Who Could Work Miracles, The"
 ---
 
 Adaptation of the H.G. Wells story, on which Wells  himself, worked, revising the plot to reflect his socialist frustrations with  the British upper class, and the growing threat from extremism in Europe.

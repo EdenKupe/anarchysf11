@@ -6,6 +6,10 @@ tags:
 - C
 - film
 title: "J. Lee Thompson - Conquest of the Planet of the Apes"
+creator: "J. Lee Thompson"
+work: "Conquest of the Planet of the Apes"
+filedBy: work
+sortKey: "Conquest of the Planet of the Apes"
 ---
 
 Apes in revolt against their human masters.

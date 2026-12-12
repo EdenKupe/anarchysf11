@@ -12,6 +12,10 @@ title: "Kim Stanley Robinson - 'The Lucky Strike' (1984);  Three Californias   t
   of Rain (2004), Fifty Degrees Below (2005), Sixty Days  and Counting (2007); Galileo's
   Dream (2009); 2312 (2012); Aurora (2015); New York  2140 (2017); Red Moon (2018);
   The Ministry for the Future (2020)"
+creator: "Kim Stanley Robinson"
+work: "'The Lucky Strike' (1984); Three Californias trilogy: The Wild Shore (1984), The Gold Coast (1988), and Pacific Edge (1990); Mars trilogy: Red Mars (1992), Green Mars (1993), Blue Mars (1996); Antarctica (1997); The Martians (1999); The Years of Rice and Salt (2002); Capital Code trilogy: Forty Signs of Rain (2004), Fifty Degrees Below (2005), Sixty Days and Counting (2007); Galileo's Dream (2009); 2312 (2012); Aurora (2015); New York 2140 (2017); Red Moon (2018); The Ministry for the Future (2020)"
+filedBy: creator
+sortKey: "Robinson, Kim Stanley"
 ---
 
 From an on-line interview:

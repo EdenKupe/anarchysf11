@@ -6,6 +6,10 @@ tags:
 - J
 - book
 title: "Ernst Jünger - Eumeswil (1977, in German; trans. 1993)"
+creator: "Ernst Jünger"
+work: "Eumeswil (1977, in German; trans. 1993)"
+filedBy: creator
+sortKey: "Jünger, Ernst"
 ---
 
 Jünger himself seems a rather remarkable author, with a career spanning the whole period of German history from the era of the Kaiser right through to post-reunification in the 1990s; the author died aged 102. <a href="https://www.counter-currents.com/2020/03/the-man-of-the-twentieth-century-4/?__cf_chl_jschl_tk__=b65fceba9cb91184083d8e66fa759bff89c2edfd-1589818298-0-AXm50SRXNCBN4cvRyktO0xDvB1h16SzX2LP5ymT3Ggyb3gTlNPiiUXR_Fo645OdhwYem_S4HwatEG-T1VFuXR0KV26yqSnehjyDVkEm9K">Morgan</a> gives a useful account of his life. 

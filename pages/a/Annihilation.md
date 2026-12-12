@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Alex Garland - Annihilation"
+creator: "Alex Garland"
+work: "Annihilation"
+filedBy: work
+sortKey: "Annihilation"
 ---
 
 Superior exemplar of the New Weird, visually very impressive, though the story (based on the novel of the same name by Jeff VanderMeer) is quite reminiscent of Tarkovsky's _Solaris_ and _Stalker_.

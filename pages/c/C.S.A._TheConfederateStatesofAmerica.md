@@ -6,6 +6,10 @@ tags:
 - C
 - film
 title: "Kevin Willmott - C.S.A.: The Confederate States of America"
+creator: "Kevin Willmott"
+work: "C.S.A.: The Confederate States of America"
+filedBy: work
+sortKey: "C.S.A.: The Confederate States of America"
 ---
 
 Effective mockumentary, purporting to be a cable-TV-style  account—complete with fake archive footage and even commercial breaks—of the  alternate history of the establishment of a Confederate empire across most of  the Americas, where slavery has remained the norm until the present day, after  Confederate victory in the American Civil War.

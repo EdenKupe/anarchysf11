@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "Nathaniel Hawthorne - 'The Artist of the Beautiful'"
+creator: "Nathaniel Hawthorne"
+work: "'The Artist of the Beautiful'"
+filedBy: creator
+sortKey: "Hawthorne, Nathaniel"
 ---
 
 A watchmaker spends years creating an artificial butterfly  but is relatively unmoved when it is destroyed by a child.

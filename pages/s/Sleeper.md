@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Woody Allen - Sleeper"
+creator: "Woody Allen"
+work: "Sleeper"
+filedBy: work
+sortKey: "Sleeper"
 ---
 
 Escapades of a clarinet-player and health food store owner who's been revived  200 years after being cryonically frozen, to find himself in an ineptly led  police state; essentially slapstick humour.

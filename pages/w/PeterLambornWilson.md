@@ -7,6 +7,10 @@ tags:
 - book
 title: "Peter Lamborn Wilson - 'The Alchemy of Luddism', 2006; False Documents,
   2016; Night Market Noodles and Other Tales, 2017"
+creator: "Peter Lamborn Wilson"
+work: "'The Alchemy of Luddism', 2006; False Documents, 2016; Night Market Noodles and Other Tales, 2017"
+filedBy: creator
+sortKey: "Wilson, Peter Lamborn"
 ---
 
 Wilson, who died in 2022, was a lifelong anarchist, and in the words of his _Fifth Estate_ obituarist, <a href="https://www.anarchistfederation.net/david-tighe-remembering-peter-lamborn-wilson/">David Tighe</a>, "one of our truly great anarchist literary figures."

@@ -6,6 +6,10 @@ tags:
 - V
 - book
 title: "Gore Vidal - Kalki (1978); Live from Golgotha (1992)"
+creator: "Gore Vidal"
+work: "Kalki (1978); Live from Golgotha (1992)"
+filedBy: creator
+sortKey: "Vidal, Gore"
 ---
 
 _Kalki_ is a black comedy in which an American successfully masquerades as the Hindu god Kalki, with devastating effect. Perhaps missing the humour, Zeke <a href="https://seesharppress.wordpress.com/2015/01/05/a-few-favorite-atheist-science-fiction-novels-and-books-on-cults/">Teflon</a> describes the novel as "A terrifying look at religious fanaticism and the use of biological WMDs."

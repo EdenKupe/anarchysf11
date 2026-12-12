@@ -7,6 +7,10 @@ tags:
 - book
 title: "Tatyana Tolstaya - The Slynx (English translation, 2003; first published
   as КысЬ, 2003)"
+creator: "Tatyana Tolstaya"
+work: "The Slynx (English translation, 2003; first published as КысЬ, 2003)"
+filedBy: creator
+sortKey: "Tolstaya, Tatyana"
 ---
 
 Post-apocalyptic dystopia—surprisingly funny and exuberant.

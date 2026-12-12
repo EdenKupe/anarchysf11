@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Fredric Brown - 'The Weapon'"
+creator: "Fredric Brown"
+work: "'The Weapon'"
+filedBy: creator
+sortKey: "Brown, Fredric"
 ---
 
 Described by John Pilgrim as "impressive", a  "straightforward little morality tale", and an "instance of sf's capacity for  healthy scepticism about the ethics of scientific research." (Pilgrim 1963,  1966)

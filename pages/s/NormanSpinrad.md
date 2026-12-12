@@ -9,6 +9,10 @@ title: "Norman Spinrad - Agent of Chaos (1967); Bug Jack Barron  (1969);   'Hei
   (1972); The Iron Dream (1972);   The Void Captain's Tale (1983); Child of Fortune
   (1985);   Little Heroes (1987); Greenhouse Summer (1999); He Walked Among Us (2003);
   Raising Hell plus (2015)"
+creator: "Norman Spinrad"
+work: "Agent of Chaos (1967); Bug Jack Barron (1969); 'Heirloom' (1972); The Iron Dream (1972); The Void Captain's Tale (1983); Child of Fortune (1985); Little Heroes (1987); Greenhouse Summer (1999); He Walked Among Us (2003); Raising Hell plus (2015)"
+filedBy: creator
+sortKey: "Spinrad, Norman"
 ---
 
 _Agent of Chaos_ concerns an underground movement which ideologises  entropy as leading to chaos, and fights against the total control of the  Hegemony over the solar system. Said to have influenced young American  radical-anarchists in the 1970s (Platt:70), though it's hard to see why; there  is, however, a passage in chapter 11 in which the concept of freedom is linked  to that of the infinity of the universe, which equation is perhaps at the root  of the attractiveness of SF for many anarchists and libertarians.

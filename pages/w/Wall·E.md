@@ -6,6 +6,10 @@ tags:
 - W
 - film
 title: "Andrew Stanton - Wall·E"
+creator: "Andrew Stanton"
+work: "Wall·E"
+filedBy: work
+sortKey: "Wall·E"
 ---
 
 Delightful animated rom com, starring a trash-compacting  robot, on an abandoned and contaminated Earth, who falls in love with a  futuristic robot from a generation starship which had been sanctuary for Earth  people until such time as their planet became habitable again; co-starring  Wall·E's cockroach companion.

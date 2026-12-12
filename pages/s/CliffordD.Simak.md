@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Clifford D. Simak - 'Beachhead' (1951); City (1952)"
+creator: "Clifford D. Simak"
+work: "'Beachhead' (1951); City (1952)"
+filedBy: creator
+sortKey: "Simak, Clifford D."
 ---
 
 In 'Beachhead', members of a human survey party perceive as a threat the  warning from aliens that they will never leave the planet; they soon learn that  it was merely factual, as an unknown factor destroys all alloyed metals on the  planet—which is why the aliens had not developed a technology. The humans' smug  confidence in their own faith is of no avail. For John Pilgrim this was a nice example of an SF writer  cutting the scientist down to size. (Pilgrim 1963)

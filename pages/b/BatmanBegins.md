@@ -3,9 +3,13 @@ date: git Last Modified
 layout: libdoc_page.liquid
 permalink: christopher-nolan-batman-begins/index.html
 tags:
-- D
+- B
 - film
 title: "Christopher Nolan - Batman Begins"
+creator: "Christopher Nolan"
+work: "Batman Begins"
+filedBy: work
+sortKey: "Batman Begins"
 ---
 
 How Bruce Wayne became Batman.

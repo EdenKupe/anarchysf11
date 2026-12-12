@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Paul Verhoeven - Starship Troopers"
+creator: "Paul Verhoeven"
+work: "Starship Troopers"
+filedBy: work
+sortKey: "Starship Troopers"
 ---
 
 Intended as a satirical take on the original novel by Robert Heinlein, heavily  emphasising the fascistic and militaristic nature of Heinlein's book, as satire  the film fails completely, coming across as a deadpan B-movie glorifying the  very qualities it's ostensibly sending up, all too faithful to Heinlein.

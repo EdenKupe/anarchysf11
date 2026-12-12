@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "Edward Hyams - The Final Agenda (1973); Morrow's Ants (1975)"
+creator: "Edward Hyams"
+work: "The Final Agenda (1973); Morrow's Ants (1975)"
+filedBy: creator
+sortKey: "Hyams, Edward"
 ---
 
 Hyams was well-versed in the history of anarchism. His non-fiction publications include _Killing No Murder. A Study of Assassination as a Political Means_ (1969),  _A Dictionary of Modern Revolution_ (1973), _The Millennium Postponed_ (1974),  _Terrorists and Terrorism_ (1975), and his final work, unfinished at his death, _Pierre-Joseph Proudhon. His Revolutionary Life, Mind and Works_ (1979).

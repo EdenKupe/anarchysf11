@@ -6,6 +6,10 @@ tags:
 - S
 - TV
 title: "Bryan Fuller and Alex Kurtzman - Star Trek: Discovery"
+creator: "Bryan Fuller and Alex Kurtzman"
+work: "Star Trek: Discovery"
+filedBy: work
+sortKey: "Star Trek: Discovery"
 ---
 
 Seventh Star Trek series, much of which is set in the 32nd century.

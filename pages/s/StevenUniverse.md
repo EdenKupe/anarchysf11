@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Rebecca Sugar - Steven Universe (TV series)"
+creator: "Rebecca Sugar"
+work: "Steven Universe (TV series)"
+filedBy: work
+sortKey: "Steven Universe (TV series)"
 ---
 
 Comic cartoon superhero adventures, for children. Well  received generally for its refreshingly inclusive take on gender and diversity.

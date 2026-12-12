@@ -11,6 +11,10 @@ title: "Han Ryner' (Jacques Élie Henri Ambroise Ner) - 'The Ape-Man' (first
   1901); The Pacifists (first published as Les Pacifiques, 1914); The Superhumans,
   a Prophetic Novel (first published as Les Surhommes, roman prophétique, 1929) [all
   first publications in French]"
+creator: "'Han Ryner' (Jacques Élie Henri Ambroise Ner)"
+work: "'The Ape-Man' (first published as 'L'Homme-Singe', 1894); 'The Revolt of the Machines' (first published as 'La Révolte des machines', 1896); The Human Ant (first published as L'Homme-fourmi, 1901); The Pacifists (first published as Les Pacifiques, 1914); The Superhumans, a Prophetic Novel (first published as Les Surhommes, roman prophétique, 1929) [all first publications in French]"
+filedBy: creator
+sortKey: "Ryner, Han (Jacques Élie Henri Ambroise Ner)"
 ---
 
 <em>The Human Ant</em>—written by a French individualist-anarchist—describes the experiences of a man who is magically transformed into an ant, for a year; included in the <a href="http://www.cira.ch/catalogue/index.php?lvl=categ_see&id=346&main=">CIRA</a> catalogue, and referenced at Cohn: 165. It's also the title of a collected translation by Brian Stableford which includes this novel, as well as _The Pacifists_ and a few short tales.

@@ -6,6 +6,10 @@ tags:
 - F
 - book
 title: "Claude Farrère - Useless Hands"
+creator: "Claude Farrère"
+work: "Useless Hands"
+filedBy: creator
+sortKey: "Farrère, Claude"
 ---
 
 Dark tale of workers rebelling against a monopolistic  plutocrat, first through sabotage, then through strike action; but their efforts  are defeated by the rapid introduction of automation, and their revolt is  brutally put down by their bosses with a disintegrator ray which kills them in  their hundreds of thousands. The failed uprising is led by the charismatic head  of the Council of the Order of Anarchy, but as so often anarchism is just a boo  word. The anarchists and the bosses are both unsympathetic, and the proletarian  'useless hands' are no more than ciphers.

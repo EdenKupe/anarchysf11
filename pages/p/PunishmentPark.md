@@ -6,6 +6,10 @@ tags:
 - P
 - film
 title: "Peter Watkins - Punishment Park"
+creator: "Peter Watkins"
+work: "Punishment Park"
+filedBy: work
+sortKey: "Punishment Park"
 ---
 
 Vietnam-era near-future 'documentary', with  hand-held 16mm filming, and heavily reliant on improvisation by  amateurs, in which US dissidents are given a choice of a long prison  sentence or 'Punishment Park', in which they face a three-day ordeal  in the California desert while being hunted by police and national  guard troops.

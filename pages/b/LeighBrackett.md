@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Leigh Brackett - The Long Tomorrow"
+creator: "Leigh Brackett"
+work: "The Long Tomorrow"
+filedBy: creator
+sortKey: "Brackett, Leigh"
 ---
 
 Post-holocaust novel in which two boys escape a strict religious community to look for a fabled secret community that still preserves technology, after a fashion. Both communities are found to have their downsides.

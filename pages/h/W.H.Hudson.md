@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "W.H. Hudson - A Crystal Age"
+creator: "W.H. Hudson"
+work: "A Crystal Age"
+filedBy: creator
+sortKey: "Hudson, W.H."
 ---
 
 _A Crystal Age_ is a far-future matriarchal utopia,  pervaded with a cloying sweetness-and-light.

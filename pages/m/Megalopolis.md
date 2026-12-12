@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Francis Ford Coppola - Megalopolis"
+creator: "Francis Ford Coppola"
+work: "Megalopolis"
+filedBy: work
+sortKey: "Megalopolis"
 ---
 
 Set in an alternate, 21st-century New York City rebranded as New Rome, the film follows a visionary architect as he clashes with the corrupt mayor, who opposes his plans to revitalize New Rome by building the utopian Megalopolis.

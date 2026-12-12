@@ -6,6 +6,10 @@ tags:
 - A
 - film
 title: "Katsuhiro Otomo - Akira"
+creator: "Katsuhiro Otomo"
+work: "Akira"
+filedBy: work
+sortKey: "Akira"
 ---
 
 Classic anime, set in a post-World War III Neo-Tokyo, featuring a teenage biker who develops special psychic powers and eventually liberates the imprisoned Akira, also a psychic, who had been blamed for the war.

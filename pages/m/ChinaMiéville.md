@@ -8,6 +8,10 @@ tags:
 title: "China Miéville - Perdido Street Station (2000);  The Scar (2002);  Iron Council
   (2004); Un Lun Dun (2007); The City and the City  (2009); Embassytown (2011); The
   Last Days of New Paris (2016)"
+creator: "China Miéville"
+work: "Perdido Street Station (2000); The Scar (2002); Iron Council (2004); Un Lun Dun (2007); The City and the City (2009); Embassytown (2011); The Last Days of New Paris (2016)"
+filedBy: creator
+sortKey: "Miéville, China"
 ---
 
 _Perdido Street Station_ and _Iron Council_ were recommended by <a href="http://nwsfsnews.blogspot.com/2009/10/i-wanna-read-sf-anarchy.html"> Common Action</a> at the panel "Beyond The Dispossessed: Anarchism and Science  Fiction" at the Seattle Anarchist Bookfair in October 2009. _Iron Council_ was reviewed by <a href="https://anarchism.pageabode.com/blog/ultra-leftism-market-socialism-and-inequality/">Anarcho</a>, at Anarchist Writers, who was put off by the author's SWP credentials, but nevertheless found it "a reasonably interesting book written by someone with real imagination." Cohn's 2024 _Hot Equations_ has a page on _Perdido Street Station_.

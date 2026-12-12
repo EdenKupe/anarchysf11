@@ -6,6 +6,10 @@ tags:
 - H
 - film
 title: "Francis Lawrence - The Hunger Games: Catching Fire"
+creator: "Francis Lawrence"
+work: "The Hunger Games: Catching Fire"
+filedBy: work
+sortKey: "Hunger Games: Catching Fire, The"
 ---
 
 A special reprise of the Hunger Games, with the same lead player (Catniss), is  used as a set-up for the start of a rebellion, in which Catniss will be the  figurehead Mockingjay.

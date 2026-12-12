@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Maxwell Bauman - The Revised Anarchist's Kosher Cookbook"
+creator: "Maxwell Bauman"
+work: "The Revised Anarchist's Kosher Cookbook"
+filedBy: creator
+sortKey: "Bauman, Maxwell"
 ---
 
 Entertaining Jewish-themed short stories, mostly comic/horror, the most appealing of which (and most relevant here, albeit marginally) is probably the title story, featuring an anti-fascist golem.

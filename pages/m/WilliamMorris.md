@@ -7,6 +7,10 @@ tags:
 - book
 title: "William Morris - News from Nowhere (1890; revised 1892) ;  The Tables Turned;
   or, Nupkins Awakened: A Socialist Interlude (1887)"
+creator: "William Morris"
+work: "News from Nowhere (1890; revised 1892) ; The Tables Turned; or, Nupkins Awakened: A Socialist Interlude (1887)"
+filedBy: creator
+sortKey: "Morris, William"
 ---
 
 In 1886 Morris invited Kropotkin, whom he had recently met, and liked immediately, to write for his paper,  _The Commonweal_, but he declined. It was probably through Morris's early contact with Kropotkin, though, that the Commonweal press facilities were used to print _Freedom_. That year, in a letter, he spoke of  "us semi-anarchists", which is really as close to anarchism as Morris ever admitted to (Mackail 11:149). In a letter the following year, he wrote:  "I distinctly disagree with the Anarchist principle, much as I sympathise with many of the anarchists personally, and although I have an Englishman's wholesome horror of government interference and centralisation . . ." (Morris 1951:5). In  'Socialism and Anarchism', a letter in _Commonweal_ on 5th May 1889, Morris wrote:  "I will begin by saying that I call myself a Communist, and have no wish to  qualify that word by joining any other to it." Ruth Kinna's 2000 _William Morris: The Art of Socialism_ gives a really clear account of the development of Morris's thought in the context of the socialist trends of the time, in which he had in fact formed his own interpretation of what it meant to be a communist.

@@ -6,6 +6,10 @@ tags:
 - S
 - TV
 title: "Kirsten Beyer, Michael Chabon and Akiva Goldsman - Star Trek: Picard"
+creator: "Kirsten Beyer, Michael Chabon and Akiva Goldsman"
+work: "Star Trek: Picard"
+filedBy: work
+sortKey: "Star Trek: Picard"
 ---
 
 Intelligent and watchable successor series to _Star Trek: The Next Generation_.

@@ -7,6 +7,10 @@ tags:
 - book
 title: "Rudy Rucker, Peter Lamborn Wilson, & Robert Anton Wilson, eds - Semiotext(e)
   SF"
+creator: "Rudy Rucker, Peter Lamborn Wilson, & Robert Anton Wilson, eds"
+work: "Semiotext(e) SF"
+filedBy: creator
+sortKey: "Rucker, Rudy, Peter Lamborn Wilson, & Robert Anton Wilson, eds"
 ---
 
 The _Semiotext(e)_ anthology was reviewed in the <a href="http://www.thesparrowsnest.org.uk/collections/public_archive/PAR0093.pdf">_New Anarchist Review_</a> in July 1990. For 

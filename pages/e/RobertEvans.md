@@ -6,6 +6,10 @@ tags:
 - E
 - book
 title: "Robert Evans - After the Revolution"
+creator: "Robert Evans"
+work: "After the Revolution"
+filedBy: creator
+sortKey: "Evans, Robert"
 ---
 
 Readable but militaristic view of North America in 2070, after a civil war has led to the disunion of the States. Occasional hints of anarchist influence come across as tokenistic. 

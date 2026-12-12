@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Edgar Rice Burroughs - The Gods of Mars"
+creator: "Edgar Rice Burroughs"
+work: "The Gods of Mars"
+filedBy: creator
+sortKey: "Burroughs, Edgar Rice"
 ---
 
 Included in Anders Monsen's <a href="http://andersmonsen.com/50-works-of-fiction-libertarians-should-read/">50 works of fiction libertarians should read</a>. Monsen says:

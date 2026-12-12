@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Raymond Briggs - When the Wind Blows"
+creator: "Raymond Briggs"
+work: "When the Wind Blows"
+filedBy: creator
+sortKey: "Briggs, Raymond"
 ---
 
 Graphic novel in which an elderly couple experience the dropping of a nuclear bomb in England. Well received at the time by reviewers  (two of them children) in two issues of <em>Freedom</em>. In the later review  Julie Southwood wrote:

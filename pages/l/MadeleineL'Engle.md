@@ -6,6 +6,10 @@ tags:
 - L
 - book
 title: "Madeleine L'Engle - A Wrinkle in Time"
+creator: "Madeleine L'Engle"
+work: "A Wrinkle in Time"
+filedBy: creator
+sortKey: "L'Engle, Madeleine"
 ---
 
 SF for children, but now reads as rather dated, and  over-religious.

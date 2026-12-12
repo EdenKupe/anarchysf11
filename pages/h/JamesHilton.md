@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "James Hilton - Lost Horizon"
+creator: "James Hilton"
+work: "Lost Horizon"
+filedBy: creator
+sortKey: "Hilton, James"
 ---
 
 Ethel Mannin wrote that "In modern times there has been  the glimpse of a free Utopia in James Hilton's novel, _Lost Horizon_, but  it is a glimpse only, making no claim to being a detailed picture of an ideal  commonwealth" . . . (Mannin 1944: 40)

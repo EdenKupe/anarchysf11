@@ -6,6 +6,10 @@ tags:
 - L
 - film
 title: "Michael Anderson - Logan's Run"
+creator: "Michael Anderson"
+work: "Logan's Run"
+filedBy: work
+sortKey: "Logan's Run"
 ---
 
 Depicts a hedonistic future society, in reality a dystopia  where population and resources are kept in equilibrium by killing people when  they turn 30. At the dénouement the fraud is exposed.

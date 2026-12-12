@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Merril Mushroom - 'Darcee's Temptation'"
+creator: "Merril Mushroom"
+work: "'Darcee's Temptation'"
+filedBy: creator
+sortKey: "Mushroom, Merril"
 ---
 
 Short story published in _Fifth Estate_. In a future  dystopia it dawns on a woman that it needn't be the way it was.

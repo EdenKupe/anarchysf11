@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Alex Rivera - Sleep Dealer"
+creator: "Alex Rivera"
+work: "Sleep Dealer"
+filedBy: work
+sortKey: "Sleep Dealer"
 ---
 
 Interesting vision of resistance in a Mexico still exploited by the United States, but by means of remote robotic control without immigration from the south.

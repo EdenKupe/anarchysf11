@@ -6,6 +6,10 @@ tags:
 - W
 - TV
 title: "Jonathan Nolan and Lisa Joy - Westworld"
+creator: "Jonathan Nolan and Lisa Joy"
+work: "Westworld"
+filedBy: work
+sortKey: "Westworld"
 ---
 
 Based on the 1973 film.

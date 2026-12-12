@@ -7,6 +7,10 @@ tags:
 - film
 title: "Stanley Kubrick - Dr. Strangelove or: How I Learned to Stop Worrying and
   Love the Bomb"
+creator: "Stanley Kubrick"
+work: "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb"
+filedBy: work
+sortKey: "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb"
 ---
 
 As an unhinged USAF general orders a first strike nuclear  attack on the Soviet Union, the US President, with other heads of state and  forces top brass, tries to recall the bombers to prevent World War III, while  the crew of one B-52 bomber try to deliver their payload. In the words of the <a href="http://www.sf-encyclopedia.com/entry/dr_strangelove">SFE</a>,  "grotesquely satirical and very funny".

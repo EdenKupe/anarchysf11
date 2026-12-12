@@ -6,6 +6,10 @@ tags:
 - E
 - other
 title: "Posthuman Studios - Eclipse Phase"
+creator: "Posthuman Studios"
+work: "Eclipse Phase"
+filedBy: work
+sortKey: "Eclipse Phase"
 ---
 
 Well-received role  playing game, described by <a href="http://www.sf-encyclopedia.com/entry/eclipse_phase">SFE</a> as being set in "a complexly inhabited solar system after the Fall, a war  against rogue AIs which ended only when the enemy escaped to the stars, taking  with them millions of forcibly uploaded human minds. Earth is a deadly  wasteland, surrendered to roving packs of self improving war machines. The  survivors of the Fall exist in colonies scattered throughout the system, where  they have created new economies based on nanotechnology and new societies  ranging from corporate semi-democracies to anarchist cooperatives and  libertarian associations."

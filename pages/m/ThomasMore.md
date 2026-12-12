@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Thomas More - Utopia"
+creator: "Thomas More"
+work: "Utopia"
+filedBy: creator
+sortKey: "More, Thomas"
 ---
 
 The work that coined the very term. <a href="http://www.sf-encyclopedia.com/entry/more_sir_thomas">SFE</a> makes it  clear that this is a more complex work than is often seen, and in particular  points to "More's insistence that his humanistic, rationally governed world was  amenable to change, and that his picture of Utopia had caught only a moment in  its evolution towards a more perfect constitution for the life of men on Earth."

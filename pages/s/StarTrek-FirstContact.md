@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Jonathan Frakes - Star Trek: First Contact"
+creator: "Jonathan Frakes"
+work: "Star Trek: First Contact"
+filedBy: work
+sortKey: "Star Trek: First Contact"
 ---
 
 The crew of the 6th incarnation of the starship _Enterprise_ travel back in time to the mid-21st century to stop the Borg from  conquering Earth, by preventing the invention of the warp drive and so changing  the past.

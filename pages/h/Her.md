@@ -6,6 +6,10 @@ tags:
 - H
 - film
 title: "Spike Jonze - Her"
+creator: "Spike Jonze"
+work: "Her"
+filedBy: work
+sortKey: "Her"
 ---
 
 Thoughtful near-future story of a human/AI romance.

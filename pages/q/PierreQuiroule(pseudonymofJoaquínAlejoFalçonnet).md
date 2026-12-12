@@ -7,6 +7,10 @@ tags:
 - book
 title: "Pierre Quiroule (pseudonym of Joaquín Alejo Falçonnet) - La ciudad  anarquista
   americana (The Anarchist City of America; not yet translated)"
+creator: "Pierre Quiroule (pseudonym of Joaquín Alejo Falçonnet)"
+work: "La ciudad anarquista americana (The Anarchist City of America; not yet translated)"
+filedBy: creator
+sortKey: "Quiroule, Pierre (pseudonym of Joaquín Alejo Falçonnet)"
 ---
 
 "This utopian narrative  revisits some of the most controversial topics of the philosophical debate on  Anarchism, while simultaneously offering practical alternatives to previous  models of libertarian communism." Quiroule  founded _La Liberté_ (1893–1893) and was a member of the editorial board of _La Protesta_, which was the most  representative publication of anarchist journalism in Argentina; he was "one of  the most prolific authors of the Argentine Libertarian movement". The  fully-fledged utopia of the 'Ciudad de los Hijos del Sol' (complete with  fold-out map of the anarchist city) is  set in a future apparently around 1930.

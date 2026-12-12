@@ -6,6 +6,10 @@ tags:
 - C
 - film
 title: "Alfonso Cuarón - Children of Men"
+creator: "Alfonso Cuarón"
+work: "Children of Men"
+filedBy: work
+sortKey: "Children of Men"
 ---
 
 Set in England in 2027, two decades of human infertility  have left society on the brink of collapse, with illegal migrants corralled in  camps. Miraculously, a 'fugee' is found to be pregnant, and is helped to find  sanctuary with the 'Human Project'.

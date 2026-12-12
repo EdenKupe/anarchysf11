@@ -6,6 +6,10 @@ tags:
 - T
 - film
 title: "Peter Weir - The Truman Show"
+creator: "Peter Weir"
+work: "The Truman Show"
+filedBy: work
+sortKey: "The Truman Show"
 ---
 
 Truman Burbank has lived for thirty years as unwitting  star of a reality TV show in a wholly fake world; gradually sensing wrongness he  eventually breaks free. The film owes a debt to both Philip K. Dick and _The  Prisoner_.

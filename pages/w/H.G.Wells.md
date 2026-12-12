@@ -9,6 +9,10 @@ title: "H.G. Wells - 'The Stolen Bacillus' (1894); 'The Diamond Maker'  (1895); 
   Island of Dr Moreau (1896);   A Modern Utopia (1905);  In the Days of the Comet
   (1906); The World Set Free (1914); Men Like Gods (1923); Mr Blettsworthy on Rampole
   Island  (1928);  Star-Begotten: A Biological Fantasia (1937)"
+creator: "H.G. Wells"
+work: "'The Stolen Bacillus' (1894); 'The Diamond Maker' (1895); The Island of Dr Moreau (1896); A Modern Utopia (1905); In the Days of the Comet (1906); The World Set Free (1914); Men Like Gods (1923); Mr Blettsworthy on Rampole Island (1928); Star-Begotten: A Biological Fantasia (1937)"
+filedBy: creator
+sortKey: "Wells, H.G."
 ---
 
 Wells the political dabbler never understood the need for harmonising ends and means. Anarchism as a future dream he found attractive, but in the contemporary world he directed his activities to the globalization of the state.

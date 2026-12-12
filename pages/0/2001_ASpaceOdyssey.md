@@ -6,6 +6,10 @@ tags:
 - MISC.
 - film
 title: "Stanley Kubrick - 2001: A  Space Odyssey"
+creator: "Stanley Kubrick"
+work: "2001: A Space Odyssey"
+filedBy: work
+sortKey: "2001: A Space Odyssey"
 ---
 
 Follows a voyage to Jupiter in a spacecraft under the  control of the sentient computer HAL 9000, after the discovery of a mysterious  black monolith that apparently nurtures human evolution. The best and most  significant SF film yet made.

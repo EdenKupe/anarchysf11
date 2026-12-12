@@ -6,6 +6,10 @@ tags:
 - B
 - book
 title: "Julie Bertagna - Exodus"
+creator: "Julie Bertagna"
+work: "Exodus"
+filedBy: creator
+sortKey: "Bertagna, Julie"
 ---
 
 Set in 2099, when almost all land has been drowned. A small island is evacuated, the survivors encountering new cities towering above the sea, the exclusive refuge of the wealthy, with an underclass barely subsisting, and what remains of Glasgow lying below; rebellion ensues, and a new exodus begins.

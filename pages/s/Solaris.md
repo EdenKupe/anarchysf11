@@ -6,6 +6,10 @@ tags:
 - S
 - film
 title: "Steven Soderbergh - Solaris"
+creator: "Steven Soderbergh"
+work: "Solaris"
+filedBy: work
+sortKey: "Solaris"
 ---
 
 Not a remake of Tarkovsky's version, but a new version of  the Lem novel on which both are based.

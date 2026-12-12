@@ -6,6 +6,10 @@ tags:
 - W
 - film
 title: "Michael Crichton - Westworld"
+creator: "Michael Crichton"
+work: "Westworld"
+filedBy: work
+sortKey: "Westworld"
 ---
 
 In a near-future theme park based on the American Old  West, androids malfunction and begin to kill visitors.

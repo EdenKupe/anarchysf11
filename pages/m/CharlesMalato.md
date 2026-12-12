@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Charles Malato - Lost! (2017; title story first published c. 1915 as Perdus au Maroc)"
+creator: "Charles Malato"
+work: "Lost! (2017; title story first published c. 1915 as Perdus au Maroc)"
+filedBy: creator
+sortKey: "Malato, Charles"
 ---
 
 Essentially a lost world story, part of which takes place underground in Morocco. Two other tales are included in this translation, of which his 'Memoirs of a Gorilla' is surprisingly good.

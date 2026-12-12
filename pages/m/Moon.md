@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Duncan Jones - Moon"
+creator: "Duncan Jones"
+work: "Moon"
+filedBy: work
+sortKey: "Moon"
 ---
 
 A lone supervisor of mining operations on the moon,  approaching the end of his contract, discovers that he is in fact a clone of the  original, and will be replaced by another clone as his own life expires; the  second clone, accidentally revived before the expiry of the first, with whom he  conspires, escapes to Earth.

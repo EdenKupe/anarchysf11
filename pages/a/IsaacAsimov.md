@@ -6,6 +6,10 @@ tags:
 - A
 - book
 title: "Isaac Asimov - I, Robot (1950); Foundation trilogy (1952–1953); The Caves of Steel (1954); 'The Dead Past' (1956); The Gods Themselves (1972)"
+creator: "Isaac Asimov"
+work: "I, Robot (1950); Foundation trilogy (1952–1953); The Caves of Steel (1954); 'The Dead Past' (1956); The Gods Themselves (1972)"
+filedBy: creator
+sortKey: "Asimov, Isaac"
 ---
 
 Anarchist opinions on the <em>Foundation</em> trilogy have  been divided: Pilgrim wrote in 1963 that "The theme of Isaac Asimov's _Foundation_ trilogy, Violence is the last resort of the incompetent, is  indicative of the general science fiction writer's attitude to war." (Pilgrim  1963: 369) It 'rams home repeatedly the argument that  "violence is the last resort of the incompetent." In <em>Peace News</em> in 1966 he added: "Readers of this paper may well argue that violence is the first resort of the incompetent too, but  the fact remains that Asimov is adopting an anti-war attitude.' (Pilgrim 1966)  Eagle, too, was less than impressed: "Isaac Asimov, in his several novels about Galactic civilisation (the Foundation  series and others) can think of nothing better than a depressing Galactic  Empire." (Eagle 1969: 2) There is some truth in this—the two Foundations,  opposed to the Empire, themselves constitute a scientific elite, the nucleus of  the next ruling class. The near-mythic Hari Seldon, whose Plan the Foundations  act out, had no doubt of his position:

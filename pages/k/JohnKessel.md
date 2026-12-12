@@ -6,6 +6,10 @@ tags:
 - K
 - book
 title: "John Kessel - The Presidential Papers plus"
+creator: "John Kessel"
+work: "The Presidential Papers plus"
+filedBy: creator
+sortKey: "Kessel, John"
 ---
 
 One of the appealing PM Press Outspoken Authors series. A _Locus_ review by Gary K. Wolfe was republished on the <a href="https://www.anarchistfederation.net/the-presidential-papers-by-john-kessel-review-by-gary-k-wolfe/">

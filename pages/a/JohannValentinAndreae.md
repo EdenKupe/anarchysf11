@@ -6,6 +6,10 @@ tags:
 - A
 - book
 title: "Johann Valentin Andreae - Christianopolis"
+creator: "Johann Valentin Andreae"
+work: "Christianopolis"
+filedBy: creator
+sortKey: "Andreae, Johann Valentin"
 ---
 
 Dull Christian utopia, apparently an influence on Bacon's <em>New  Atlantis</em>.

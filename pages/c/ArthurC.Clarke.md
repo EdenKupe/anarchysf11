@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "Arthur C. Clarke - Childhood's End"
+creator: "Arthur C. Clarke"
+work: "Childhood's End"
+filedBy: creator
+sortKey: "Clarke, Arthur C."
 ---
 
 Fondly remembered by a couple of posters to the Facebook <a href="https://www.facebook.com/groups/anarchismandsciencefiction/?fref=ts"> Anarchism and Science Fiction Forum</a> (and by myself).

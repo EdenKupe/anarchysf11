@@ -6,6 +6,10 @@ tags:
 - V
 - film
 title: "David Cronenberg - Videodrome"
+creator: "David Cronenberg"
+work: "Videodrome"
+filedBy: work
+sortKey: "Videodrome"
 ---
 
 After the CEO of a small TV station stumbles  upon a transmission featuring sadistic violence, layers of deception  unfold as he tracks down the source of the signal and loses touch  with reality in a series of increasingly surreal, violent, and  organically messy hallucinations, featuring television and his own  body.

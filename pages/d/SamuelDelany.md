@@ -9,6 +9,10 @@ title: "Samuel Delany - Babel-17 (1966); 'Aye, and Gomorrah' (1967);    The Ein
   Intersection  (1967); Dhalgren (1974); Trouble  on Triton: An Ambiguous Heterotopia;
   or, Some Informal Remarks toward the Modular Calculus (1976;  originally entitled
   Triton); Stars in My Pocket Like Grains of Sand (1984)"
+creator: "Samuel Delany"
+work: "Babel-17 (1966); 'Aye, and Gomorrah' (1967); The Einstein Intersection (1967); Dhalgren (1974); Trouble on Triton: An Ambiguous Heterotopia; or, Some Informal Remarks toward the Modular Calculus (1976; originally entitled Triton); Stars in My Pocket Like Grains of Sand (1984)"
+filedBy: creator
+sortKey: "Delany, Samuel"
 ---
 
 _Babel-17_, 'Aye and Gomorrah',  and _The Einstein Intersection_ are included in the Think Galactic <a href="http://thinkgalactic.org/reading-lists/by-author/">reading list</a>.  Babel-17 is quoted in _The BASTARD Chronicles 2015_, and is briefly but warmly reviewed by Kupermintz at the end of one of the <a href="https://anchor.fm/anarchysf/episodes/Dishonored--not-Resentful-e13m25a">anarchySF</a> podcasts.

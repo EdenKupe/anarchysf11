@@ -6,6 +6,10 @@ tags:
 - A
 - book
 title: "Chester Anderson - The Butterfly Kid"
+creator: "Chester Anderson"
+work: "The Butterfly Kid"
+filedBy: creator
+sortKey: "Anderson, Chester"
 ---
 
 Comical sf from the heart of hippiedom, in which alien 6 ft blue lobsters seek to take over the world by spiking the drinking water with a drug that causes collective hallucinations on the grand scale.

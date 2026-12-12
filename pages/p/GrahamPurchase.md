@@ -6,6 +6,10 @@ tags:
 - P
 - book
 title: "Graham Purchase - My Journey with Aristotle to the Anarchist Utopia"
+creator: "Graham Purchase"
+work: "My Journey with Aristotle to the Anarchist Utopia"
+filedBy: creator
+sortKey: "Purchase, Graham"
 ---
 
 Yet another sleeper awakes, this time to be given a guided tour of Bear City in the Cat-River bioregion, an eco-anarchist  (or green-syndicalist) utopia. (Dan Clore; Killjoy's _Mythmakers & Lawbreakers_,  2009)

@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Lois Waisbrooker - A Sex Revolution"
+creator: "Lois Waisbrooker"
+work: "A Sex Revolution"
+filedBy: creator
+sortKey: "Waisbrooker, Lois"
 ---
 
 A minor utopia, in which women are given men’s power for fifty years, as an experiment, and society quickly shifts for the better.

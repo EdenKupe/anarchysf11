@@ -6,6 +6,10 @@ tags:
 - I
 - film
 title: "Roland Emmerich - Independence Day"
+creator: "Roland Emmerich"
+work: "Independence Day"
+filedBy: work
+sortKey: "Independence Day"
 ---
 
 Invasion by hostile aliens is successfully defeated.

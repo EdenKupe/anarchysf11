@@ -6,6 +6,10 @@ tags:
 - B
 - TV
 title: "Terry Nation - Blake's  Seven"
+creator: "Terry Nation"
+work: "Blake's Seven"
+filedBy: work
+sortKey: "Blake's Seven"
 ---
 
 The exploits of a political dissident who leads a small  group of rebels against the forces of the totalitarian Terran Federation that  rules Earth and its colonies.

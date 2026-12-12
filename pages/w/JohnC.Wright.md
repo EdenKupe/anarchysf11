@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "John C. Wright - The Golden Age"
+creator: "John C. Wright"
+work: "The Golden Age"
+filedBy: creator
+sortKey: "Wright, John C."
 ---
 
 Densely written sf, that has been characterised as anarcho-capitalist.  The far-future society, the Oecumene, is a sort of utopia for the immensely  wealthy. In an interview published the same year as the novel, Wright said that  what he was proposing was "a libertarian utopia, blissfully without public  property." Asked if the Golden Age was indeed a utopia, he said: 

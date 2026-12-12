@@ -8,6 +8,10 @@ tags:
 title: "George Griffith - The Angel of the Revolution: A Tale of the Coming Terror
   (1893); Olga Romanoff; or, The Syren of the Skies (1894); The Outlaws of the Air
   (1895)"
+creator: "George Griffith"
+work: "The Angel of the Revolution: A Tale of the Coming Terror (1893); Olga Romanoff; or, The Syren of the Skies (1894); The Outlaws of the Air (1895)"
+filedBy: creator
+sortKey: "Griffith, George"
 ---
 
 "In _Angel of the Revolution_ an anarchist invents the airplane and puts this at the disposal of Terrorists. They bomb the existing governments out of existence, and maintain the world's new socialist-anarchist society by coming out of hiding in Aëria, their African stronghold." (Dan Clore)  For Michael Moorcock "Even the aerial anarchists of _The Angel of the  Revolution_ by George Griffiths have something to be said for them, for all  their inherent authoritarianism, but they are essentially romantic 'outlaws' and  the views they express are not sophisticated even by the standards of the  1890s." (Moorcock 1978) In fact Moorcock's memory is not doing anarchism any  service here, since in this novel Griffith consistently describes his villains  as 'Terrorists', only mentioning 'Anarchists' in passing in chapter V, as one of  a number of groups unwittingly manipulated by the Terrorists' secret society. Franklin Rosemont has a paragraph on this work in his 2012 'A Bomb-Toting, Long-Haired, Wild-Eyed Fiend: the Image of the Anarchist in Popular Culture', noting that "It is of interest because it builds on the suspicion [ . . . ] that the Red Conspiracy is in fact vastly larger and more inclusive than most people have been willing to admit" (_Surrealism, Bugs Bunny, and the Blues_ (2025), p74).

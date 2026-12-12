@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "Sarah A. Hoyt - Darkship Thieves"
+creator: "Sarah A. Hoyt"
+work: "Darkship Thieves"
+filedBy: creator
+sortKey: "Hoyt, Sarah A."
 ---
 
 Very readable space opera, and appreciably more so than some Prometheus Award winners, as this was in 2011. Also included in the <a href="https://www.artforliberty.com/libertarian-fiction/">Art for Liberty</a> list of best libertarian novels.

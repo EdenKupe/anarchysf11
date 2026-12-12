@@ -7,6 +7,10 @@ tags:
 - book
 title: "Margaret Atwood - The Handmaid's Tale (1985); Oryx and Crake (2003); The
   Year of the Flood (2009); Maddaddam (2013)"
+creator: "Margaret Atwood"
+work: "The Handmaid's Tale (1985); Oryx and Crake (2003); The Year of the Flood (2009); Maddaddam (2013)"
+filedBy: creator
+sortKey: "Atwood, Margaret"
 ---
 
 _The Handmaid's Tale_ is included in Zeke Teflon's <a href="http://seesharppress.wordpress.com/2013/10/24/anarchist-science-fiction-favorite-novels/"> Favorite Anarchist Science Fiction Novels</a>, though he describes it as "More  speculative social fiction than science fiction." <a href="https://www.facebook.com/groups/anarchismandsciencefiction/">Zakk Flash</a>, on the Facebook Anarchism and Science Fiction Forum, considers it a "Wonderful, wonderful book."

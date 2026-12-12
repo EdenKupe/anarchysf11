@@ -6,6 +6,10 @@ tags:
 - B
 - film
 title: "Tim Burton - Batman"
+creator: "Tim Burton"
+work: "Batman"
+filedBy: work
+sortKey: "Batman"
 ---
 
 Batman is widely believed to be an urban legend until he  takes on a rising criminal mastermind known as the Joker.

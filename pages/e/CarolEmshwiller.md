@@ -6,6 +6,10 @@ tags:
 - E
 - book
 title: "Carol Emshwiller - Carmen Dog"
+creator: "Carol Emshwiller"
+work: "Carmen Dog"
+filedBy: creator
+sortKey: "Emshwiller, Carol"
 ---
 
 Dogs are metamorphosing into women, and women into sundry  animals. The central character, Pooch, aspires to being an opera singer.

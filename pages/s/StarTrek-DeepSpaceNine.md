@@ -6,6 +6,10 @@ tags:
 - S
 - TV
 title: "Rick Berman and Michael Piller - Star Trek: Deep Space Nine"
+creator: "Rick Berman and Michael Piller"
+work: "Star Trek: Deep Space Nine"
+filedBy: work
+sortKey: "Star Trek: Deep Space Nine"
 ---
 
 Second sequel series, set roughly concurrently with _TNG_ but on a space station rather than a starship. Viewed by _SFE_ as "the best  of the _Star Trek_ series and one of the finest science fiction series of  the last two decades."

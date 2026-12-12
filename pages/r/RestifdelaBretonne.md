@@ -8,6 +8,10 @@ tags:
 title: "Restif de la Bretonne - Discovery of the Austral Continent by a Flying Man
   (1781, as La découverte australe par un homme-volant, ou le Dédale français; tr.
   Brian Stableford, 2016)"
+creator: "Restif de la Bretonne"
+work: "Discovery of the Austral Continent by a Flying Man (1781, as La découverte australe par un homme-volant, ou le Dédale français; tr. Brian Stableford, 2016)"
+filedBy: creator
+sortKey: "Restif de la Bretonne"
 ---
 
 Notable work of proto-sf. The title gives the gist, though the later part of the book is utopian in character.

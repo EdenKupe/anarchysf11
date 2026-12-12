@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "Robert Wise - The Day the Earth Stood Still"
+creator: "Robert Wise"
+work: "The Day the Earth Stood Still"
+filedBy: work
+sortKey: "Day the Earth Stood Still, The"
 ---
 
 Klaatu, a human-like alien, with an eight-foot  tall robot, comes to Earth to notify humanity that "It is no concern  of ours how you run your own planet, but if you threaten to extend  your violence, this Earth of yours will be reduced to a burned-out  cinder. Your choice is simple: join us, and live in peace, or pursue  your present course and face obliteration."

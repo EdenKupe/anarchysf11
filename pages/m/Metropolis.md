@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Fritz Lang - Metropolis"
+creator: "Fritz Lang"
+work: "Metropolis"
+filedBy: work
+sortKey: "Metropolis"
 ---
 
 Set in a 2026 monumentalist dystopia, the  story relates the attempts of Freder, the wealthy son of the city's  ruler, and Maria, a poor worker, to overcome the class divisions of  their society. Although for SFE the film "is trite and its politics  ludicrously simplistic", albeit visually powerful, it's nevertheless  been hugely influential.

@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Starhawk - The Fifth Sacred Thing (1993); City of Refuge (2015)"
+creator: "Starhawk"
+work: "The Fifth Sacred Thing (1993); City of Refuge (2015)"
+filedBy: creator
+sortKey: "Starhawk"
 ---
 
 Starhawk describes _The Fifth Sacred Thing_ as an [. . .] "epic  tale, set in 2048, California. In a time of ecological collapse, when the  hideously authoritarian and corporate-driven Stewards have taken control of most  of the land and set up an apartheid state, one region has declared itself  independent: the Bay Area and points north. Choosing life over guns, they have  created a simple but rich ecotopia, where no one wants, nothing is wasted,  culture and cooperation are uppermost, and the Four Sacred Things [earth, air,  fire, and water] are valued unconditionally." (<a href="http://www.starhawk.org/writings/fifth-sacred-thing.html">Starhawk's  website</a>). The book is recommended in Peter Gelderloos's 2010 _Anarchy Works_.

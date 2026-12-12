@@ -6,6 +6,10 @@ tags:
 - V
 - film
 title: "James McTeigue - V for Vendetta"
+creator: "James McTeigue"
+work: "V for Vendetta"
+filedBy: work
+sortKey: "V for Vendetta"
 ---
 
 Unsuccessful and politically sanitised  adaptation of Alan Moore's graphic novel (q.v.).

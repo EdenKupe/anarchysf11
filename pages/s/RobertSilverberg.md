@@ -7,6 +7,10 @@ tags:
 - book
 title: "Robert Silverberg - 'The Songs of Summer' (1956); Invaders from Earth (1958);
   Hawksbill Station (1968);  Dying Inside (1972)"
+creator: "Robert Silverberg"
+work: "'The Songs of Summer' (1956); Invaders from Earth (1958); Hawksbill Station (1968); Dying Inside (1972)"
+filedBy: creator
+sortKey: "Silverberg, Robert"
 ---
 
 In _The Songs of Summer_ a man from the present is projected into a far-future post-holocaust world, and attempts to reinstate government. The community psychically isolates him in his own fantasy. The future society is very sparse and individualistic; this and the far-future setting imply no belief on Silverberg's part in either the practicality or the desirability of anarchism.

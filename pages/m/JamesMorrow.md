@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "James Morrow - City of Truth (1990); Towing Jehovah (1994); Blameless in Abaddon (1996)"
+creator: "James Morrow"
+work: "City of Truth (1990); Towing Jehovah (1994); Blameless in Abaddon (1996)"
+filedBy: creator
+sortKey: "Morrow, James"
 ---
 
 _City of Truth_ starts as a genuinely funny satire (perhaps reminiscent of Samuel Butler) predicated on a society in which the ability to tell untruths is forcibly conditioned out of you in childhood; but the novella switches mood to a more sentimental reflection on the value of white lies. Zeke Teflon's perceptive <a href="https://seesharppress.wordpress.com/2015/03/06/a-neglected-though-flawed-sci-fi-gem-city-of-truth/">review</a> finds it "Recommended, despite its flaws."

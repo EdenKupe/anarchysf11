@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "Charles Stross - Singularity Sky (2003); The  Atrocity Archives (2004);   Accelerando (2005); Iron Sunrise (2005);  Glasshouse (2006); The Apocalypse Codex (2012); Neptune's Brood (2013); The Rhesus Chart (2014)"
+creator: "Charles Stross"
+work: "Singularity Sky (2003); The Atrocity Archives (2004); Accelerando (2005); Iron Sunrise (2005); Glasshouse (2006); The Apocalypse Codex (2012); Neptune's Brood (2013); The Rhesus Chart (2014)"
+filedBy: creator
+sortKey: "Stross, Charles"
 ---
 
 _Singularity Sky_ is included in Killjoy's list of stories that explore anarchist  societies, and is included in Zeke Teflon's list of his <a href="http://seesharppress.wordpress.com/2013/10/24/anarchist-science-fiction-favorite-novels/"> favourite anarchist SF novels</a>.

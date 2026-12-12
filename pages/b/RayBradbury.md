@@ -7,6 +7,10 @@ tags:
 - book
 title: "Ray Bradbury - The Martian Chronicles (1950); Fahrenheit 451 (1953); Something
   Wicked This Way Comes (1962)"
+creator: "Ray Bradbury"
+work: "The Martian Chronicles (1950); Fahrenheit 451 (1953); Something Wicked This Way Comes (1962)"
+filedBy: creator
+sortKey: "Bradbury, Ray"
 ---
 
 Portions of <em>The Martian Chronicles</em> have a theme of  liberty, according to <a href="http://lfs.org/newsletter/030/03/FiftyWorks.shtml">Anders Monsen</a>. A  superb and classic collection, in any case.

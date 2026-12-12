@@ -6,6 +6,10 @@ tags:
 - G
 - book
 title: "Louis Pope Gratacap - The Mayor of New York: A  Romance of the Days to Come"
+creator: "Louis Pope Gratacap"
+work: "The Mayor of New York: A Romance of the Days to Come"
+filedBy: creator
+sortKey: "Gratacap, Louis Pope"
 ---
 
 Set in 2000, with New York an independent city state, as  SF it's otherwise not of great interest, and such anarchism as it includes  conforms to contemporary negative stereotypes. In the words of the Mayor, 

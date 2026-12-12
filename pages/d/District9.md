@@ -6,6 +6,10 @@ tags:
 - D
 - film
 title: "Neill Blomkamp - District 9"
+creator: "Neill Blomkamp"
+work: "District 9"
+filedBy: work
+sortKey: "District 9"
 ---
 
 A population of debilitated prawn-like aliens is found  aboard an inert alien ship that has appeared over Johannesburg. The South  African government confines them to an internment camp shanty town called  District 9. Twenty years later, a bureaucrat assisting in the relocation of the  aliens to District 10 is accidentally contaminated by contact with an alien  fluid, and begins to metamorphose. He teams up with one of the aliens, assisting  him to escape with his son to the mothership, which departs, leaving 2½ million  of the prawns behind. The human is seen to have completed his transformation.

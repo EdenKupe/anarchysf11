@@ -6,6 +6,10 @@ tags:
 - R
 - book
 title: "Adam Roberts - Salt (2000); Gradisil (2006); New Model Army (2010)"
+creator: "Adam Roberts"
+work: "Salt (2000); Gradisil (2006); New Model Army (2010)"
+filedBy: creator
+sortKey: "Roberts, Adam"
 ---
 
 _Salt_ features two planetary colonist  communities in ideological conflict, one of which is explicitly anarchistic in  flavour. An intelligent and well-written debut novel. The author himself—a  British academic and historian of sf—says:

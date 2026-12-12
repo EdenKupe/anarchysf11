@@ -6,6 +6,10 @@ tags:
 - E
 - book
 title: "Don Elwell - The Ganymeade Protocol"
+creator: "Don Elwell"
+work: "The Ganymeade Protocol"
+filedBy: creator
+sortKey: "Elwell, Don"
 ---
 
 Recommended by Melanie Petrewski, who says:

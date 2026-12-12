@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "Ludwig Holberg - Niels Klim's Journey Under the Ground"
+creator: "Ludwig Holberg"
+work: "Niels Klim's Journey Under the Ground"
+filedBy: creator
+sortKey: "Holberg, Ludwig"
 ---
 
 Satirical utopian Hollow Earth story. The best part is the  extract from the writings of a traveller from the inner world to the world of  Europe on the outside, which successfully holds a mirror to the absurdities of  'civilisation'.

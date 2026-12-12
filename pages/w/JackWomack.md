@@ -6,6 +6,10 @@ tags:
 - W
 - book
 title: "Jack Womack - Random Acts of Senseless Violence"
+creator: "Jack Womack"
+work: "Random Acts of Senseless Violence"
+filedBy: creator
+sortKey: "Womack, Jack"
 ---
 
 (Main entry is actually by Eden Kupermintz, and appears under Recommended Items, in the sidebar.)

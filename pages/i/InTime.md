@@ -6,6 +6,10 @@ tags:
 - I
 - film
 title: "Andrew Niccol - In Time"
+creator: "Andrew Niccol"
+work: "In Time"
+filedBy: work
+sortKey: "In Time"
 ---
 
 Dystopian Bonnie and Clyde story, set in a future where  ageing is engineered to stop at 25, with longer life only available by the  purchase of time, as the only meaningful currency.

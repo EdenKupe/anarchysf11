@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "Zenna Henderson - The People: No Different Flesh"
+creator: "Zenna Henderson"
+work: "The People: No Different Flesh"
+filedBy: creator
+sortKey: "Henderson, Zenna"
 ---
 
 The second collection of Henderson's _People_ stories, concerning human-like extraterrestrials who live in an isolated rural community on Earth. <a href="https://andersmonsen.com/50-works-of-fiction-libertarians-should-read/">Anders Monsen</a> notes that "A strong sense of individuality and cooperation runs through the stories."

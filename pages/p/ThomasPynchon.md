@@ -7,6 +7,10 @@ tags:
 - book
 title: "Thomas Pynchon - The Crying of Lot 49 (1966); Gravity's Rainbow (1973);
   Against the Day (2006)"
+creator: "Thomas Pynchon"
+work: "The Crying of Lot 49 (1966); Gravity's Rainbow (1973); Against the Day (2006)"
+filedBy: creator
+sortKey: "Pynchon, Thomas"
 ---
 
 For Graham Benton, "In _The Crying of Lot 49_, Pynchon probes many ideas and ideals of anarchism as they were resurrected in the American New Left and countercultures of the 1960s . . .". (see citation below). The work is also referenced in <a href="biblio.htm#Gifford">Gifford</a>, in Cohn's '<a href="https://theanarchistlibrary.org/library/jesse-cohn-anarchism-and-the-crisis-of-representation">Anarchism and the Crisis of Representation</a>', and in Branson's _Practical Anarchism_.

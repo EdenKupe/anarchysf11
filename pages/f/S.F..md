@@ -6,6 +6,10 @@ tags:
 - F
 - book
 title: "S.F. - 'Through the 'A' in Anarchism'"
+creator: "S.F."
+work: "'Through the 'A' in Anarchism'"
+filedBy: creator
+sortKey: "F., S."
 ---
 
 This short tale was published in <em>Freedom</em> in 1956. The narrator day-dreams, at Speakers' Corner, that he sails through the 'A' on an anarchist banner into the future anarchist world, which is fully described. Britain is now basically running on anarchist-communist lines. Curiously, though, there is still a need for a police force, though this is all right because they are all qualified in sociology, psychology, local history and orgone therapy.

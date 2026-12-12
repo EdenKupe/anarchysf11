@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "the Wachowskis - The Matrix Reloaded"
+creator: "the Wachowskis"
+work: "The Matrix Reloaded"
+filedBy: work
+sortKey: "Matrix Reloaded, The"
 ---
 
 Second in the _Matrix_ trilogy. Strong on  effects and numerous fight sequences, but otherwise of little  interest. Taking a different view, though, <a href="https://freedomnews.org.uk/wp-content/uploads/2018/01/Freedom-2003-06-14.pdf">_Freedom_</a> reviewer Richard Griffin wrote, in 2003:

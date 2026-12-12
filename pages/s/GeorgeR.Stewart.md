@@ -6,6 +6,10 @@ tags:
 - S
 - book
 title: "George R. Stewart - Earth Abides"
+creator: "George R. Stewart"
+work: "Earth Abides"
+filedBy: creator
+sortKey: "Stewart, George R."
 ---
 
 Most of the population dies from disease; the hero leads his tiny new tribe into  post-history. _Earth Abides_ was reviewed anonymously in _Anarchy_ in  1963, with a degree of reluctant respect: "The author writes with a Defoe-like  verisimilitude, and a fascinating wealth of ecological detail"; though the  survivors "start life afresh from zero: no government, nothing in the way of  constraints and restraints", the story "does not end as anarchists would like it to end."  This is clearly because after 21 years of Edenic anarchy the State is  effectively re-established when the decision is taken to hang a stranger who  drunkenly brags of his venereal diseases. Ish, the hero, reflects:

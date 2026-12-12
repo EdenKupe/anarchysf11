@@ -6,6 +6,10 @@ tags:
 - C
 - book
 title: "George T. Chesney - The Battle of Dorking: Reminiscences of a Volunteer"
+creator: "George T. Chesney"
+work: "The Battle of Dorking: Reminiscences of a Volunteer"
+filedBy: creator
+sortKey: "Chesney, George T."
 ---
 
 For John Pilgrim, in 1966, this story "gave a military  twist to the popular conception of the survival of the fittest".

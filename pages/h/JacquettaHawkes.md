@@ -6,6 +6,10 @@ tags:
 - H
 - book
 title: "Jacquetta Hawkes - Providence Island"
+creator: "Jacquetta Hawkes"
+work: "Providence Island"
+filedBy: creator
+sortKey: "Hawkes, Jacquetta"
 ---
 
 North of New Guinea an island is discovered and visited,  on which survives the Magdalenian culture of the old stone age. Attempts by an  American expeditionary force to take over are thwarted by a British  archaeological group and the islanders' telepathic powers.

@@ -6,6 +6,10 @@ tags:
 - M
 - book
 title: "Harry Martinson - Aniara"
+creator: "Harry Martinson"
+work: "Aniara"
+filedBy: creator
+sortKey: "Martinson, Harry"
 ---
 
 Influential epic poem recounting the voyage of the spaceship _Aniara_, knocked off course by an asteroid, condemning the thousands on board to eventual death.

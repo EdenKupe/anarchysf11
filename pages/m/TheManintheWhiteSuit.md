@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Alexander Mackendrick - The Man in the White Suit"
+creator: "Alexander Mackendrick"
+work: "The Man in the White Suit"
+filedBy: work
+sortKey: "Man in the White Suit, The"
 ---
 
 Ealing comedy in which a research scientist invents an indestructible  dirt-repellent fabric, but wealthy mill owners and trade unions try to suppress  the invention.

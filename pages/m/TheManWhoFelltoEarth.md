@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "Nicolas Roeg - The Man Who Fell to Earth"
+creator: "Nicolas Roeg"
+work: "The Man Who Fell to Earth"
+filedBy: work
+sortKey: "Man Who Fell to Earth, The"
 ---
 
 A humanoid alien comes to Earth, where he is progressively  corrupted by our world.

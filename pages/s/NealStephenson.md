@@ -8,6 +8,10 @@ tags:
 title: "Neal Stephenson - Snow Crash (1992); The  Diamond Age (1995); Cryptonomicon
   (1999); The Baroque  Cycle—Quicksilver   (2003), The Confusion   (2004), and System
   of the World  (2004); Anathem (2008); Seveneves (2015)"
+creator: "Neal Stephenson"
+work: "Snow Crash (1992); The Diamond Age (1995); Cryptonomicon (1999); The Baroque Cycle—Quicksilver (2003), The Confusion (2004), and System of the World (2004); Anathem (2008); Seveneves (2015)"
+filedBy: creator
+sortKey: "Stephenson, Neal"
 ---
 
 A form of anarcho-capitalism plays a major role in many of these  entertaining novels. In _Snow Crash_, territory is primarily controlled by corporate  franchises, termed "Franchise-Operated Quasi-National Entities" such as "Mr  Lee's Greater Hong Kong" and "Nova Sicilia," with privately-operated police  and judicial systems, where the landscape has been turned into a patchwork  quilt of franchise enclave communities, and the increasingly residual federal government is just one more competitor in a free market for sovereignty  services.

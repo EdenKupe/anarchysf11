@@ -7,6 +7,10 @@ tags:
 - book
 title: "Philip Pullman - His Dark Materials trilogy—Northern Lights (1995);  The
   Subtle Knife (1997); The Amber Spyglass (2000)"
+creator: "Philip Pullman"
+work: "His Dark Materials trilogy—Northern Lights (1995); The Subtle Knife (1997); The Amber Spyglass (2000)"
+filedBy: creator
+sortKey: "Pullman, Philip"
 ---
 
 Recommended by <a href="http://nwsfsnews.blogspot.com/2009/10/i-wanna-read-sf-anarchy.html"> Common Action</a> at the panel 'Beyond The Dispossessed: Anarchism and Science  Fiction' at the Seattle Anarchist Bookfair in October 2009.

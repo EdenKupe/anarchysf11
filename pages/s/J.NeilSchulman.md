@@ -7,6 +7,10 @@ tags:
 - book
 title: "J. Neil Schulman - Alongside Night (1979);  The Rainbow Cadenza (1983); The
   Fractal Man (2018)"
+creator: "J. Neil Schulman"
+work: "Alongside Night (1979); The Rainbow Cadenza (1983); The Fractal Man (2018)"
+filedBy: creator
+sortKey: "Schulman, J. Neil"
 ---
 
 _Alongside Night_ "features an agorist-anarchist underground that eventually supplants the state." (posting to anarchysf). Described by Wendy McElroy in her 2024 _Samuel Edward Konkin III_ as "the first articulation of Agorism in fiction, it won the Libertarian Futurist Society Hall of Fame Award in 1989. (McElroy: 25)

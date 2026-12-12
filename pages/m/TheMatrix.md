@@ -6,6 +6,10 @@ tags:
 - M
 - film
 title: "the Wachowskis - The Matrix"
+creator: "the Wachowskis"
+work: "The Matrix"
+filedBy: work
+sortKey: "Matrix, The"
 ---
 
 Set in a dystopian future in which reality as  generally perceived is actually a simulated reality called 'the  Matrix', created by a global machine intelligence to subdue the  human population while their bioelectricity is used as an energy  source. Neo, a hacker, learns this truth and joins a group of rebels  fighting to free the harvested humans. Strongly influenced by  cyberpunk and the work of Philip K. Dick. 

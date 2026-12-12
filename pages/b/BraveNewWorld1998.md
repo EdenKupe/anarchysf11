@@ -6,6 +6,10 @@ tags:
 - B
 - film
 title: "Leslie Libman and Larry Williams - Brave New World"
+creator: "Leslie Libman and Larry Williams"
+work: "Brave New World"
+filedBy: work
+sortKey: "Brave New World"
 ---
 
 Again, a TV movie adaptation of the Huxley novel, but this  time abridged and updated, with a new ending. Watchable, though.

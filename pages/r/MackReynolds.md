@@ -7,6 +7,10 @@ tags:
 - book
 title: "Mack Reynolds - Planetary Agent X (1965); Commune 2000 A.D. (1974);  Amazon
   Planet (1975); Lagrange Five (1979)"
+creator: "Mack Reynolds"
+work: "Planetary Agent X (1965); Commune 2000 A.D. (1974); Amazon Planet (1975); Lagrange Five (1979)"
+filedBy: creator
+sortKey: "Reynolds, Mack"
 ---
 
 John  Pilgrim found the Ultima Thule of _Planetary Agent X_ to be "delightful".  (Pilgrim 1963) In the United Planets there are said to be several run on an  anarchistic basis. One is a planet called Kropotkin, with Bakunin the capital.

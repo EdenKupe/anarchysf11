@@ -6,6 +6,10 @@ tags:
 - E
 - book
 title: "Dave Eggers - The Circle"
+creator: "Dave Eggers"
+work: "The Circle"
+filedBy: creator
+sortKey: "Eggers, Dave"
 ---
 
 Very readable and relevant dystopian extrapolation of the totalitarian tendencies of contemporary social media.

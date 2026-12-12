@@ -6,6 +6,10 @@ tags:
 - L
 - book
 title: "Fritz Leiber - Gather, Darkness!"
+creator: "Fritz Leiber"
+work: "Gather, Darkness!"
+filedBy: creator
+sortKey: "Leiber, Fritz"
 ---
 
 For Moorcock, writing in 1978,  "Fritz Leiber is probably the best of all the American SF writers for his prose-style,  his wit and his humanity, as well as his abiding contempt for authoritarianism,  and _Gather, Darkness_ is one of the best SF books to relate political  power to religious power" . . . .

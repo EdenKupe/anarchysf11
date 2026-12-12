@@ -6,6 +6,10 @@ tags:
 - E
 - film
 title: "Neill Blomkamp - Elysium"
+creator: "Neill Blomkamp"
+work: "Elysium"
+filedBy: work
+sortKey: "Elysium"
 ---
 
 In the 22nd century, Earth is overpopulated and has in  effect been written off by the rich, who have decamped to an idyllic orbiting  habitat; it becomes clear that by a reboot of the system immigration controls  can be overridden, giving citizenship of Elysium to all inhabitants of Earth.

@@ -6,6 +6,10 @@ tags:
 - P
 - film
 title: "Shane Carruth - Primer"
+creator: "Shane Carruth"
+work: "Primer"
+filedBy: work
+sortKey: "Primer"
 ---
 
 Complex and cerebral, the film concerns the accidental  discovery of limited time travel, the storyline unravelling with recursive  iterations. Technically slick, especially considering its phenomenally low  budget ($7000).

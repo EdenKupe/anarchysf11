@@ -7,6 +7,10 @@ tags:
 - book
 title: "Larry Niven and Jerry Pournelle - Lucifer's Hammer (1977); Oath of Fealty
   (1981)"
+creator: "Larry Niven and Jerry Pournelle"
+work: "Lucifer's Hammer (1977); Oath of Fealty (1981)"
+filedBy: creator
+sortKey: "Niven, Larry and Jerry Pournelle"
 ---
 
 In _Lucifer's Hammer_ Earth is devastated by the impact of a comet, and survivors struggle to keep going. The novel is described as a favourite, in Hill's <a href="https://quillette.com/2020/06/12/the-libertarian-history-of-science-fiction/">Libertarian History of Science Fiction</a>.

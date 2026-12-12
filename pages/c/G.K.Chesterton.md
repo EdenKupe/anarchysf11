@@ -7,6 +7,10 @@ tags:
 - book
 title: "G.K. Chesterton - The Napoleon of Notting Hill (1904); The Man Who  Was Thursday
   (1908)"
+creator: "G.K. Chesterton"
+work: "The Napoleon of Notting Hill (1904); The Man Who Was Thursday (1908)"
+filedBy: creator
+sortKey: "Chesterton, G.K."
 ---
 
 George Woodcock, discussing Orwell's view on nationalism  in 1966, used <em>The Napoleon of Notting Hill</em> as the extreme example of how  local patriotism could be, when ". . . every parish is its own patria"  (p203). This work of Conservative romanticism has a degree of charm that may  appeal, but is really of only slight interest for anarchists. It may have been  more than chance that suggested this comparison to Woodcock, as <em>Napoleon</em>  is set in 1984.
