@@ -5,6 +5,7 @@ layout: libdoc_page.liquid
 permalink: index.html
 eleventyNavigation:
     key: Welcome to AnarchySF
+    order: 1
 date: git Last Modified
 ---
 

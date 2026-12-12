@@ -5,6 +5,7 @@ layout: libdoc_page.liquid
 permalink: recommended-items/index.html
 eleventyNavigation:
     key: Recommended Items
+    order: 5
 date: git Last Modified
 ---
 

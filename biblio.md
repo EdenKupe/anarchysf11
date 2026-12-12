@@ -5,6 +5,7 @@ layout: libdoc_page.liquid
 permalink: bibliography/index.html
 eleventyNavigation:
     key: Bibliography
+    order: 4
 date: git Last Modified
 ---
 

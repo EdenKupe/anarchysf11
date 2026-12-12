@@ -5,6 +5,7 @@ layout: libdoc_page.liquid
 permalink: anarchists-on-sf/index.html
 eleventyNavigation:
     key: Anarchists on the Genre
+    order: 6
 date: git Last Modified
 ---
 

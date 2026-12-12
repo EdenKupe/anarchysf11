@@ -5,6 +5,7 @@ layout: libdoc_page.liquid
 permalink: code-of-conduct/index.html
 eleventyNavigation:
     key: Code of Conduct
+    order: 3
 date: git Last Modified
 ---
 

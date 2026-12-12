@@ -5,6 +5,7 @@ layout: libdoc_page.liquid
 permalink: contribution-guide/index.html
 eleventyNavigation:
     key: Contribution Guide
+    order: 2
 date: git Last Modified
 ---
 
