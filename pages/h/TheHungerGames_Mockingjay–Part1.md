@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: francis-lawrence-the-hunger-games-mockingjay-part-1/index.html
+permalink: the-hunger-games-mockingjay-part-1/index.html
 tags:
 - H
 - film

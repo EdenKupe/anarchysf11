@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jonathan-mostow/index.html
+permalink: terminator-3-rise-of-the-machines/index.html
 tags:
 - T
 - film

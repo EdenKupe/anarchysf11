@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: david-cronenberg-existenz/index.html
+permalink: existenz/index.html
 tags:
 - E
 - film

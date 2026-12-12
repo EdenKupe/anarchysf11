@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: terry-gilliam-brazil/index.html
+permalink: brazil/index.html
 tags:
 - B
 - film

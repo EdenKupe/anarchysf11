@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: andrei-tarkovsky-solaris/index.html
+permalink: solaris-andrei-tarkovsky/index.html
 tags:
 - S
 - film

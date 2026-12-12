@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: michael-herz-and-lloyd-kaufman/index.html
+permalink: the-toxic-avenger/index.html
 tags:
 - T
 - film

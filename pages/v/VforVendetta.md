@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: james-mcteigue/index.html
+permalink: v-for-vendetta/index.html
 tags:
 - V
 - film

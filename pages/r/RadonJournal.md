@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: radon/index.html
+permalink: radon-journal/index.html
 tags:
 - R
 - magazine

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: peter-jackson/index.html
+permalink: the-lord-of-the-rings-trilogy-the-fellowship-of-the-ring-2001-the-two-towers/index.html
 tags:
 - L
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: shane-carruth/index.html
+permalink: primer/index.html
 tags:
 - P
 - film

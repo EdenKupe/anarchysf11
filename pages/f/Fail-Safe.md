@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: sidney-lumet/index.html
+permalink: fail-safe/index.html
 tags:
 - F
 - film

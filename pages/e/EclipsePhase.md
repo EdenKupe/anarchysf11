@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: posthuman-studios/index.html
+permalink: eclipse-phase/index.html
 tags:
 - E
 - other

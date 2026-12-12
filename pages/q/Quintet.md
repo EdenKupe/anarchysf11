@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: robert-altman/index.html
+permalink: quintet/index.html
 tags:
 - Q
 - film

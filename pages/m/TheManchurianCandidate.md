@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jonathan-demme/index.html
+permalink: the-manchurian-candidate/index.html
 tags:
 - M
 - film

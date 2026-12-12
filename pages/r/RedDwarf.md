@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: rob-grant-and-doug-naylor/index.html
+permalink: red-dwarf/index.html
 tags:
 - R
 - film

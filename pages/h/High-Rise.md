@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: ben-wheatley/index.html
+permalink: high-rise/index.html
 tags:
 - H
 - film

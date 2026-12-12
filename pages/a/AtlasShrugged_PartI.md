@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: paul-johansson/index.html
+permalink: atlas-shrugged-part-i/index.html
 tags:
 - A
 - film

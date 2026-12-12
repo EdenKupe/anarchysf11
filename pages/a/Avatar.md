@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: james-cameron-avatar/index.html
+permalink: avatar/index.html
 tags:
 - A
 - film

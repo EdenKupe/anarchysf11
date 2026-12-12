@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: bong-joon-ho-snowpiercer/index.html
+permalink: snowpiercer-bong-joon-ho/index.html
 tags:
 - S
 - film

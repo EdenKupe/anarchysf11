@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: paul-verhoeven-robocop/index.html
+permalink: robocop/index.html
 tags:
 - R
 - film

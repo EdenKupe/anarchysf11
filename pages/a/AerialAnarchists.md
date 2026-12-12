@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: walter-r-booth/index.html
+permalink: aerial-anarchists/index.html
 tags:
 - A
 - film

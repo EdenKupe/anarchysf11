@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: john-carpenter-they-live/index.html
+permalink: they-live/index.html
 tags:
 - T
 - film

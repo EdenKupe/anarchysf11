@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: robert-kurvitz/index.html
+permalink: disco-elysium/index.html
 tags:
 - D
 - other

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: bruce-pittman/index.html
+permalink: harrison-bergeron/index.html
 tags:
 - H
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: john-milius/index.html
+permalink: red-dawn/index.html
 tags:
 - R
 - film

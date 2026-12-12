@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: rudolph-cartier/index.html
+permalink: nineteen-eighty-four-rudolph-cartier/index.html
 tags:
 - N
 - film

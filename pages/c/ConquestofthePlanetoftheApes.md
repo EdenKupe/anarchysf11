@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: j-lee-thompson/index.html
+permalink: conquest-of-the-planet-of-the-apes/index.html
 tags:
 - C
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: christopher-nolan-batman-begins/index.html
+permalink: batman-begins/index.html
 tags:
 - B
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: byron-haskin/index.html
+permalink: the-war-of-the-worlds/index.html
 tags:
 - W
 - film

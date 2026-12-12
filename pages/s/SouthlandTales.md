@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: richard-kelly/index.html
+permalink: southland-tales/index.html
 tags:
 - S
 - film

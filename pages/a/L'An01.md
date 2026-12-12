@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jacques-doillon-alain-resnais-and-jean-rouch/index.html
+permalink: l-an-01/index.html
 tags:
 - A
 - film

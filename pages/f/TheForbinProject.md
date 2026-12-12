@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: joseph-sargent/index.html
+permalink: the-forbin-project-aka-colossus-the-forbin-project/index.html
 tags:
 - F
 - film

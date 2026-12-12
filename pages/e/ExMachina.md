@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: alex-garland-ex-machina/index.html
+permalink: ex-machina/index.html
 tags:
 - E
 - film

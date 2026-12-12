@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: chris-marker/index.html
+permalink: la-jetee/index.html
 tags:
 - J
 - film

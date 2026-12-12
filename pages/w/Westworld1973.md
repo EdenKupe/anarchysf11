@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: michael-crichton-westworld/index.html
+permalink: westworld-michael-crichton/index.html
 tags:
 - W
 - film

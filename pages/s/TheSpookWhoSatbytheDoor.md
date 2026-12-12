@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: ivan-dixon/index.html
+permalink: the-spook-who-sat-by-the-door/index.html
 tags:
 - S
 - film

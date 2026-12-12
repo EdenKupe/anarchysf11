@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: vojtech-jasny/index.html
+permalink: wir/index.html
 tags:
 - W
 - film

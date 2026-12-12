@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: steven-lisberger-tron/index.html
+permalink: tron/index.html
 tags:
 - T
 - film

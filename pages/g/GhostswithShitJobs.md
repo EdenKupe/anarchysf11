@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: chris-mccawley-jim-morrison-jim-munroe-and-tate-young/index.html
+permalink: ghosts-with-shit-jobs/index.html
 tags:
 - G
 - film

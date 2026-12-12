@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: spike-jonze/index.html
+permalink: her/index.html
 tags:
 - H
 - film

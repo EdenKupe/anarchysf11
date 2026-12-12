@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: alex-rivera-sleep-dealer/index.html
+permalink: sleep-dealer/index.html
 tags:
 - S
 - film

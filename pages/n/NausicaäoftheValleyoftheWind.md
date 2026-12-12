@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: hayao-miyazaki-nausicaa-of-the-valley-of-the-wind/index.html
+permalink: nausicaa-of-the-valley-of-the-wind/index.html
 tags:
 - N
 - film

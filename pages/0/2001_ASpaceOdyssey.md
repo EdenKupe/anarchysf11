@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: stanley-kubrick-2001-a-space-odyssey/index.html
+permalink: 2001-a-space-odyssey/index.html
 tags:
 - MISC.
 - film

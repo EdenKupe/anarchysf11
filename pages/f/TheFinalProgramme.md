@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: robert-fuest/index.html
+permalink: the-final-programme-aka-the-last-days-of-man-on-earth/index.html
 tags:
 - F
 - film

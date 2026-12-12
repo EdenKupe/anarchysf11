@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: marco-brambilla/index.html
+permalink: demolition-man/index.html
 tags:
 - D
 - film

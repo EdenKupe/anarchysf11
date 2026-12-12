@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: franklin-j-schaffner/index.html
+permalink: planet-of-the-apes/index.html
 tags:
 - P
 - film

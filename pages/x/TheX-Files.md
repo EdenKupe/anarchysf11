@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: chris-carter/index.html
+permalink: the-x-files/index.html
 tags:
 - X
 - TV

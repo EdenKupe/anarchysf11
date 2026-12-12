@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: duncan-jones/index.html
+permalink: moon/index.html
 tags:
 - M
 - film

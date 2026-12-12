@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: sydney-newman-c-e-webber-and-donald-wilson/index.html
+permalink: doctor-who/index.html
 tags:
 - D
 - TV

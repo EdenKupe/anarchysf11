@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: gene-roddenberry-star-trek-the-next-generation/index.html
+permalink: star-trek-the-next-generation/index.html
 tags:
 - S
 - TV

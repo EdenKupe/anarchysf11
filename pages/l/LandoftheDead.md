@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: george-a-romero-land-of-the-dead/index.html
+permalink: land-of-the-dead/index.html
 tags:
 - L
 - film

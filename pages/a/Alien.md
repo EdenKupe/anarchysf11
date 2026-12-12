@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: ridley-scott-alien/index.html
+permalink: alien/index.html
 tags:
 - A
 - film

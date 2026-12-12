@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: george-miller-mad-max/index.html
+permalink: mad-max/index.html
 tags:
 - M
 - film

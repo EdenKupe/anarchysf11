@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: bryan-singer-x-men/index.html
+permalink: x-men/index.html
 tags:
 - X
 - film

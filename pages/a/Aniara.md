@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: dirs-pella-kagerman-and-hugo-lilja/index.html
+permalink: aniara/index.html
 tags:
 - A
 - film

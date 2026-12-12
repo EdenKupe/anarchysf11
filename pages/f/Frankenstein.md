@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: guillermo-del-toro/index.html
+permalink: frankenstein-2025/index.html
 tags:
 - F
 - film

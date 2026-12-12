@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: peter-watkins-the-war-game/index.html
+permalink: the-war-game/index.html
 tags:
 - W
 - film

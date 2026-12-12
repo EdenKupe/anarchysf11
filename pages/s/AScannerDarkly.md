@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: richard-linklater/index.html
+permalink: a-scanner-darkly/index.html
 tags:
 - S
 - film

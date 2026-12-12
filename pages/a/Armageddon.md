@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: michael-bay/index.html
+permalink: armageddon/index.html
 tags:
 - A
 - film

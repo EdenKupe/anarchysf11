@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: andrew-niccol-gattaca/index.html
+permalink: gattaca/index.html
 tags:
 - G
 - film

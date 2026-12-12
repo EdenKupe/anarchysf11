@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: josh-friedman-and-graeme-manson/index.html
+permalink: snowpiercer-josh-friedman-and-graeme-manson/index.html
 tags:
 - S
 - TV

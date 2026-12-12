@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: bryan-fuller-and-alex-kurtzman/index.html
+permalink: star-trek-discovery/index.html
 tags:
 - S
 - TV

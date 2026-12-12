@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: bryan-forbes/index.html
+permalink: the-stepford-wives/index.html
 tags:
 - S
 - film

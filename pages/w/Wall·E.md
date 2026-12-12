@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: andrew-stanton/index.html
+permalink: walle/index.html
 tags:
 - W
 - film

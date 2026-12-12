@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: michael-and-peter-spierig/index.html
+permalink: daybreakers/index.html
 tags:
 - D
 - film

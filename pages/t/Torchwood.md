@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: russell-t-davies/index.html
+permalink: torchwood/index.html
 tags:
 - T
 - TV

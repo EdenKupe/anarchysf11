@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: alex-garland-annihilation/index.html
+permalink: annihilation/index.html
 tags:
 - A
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: kevin-willmott/index.html
+permalink: c-s-a-the-confederate-states-of-america/index.html
 tags:
 - C
 - film

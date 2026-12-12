@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: leonard-nimoy/index.html
+permalink: star-trek-iv-the-voyage-home/index.html
 tags:
 - S
 - film

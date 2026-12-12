@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: barry-shear/index.html
+permalink: wild-in-the-streets/index.html
 tags:
 - W
 - film

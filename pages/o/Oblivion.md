@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: joseph-kosinski/index.html
+permalink: oblivion/index.html
 tags:
 - O
 - film

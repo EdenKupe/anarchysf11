@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: katsuhiro-otomo-steamboy/index.html
+permalink: steamboy/index.html
 tags:
 - S
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: francois-truffaut/index.html
+permalink: fahrenheit-451/index.html
 tags:
 - F
 - film

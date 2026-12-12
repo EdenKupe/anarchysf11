@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: stuart-paton/index.html
+permalink: 20-000-leagues-under-the-sea/index.html
 tags:
 - MISC.
 - film

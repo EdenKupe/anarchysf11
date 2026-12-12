@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: peter-chung/index.html
+permalink: on-flux/index.html
 tags:
 - A
 - film

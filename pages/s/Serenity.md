@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: joss-whedon-serenity/index.html
+permalink: serenity/index.html
 tags:
 - S
 - film

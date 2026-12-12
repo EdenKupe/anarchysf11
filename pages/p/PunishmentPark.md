@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: peter-watkins-punishment-park/index.html
+permalink: punishment-park/index.html
 tags:
 - P
 - film

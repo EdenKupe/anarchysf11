@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: merian-c-cooper-and-ernest-b-schoedsack/index.html
+permalink: king-kong/index.html
 tags:
 - K
 - film

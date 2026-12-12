@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: ale-damiani/index.html
+permalink: aparato/index.html
 tags:
 - A
 - film

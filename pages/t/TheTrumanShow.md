@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: peter-weir/index.html
+permalink: the-truman-show/index.html
 tags:
 - T
 - film

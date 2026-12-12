@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: dan-susman/index.html
+permalink: the-intelligence-explosion-how-to-stop-a-robot-from-turning-evil/index.html
 tags:
 - I
 - film

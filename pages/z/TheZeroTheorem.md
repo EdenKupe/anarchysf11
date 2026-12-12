@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: terry-gilliam-the-zero-theorem/index.html
+permalink: the-zero-theorem/index.html
 tags:
 - Z
 - film

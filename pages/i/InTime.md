@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: andrew-niccol-in-time/index.html
+permalink: in-time/index.html
 tags:
 - I
 - film

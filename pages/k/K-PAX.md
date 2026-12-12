@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: iain-softley/index.html
+permalink: k-pax/index.html
 tags:
 - K
 - film

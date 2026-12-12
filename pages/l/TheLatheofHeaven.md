@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: david-loxton-and-fred-barzyk/index.html
+permalink: the-lathe-of-heaven/index.html
 tags:
 - L
 - film

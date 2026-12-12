@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: joseph-losey/index.html
+permalink: the-damned-vt-these-are-the-damned/index.html
 tags:
 - D
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: robert-wise/index.html
+permalink: the-day-the-earth-stood-still/index.html
 tags:
 - D
 - film

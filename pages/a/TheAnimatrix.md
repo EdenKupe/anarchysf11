@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: koji-morimoto-shinichiro-watanabe-mahiro-maeda-peter-chung-andy-jones-yoshiaki-kawajiri-and-takeshi-koike/index.html
+permalink: the-animatrix/index.html
 tags:
 - A
 - film

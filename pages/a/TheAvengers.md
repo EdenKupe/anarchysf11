@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: joss-whedon-the-avengers/index.html
+permalink: the-avengers/index.html
 tags:
 - A
 - film

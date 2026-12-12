@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: mike-judge/index.html
+permalink: idiocracy/index.html
 tags:
 - I
 - film

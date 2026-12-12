@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: phil-lord-and-christopher-miller/index.html
+permalink: the-lego-movie/index.html
 tags:
 - L
 - film

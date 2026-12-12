@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: bruce-miller/index.html
+permalink: the-handmaid-s-tale-tv-series/index.html
 tags:
 - H
 - TV

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: patrick-mcgoohan/index.html
+permalink: the-prisoner/index.html
 tags:
 - P
 - TV

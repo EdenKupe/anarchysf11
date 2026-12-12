@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: tim-burton/index.html
+permalink: batman/index.html
 tags:
 - B
 - film

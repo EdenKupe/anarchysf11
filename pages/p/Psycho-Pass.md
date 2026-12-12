@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: katsuyuki-motohiro-and-naoyoshi-shiotani/index.html
+permalink: psycho-pass/index.html
 tags:
 - P
 - TV

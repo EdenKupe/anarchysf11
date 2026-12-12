@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: joe-cornish/index.html
+permalink: attack-the-block/index.html
 tags:
 - A
 - film

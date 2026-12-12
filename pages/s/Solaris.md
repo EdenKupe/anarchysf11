@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: steven-soderbergh/index.html
+permalink: solaris-steven-soderbergh/index.html
 tags:
 - S
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: francis-lawrence-the-hunger-games-catching-fire/index.html
+permalink: the-hunger-games-catching-fire/index.html
 tags:
 - H
 - film

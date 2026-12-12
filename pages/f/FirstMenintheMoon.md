@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: nathan-juran/index.html
+permalink: first-men-in-the-moon/index.html
 tags:
 - F
 - film

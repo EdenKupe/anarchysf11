@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: david-cronenberg-scanners/index.html
+permalink: scanners/index.html
 tags:
 - S
 - film

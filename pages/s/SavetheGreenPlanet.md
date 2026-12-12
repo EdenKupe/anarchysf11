@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jang-joon-hwan/index.html
+permalink: save-the-green-planet/index.html
 tags:
 - S
 - film

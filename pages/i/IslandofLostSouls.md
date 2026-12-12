@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: erle-c-kenton/index.html
+permalink: island-of-lost-souls/index.html
 tags:
 - I
 - film

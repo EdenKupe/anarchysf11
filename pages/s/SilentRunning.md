@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: douglas-trumbull/index.html
+permalink: silent-running/index.html
 tags:
 - S
 - film

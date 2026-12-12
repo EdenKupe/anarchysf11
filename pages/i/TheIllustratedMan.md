@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jack-smight/index.html
+permalink: the-illustrated-man/index.html
 tags:
 - I
 - film

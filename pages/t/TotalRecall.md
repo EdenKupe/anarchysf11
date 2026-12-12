@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: paul-verhoeven-total-recall/index.html
+permalink: total-recall/index.html
 tags:
 - T
 - film

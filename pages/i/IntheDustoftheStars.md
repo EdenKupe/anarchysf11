@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: gottfried-kolditz/index.html
+permalink: in-the-dust-of-the-stars/index.html
 tags:
 - I
 - film

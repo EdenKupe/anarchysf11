@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: paul-verhoeven-starship-troopers/index.html
+permalink: starship-troopers/index.html
 tags:
 - S
 - film

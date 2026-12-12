@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: george-lucas-star-wars-episode-ii-attack-of-the-clones/index.html
+permalink: star-wars-episode-ii-attack-of-the-clones/index.html
 tags:
 - S
 - film

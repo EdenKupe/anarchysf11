@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: denis-villeneuve-arrival/index.html
+permalink: arrival/index.html
 tags:
 - A
 - film

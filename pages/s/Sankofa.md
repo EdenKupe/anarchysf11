@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: haile-gerima/index.html
+permalink: sankofa/index.html
 tags:
 - S
 - film

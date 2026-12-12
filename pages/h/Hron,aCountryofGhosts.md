@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: dani-tardif/index.html
+permalink: hron-a-country-of-ghosts/index.html
 tags:
 - H
 - film

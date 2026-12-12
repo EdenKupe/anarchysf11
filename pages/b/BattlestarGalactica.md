@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: michael-rymer-developed-by-ronald-d-moore/index.html
+permalink: battlestar-galactica-tv-miniseries-and-four-seasons-totalling-75-episodes/index.html
 tags:
 - B
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: matt-groening/index.html
+permalink: futurama/index.html
 tags:
 - F
 - TV

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: mark-romanek/index.html
+permalink: never-let-me-go/index.html
 tags:
 - N
 - film

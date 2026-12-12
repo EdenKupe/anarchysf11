@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: slava-tsukerman/index.html
+permalink: liquid-sky/index.html
 tags:
 - L
 - film

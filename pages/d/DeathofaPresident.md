@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: gabriel-range/index.html
+permalink: death-of-a-president/index.html
 tags:
 - D
 - film

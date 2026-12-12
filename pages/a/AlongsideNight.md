@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: j-neil-schulman-alongside-night/index.html
+permalink: alongside-night/index.html
 tags:
 - A
 - film

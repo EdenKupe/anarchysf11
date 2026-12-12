@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: michael-anderson/index.html
+permalink: logan-s-run/index.html
 tags:
 - L
 - film

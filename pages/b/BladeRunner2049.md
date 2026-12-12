@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: denis-villeneuve-blade-runner-2049/index.html
+permalink: blade-runner-2049/index.html
 tags:
 - B
 - film

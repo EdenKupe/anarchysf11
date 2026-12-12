@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: cr-tony-gilroy/index.html
+permalink: andor/index.html
 tags:
 - A
 - TV

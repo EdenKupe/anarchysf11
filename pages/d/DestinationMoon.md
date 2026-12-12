@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: irving-pichel/index.html
+permalink: destination-moon/index.html
 tags:
 - D
 - film

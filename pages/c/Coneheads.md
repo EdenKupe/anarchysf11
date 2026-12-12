@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: steve-barron/index.html
+permalink: coneheads/index.html
 tags:
 - C
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: yakov-protazanov/index.html
+permalink: aelita/index.html
 tags:
 - A
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: tom-mcgrath/index.html
+permalink: megamind/index.html
 tags:
 - M
 - film

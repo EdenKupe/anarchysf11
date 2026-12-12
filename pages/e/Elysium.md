@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: neill-blomkamp-elysium/index.html
+permalink: elysium/index.html
 tags:
 - E
 - film

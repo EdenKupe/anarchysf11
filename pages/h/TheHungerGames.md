@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: gary-ross/index.html
+permalink: the-hunger-games/index.html
 tags:
 - H
 - film

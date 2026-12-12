@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: george-a-romero-dawn-of-the-dead/index.html
+permalink: dawn-of-the-dead/index.html
 tags:
 - D
 - film

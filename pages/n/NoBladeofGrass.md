@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: cornel-wilde/index.html
+permalink: no-blade-of-grass/index.html
 tags:
 - N
 - film

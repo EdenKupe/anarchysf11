@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: boris-sagal/index.html
+permalink: the-omega-man/index.html
 tags:
 - O
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: mahiro-maeda/index.html
+permalink: blue-submarine-no-6-6/index.html
 tags:
 - B
 - film

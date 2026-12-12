@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: rick-berman-and-michael-piller/index.html
+permalink: star-trek-deep-space-nine/index.html
 tags:
 - S
 - TV

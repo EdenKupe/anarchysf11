@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: w-d-richter/index.html
+permalink: the-adventures-of-buckaroo-banzai-across-the-8th-dimension/index.html
 tags:
 - A
 - film

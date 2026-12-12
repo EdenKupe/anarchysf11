@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: franklin-lopez/index.html
+permalink: star-non-violent-civil-disobedience/index.html
 tags:
 - S
 - film

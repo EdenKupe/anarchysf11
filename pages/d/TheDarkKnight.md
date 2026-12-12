@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: christopher-nolan-the-dark-knight/index.html
+permalink: the-dark-knight/index.html
 tags:
 - D
 - film

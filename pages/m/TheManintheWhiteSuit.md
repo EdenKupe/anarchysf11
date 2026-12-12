@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: alexander-mackendrick/index.html
+permalink: the-man-in-the-white-suit/index.html
 tags:
 - M
 - film

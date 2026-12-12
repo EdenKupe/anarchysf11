@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: elio-petri/index.html
+permalink: the-tenth-victim-la-decima-vittima/index.html
 tags:
 - T
 - film

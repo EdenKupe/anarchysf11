@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: terry-nation-survivors-tv-series/index.html
+permalink: survivors-tv-series/index.html
 tags:
 - S
 - film

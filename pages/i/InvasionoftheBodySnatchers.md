@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: don-siegel/index.html
+permalink: invasion-of-the-body-snatchers/index.html
 tags:
 - I
 - film

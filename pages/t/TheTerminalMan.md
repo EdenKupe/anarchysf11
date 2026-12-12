@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: mike-hodges/index.html
+permalink: the-terminal-man/index.html
 tags:
 - T
 - film

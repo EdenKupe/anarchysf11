@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: david-cronenberg-shivers/index.html
+permalink: shivers/index.html
 tags:
 - S
 - film

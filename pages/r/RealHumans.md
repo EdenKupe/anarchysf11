@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: lars-lundstrom/index.html
+permalink: real-humans-swedish-original-akta-manniskor/index.html
 tags:
 - R
 - TV

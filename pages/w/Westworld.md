@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jonathan-nolan-and-lisa-joy/index.html
+permalink: westworld-jonathan-nolan-and-lisa-joy/index.html
 tags:
 - W
 - TV

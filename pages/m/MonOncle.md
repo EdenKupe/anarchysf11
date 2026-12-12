@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jacques-tati/index.html
+permalink: mon-oncle/index.html
 tags:
 - M
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: katsuhiro-otomo-akira/index.html
+permalink: akira/index.html
 tags:
 - A
 - film

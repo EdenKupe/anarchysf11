@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: the-wachowskis-and-tom-tykwer/index.html
+permalink: cloud-atlas/index.html
 tags:
 - C
 - film

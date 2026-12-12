@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: fritz-lang/index.html
+permalink: metropolis/index.html
 tags:
 - M
 - film

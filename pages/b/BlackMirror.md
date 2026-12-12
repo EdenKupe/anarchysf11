@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: charlie-brooker/index.html
+permalink: black-mirror/index.html
 tags:
 - B
 - TV

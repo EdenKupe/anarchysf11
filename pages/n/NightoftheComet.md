@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: thom-eberhardt/index.html
+permalink: night-of-the-comet/index.html
 tags:
 - N
 - film

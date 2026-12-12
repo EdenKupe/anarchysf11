@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: roland-emmerich/index.html
+permalink: independence-day/index.html
 tags:
 - I
 - film

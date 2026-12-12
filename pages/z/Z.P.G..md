@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: michael-campus/index.html
+permalink: z-p-g-aka-zero-population-growth/index.html
 tags:
 - Z
 - film

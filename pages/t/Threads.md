@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: mike-jackson/index.html
+permalink: threads/index.html
 tags:
 - T
 - film

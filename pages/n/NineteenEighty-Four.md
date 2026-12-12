@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: michael-radford/index.html
+permalink: nineteen-eighty-four-michael-radford/index.html
 tags:
 - N
 - film

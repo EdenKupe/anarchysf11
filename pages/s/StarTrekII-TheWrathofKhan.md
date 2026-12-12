@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: nicholas-meyer-star-trek-ii-the-wrath-of-khan/index.html
+permalink: star-trek-ii-the-wrath-of-khan/index.html
 tags:
 - S
 - film

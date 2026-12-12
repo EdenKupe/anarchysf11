@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: keiichi-sugiyama/index.html
+permalink: origin-spirits-of-the-past/index.html
 tags:
 - O
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: ngozi-onwurah/index.html
+permalink: welcome-ii-the-terrordome/index.html
 tags:
 - W
 - film

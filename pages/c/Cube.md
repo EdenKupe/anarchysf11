@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: vincenzo-natali/index.html
+permalink: cube/index.html
 tags:
 - C
 - film

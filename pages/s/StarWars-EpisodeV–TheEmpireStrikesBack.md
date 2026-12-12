@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: irvin-kershner/index.html
+permalink: star-wars-episode-v-the-empire-strikes-back-formerly-known-as-the-empire/index.html
 tags:
 - S
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: bryan-singer-x-men-days-of-future-past/index.html
+permalink: x-men-days-of-future-past/index.html
 tags:
 - X
 - film

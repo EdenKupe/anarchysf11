@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jean-luc-godard/index.html
+permalink: alphaville/index.html
 tags:
 - A
 - film

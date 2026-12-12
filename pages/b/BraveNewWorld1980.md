@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: burt-brinckerhoff/index.html
+permalink: brave-new-world-burt-brinckerhoff/index.html
 tags:
 - B
 - film

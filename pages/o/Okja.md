@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: bong-joon-ho/index.html
+permalink: okja/index.html
 tags:
 - O
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: ryan-coogler/index.html
+permalink: black-panther/index.html
 tags:
 - B
 - film

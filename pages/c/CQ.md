@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: roman-coppola/index.html
+permalink: cq/index.html
 tags:
 - C
 - film

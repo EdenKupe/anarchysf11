@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: justin-lin/index.html
+permalink: star-trek-beyond/index.html
 tags:
 - S
 - film

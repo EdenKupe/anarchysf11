@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: john-sayles/index.html
+permalink: the-brother-from-another-planet/index.html
 tags:
 - B
 - film

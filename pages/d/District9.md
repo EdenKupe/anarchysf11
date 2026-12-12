@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: neill-blomkamp-district-9/index.html
+permalink: district-9/index.html
 tags:
 - D
 - film

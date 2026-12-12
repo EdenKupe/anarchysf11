@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: laeta-kalogridis/index.html
+permalink: altered-carbon/index.html
 tags:
 - A
 - film

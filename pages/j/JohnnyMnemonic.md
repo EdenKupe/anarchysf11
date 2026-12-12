@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: robert-longo/index.html
+permalink: johnny-mnemonic/index.html
 tags:
 - J
 - film

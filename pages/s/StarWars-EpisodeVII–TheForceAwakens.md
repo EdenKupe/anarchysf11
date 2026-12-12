@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: j-j-abrams/index.html
+permalink: star-wars-episode-vii-the-force-awakens/index.html
 tags:
 - S
 - film

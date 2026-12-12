@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: volker-schlondorff/index.html
+permalink: the-handmaid-s-tale/index.html
 tags:
 - H
 - film

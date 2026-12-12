@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jim-sharman/index.html
+permalink: the-rocky-horror-picture-show/index.html
 tags:
 - R
 - film

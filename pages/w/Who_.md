@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jack-gold/index.html
+permalink: who-aka-roboman/index.html
 tags:
 - W
 - film

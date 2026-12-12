@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: kurt-wimmer/index.html
+permalink: equilibrium/index.html
 tags:
 - E
 - film

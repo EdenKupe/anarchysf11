@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: michael-elliott/index.html
+permalink: the-year-of-the-sex-olympics/index.html
 tags:
 - Y
 - film

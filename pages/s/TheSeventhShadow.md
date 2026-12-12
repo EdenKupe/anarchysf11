@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: brian-clement/index.html
+permalink: the-seventh-shadow/index.html
 tags:
 - S
 - film

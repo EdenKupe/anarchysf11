@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: neil-burger/index.html
+permalink: divergent/index.html
 tags:
 - D
 - film

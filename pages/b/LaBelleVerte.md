@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: coline-serreau/index.html
+permalink: la-belle-verte/index.html
 tags:
 - B
 - film

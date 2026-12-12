@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: charles-band/index.html
+permalink: trancers/index.html
 tags:
 - T
 - film

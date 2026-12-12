@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: ishiro-honda/index.html
+permalink: godzilla-gojira/index.html
 tags:
 - G
 - film

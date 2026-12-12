@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: anja-kirschner/index.html
+permalink: polly-ii-plan-for-a-revolution-in-docklands/index.html
 tags:
 - P
 - film

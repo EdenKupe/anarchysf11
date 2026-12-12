@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: leslie-libman-and-larry-williams/index.html
+permalink: brave-new-world-leslie-libman-and-larry-williams/index.html
 tags:
 - B
 - film

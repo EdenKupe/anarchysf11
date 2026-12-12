@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: kirsten-beyer-michael-chabon-and-akiva-goldsman/index.html
+permalink: star-trek-picard/index.html
 tags:
 - S
 - TV

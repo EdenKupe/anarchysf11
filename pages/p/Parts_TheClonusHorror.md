@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: robert-s-fiveson/index.html
+permalink: parts-the-clonus-horror/index.html
 tags:
 - P
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: lizzie-borden/index.html
+permalink: born-in-flames/index.html
 tags:
 - B
 - film

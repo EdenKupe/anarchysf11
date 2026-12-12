@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: jonathan-frakes/index.html
+permalink: star-trek-first-contact/index.html
 tags:
 - S
 - film

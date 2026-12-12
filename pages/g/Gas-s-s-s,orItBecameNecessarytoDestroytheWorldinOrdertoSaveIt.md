@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: roger-corman/index.html
+permalink: gas-s-s-s-or-it-became-necessary-to-destroy-the-world-in-order-to-save-it/index.html
 tags:
 - G
 - film

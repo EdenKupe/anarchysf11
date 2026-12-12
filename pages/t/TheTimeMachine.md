@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: george-pal/index.html
+permalink: the-time-machine/index.html
 tags:
 - T
 - film

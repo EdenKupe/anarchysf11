@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: lothar-mendes/index.html
+permalink: the-man-who-could-work-miracles/index.html
 tags:
 - M
 - film

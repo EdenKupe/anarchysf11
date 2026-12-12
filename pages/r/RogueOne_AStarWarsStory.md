@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: gareth-edwards/index.html
+permalink: rogue-one-a-star-wars-story/index.html
 tags:
 - R
 - film

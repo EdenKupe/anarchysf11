@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: geoff-murphy/index.html
+permalink: the-quiet-earth/index.html
 tags:
 - Q
 - film

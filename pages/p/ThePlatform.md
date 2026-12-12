@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: galder-gaztelu-urrutia/index.html
+permalink: the-platform/index.html
 tags:
 - P
 - film

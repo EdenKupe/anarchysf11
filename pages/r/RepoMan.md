@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: alex-cox/index.html
+permalink: repo-man/index.html
 tags:
 - R
 - film

@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: david-wiener-grant-morrison-and-brian-taylor/index.html
+permalink: brave-new-world-david-wiener-grant-morrison-and-brian-taylor/index.html
 tags:
 - B
 - TV

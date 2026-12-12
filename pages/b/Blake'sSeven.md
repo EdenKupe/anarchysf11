@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: terry-nation-blake-s-seven/index.html
+permalink: blake-s-seven/index.html
 tags:
 - B
 - TV

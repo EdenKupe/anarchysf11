@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: fred-m-wilcox/index.html
+permalink: forbidden-planet/index.html
 tags:
 - F
 - film

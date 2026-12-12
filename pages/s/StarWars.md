@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: george-lucas-star-wars-later-retitled-star-wars-episode-iv-a-new-hope/index.html
+permalink: star-wars-later-retitled-star-wars-episode-iv-a-new-hope/index.html
 tags:
 - S
 - film

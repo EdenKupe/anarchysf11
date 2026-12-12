@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: alain-bourret/index.html
+permalink: the-glass-fortress/index.html
 tags:
 - G
 - film

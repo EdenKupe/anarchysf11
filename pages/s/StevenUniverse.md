@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: rebecca-sugar/index.html
+permalink: steven-universe-tv-series/index.html
 tags:
 - S
 - film

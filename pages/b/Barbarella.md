@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: roger-vadim/index.html
+permalink: barbarella/index.html
 tags:
 - B
 - film

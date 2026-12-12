@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: kathryn-bigelow/index.html
+permalink: strange-days/index.html
 tags:
 - S
 - film

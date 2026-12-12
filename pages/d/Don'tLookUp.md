@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: adam-mckay/index.html
+permalink: don-t-look-up/index.html
 tags:
 - D
 - film

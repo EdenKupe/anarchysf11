@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: andrei-tarkovsky/index.html
+permalink: stalker/index.html
 tags:
 - S
 - film

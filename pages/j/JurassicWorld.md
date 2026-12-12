@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: colin-trevorrow/index.html
+permalink: jurassic-world/index.html
 tags:
 - J
 - film

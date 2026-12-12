@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: stanley-kubrick-a-clockwork-orange/index.html
+permalink: a-clockwork-orange/index.html
 tags:
 - C
 - film

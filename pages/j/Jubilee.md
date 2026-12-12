@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: derek-jarman/index.html
+permalink: jubilee/index.html
 tags:
 - J
 - film

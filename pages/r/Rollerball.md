@@ -1,7 +1,7 @@
 ---
 date: git Last Modified
 layout: libdoc_page.liquid
-permalink: norman-jewison/index.html
+permalink: rollerball/index.html
 tags:
 - R
 - film
