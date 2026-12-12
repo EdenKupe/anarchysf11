@@ -45,7 +45,7 @@ The archive and tag pages rely on the accuracy of the front-matter of each file.
 
 * `sortKey:` the name the entry is filed and sorted under. For books, last name first ("Le Guin, Ursula K."). For films, the work's name with any leading article moved to the end ("Matrix, The"). It must start with the letter in `tags`; the build will warn you if it doesn't.
 
-* `permalink:` the entry's address, lowercase with hyphens: the creator's name, or creator and work if the creator already has an entry. Every permalink must be unique or the build will fail.
+* `permalink:` the entry's address, lowercase with hyphens. For books, the creator's name, or creator and work if the creator already has an entry. For films, TV and games, the work's name, or work and creator if another work shares the name. Every permalink must be unique or the build will fail.
 
 * `layout:` and `date:` always the same, as in the template below.
 
