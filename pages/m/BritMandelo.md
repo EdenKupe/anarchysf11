@@ -9,4 +9,4 @@ title: "Brit Mandelo, ed. - Beyond Binary. Genderqueer and Sexually Fluid Specul
   Fiction"
 ---
 
-Self-explanatory anthology. Referenced in links from Facebook's Anarchists and Science Fiction, and Solarpunk Anarchist, pages. Included in the Think Galactic [reading list](http://thinkgalactic.org/reading-lists/by-author/).
+Self-explanatory anthology. Referenced in links from Facebook's Anarchists and Science Fiction, and Solarpunk Anarchist, pages.

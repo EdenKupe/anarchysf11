@@ -8,8 +8,10 @@ tags:
 title: "Jacques Doillon, Alain Resnais and Jean Rouch - L'An 01"
 ---
 
-A joyful spontaneous world-wide rebellion in which everyone decides we got it wrong and need to start again: no bosses, no jails, no private property, free love. Year 01 of the new order.
+ A joyful spontaneous world-wide rebellion in which everyone decides we got it wrong and need to start again: no bosses, no jails, no private property, free love. Year 01 of the new order.
 
 Porton (see bibliography) describes the film as "essentially a series of neo-situationist black-out sketches ... somewhat stymied by a rather nebulous utopianism", though exhibiting a "charming gloss on 1968's spirit of negation." (2nd edn, p98)
 
 Included in the CIRA filmography (see bibliography).
+
+In June 2026 Sabina Trueskool, on Facebook's Anarchist Film Group, posted that "Watching this film today makes us realise that it is truly time to slow down production and consumption, manage everything better, as the state of the planet and living beings are in danger. Action regarding ecology should have been taken sooner, and our life together in the world should have been better organized, without these irresponsible rulers."

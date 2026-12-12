@@ -8,4 +8,5 @@ tags:
 title: "Ian Ballantine"
 ---
 
-Founder of the SF  publishing company Ballantine Books, Ian Ballantine was the great-nephew of  anarchist Emma Goldman.
+Founder of the SF  publishing company Ballantine Books, Ian Ballantine was the grand-nephew of anarchist Emma Goldman.
+ 

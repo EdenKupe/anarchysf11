@@ -5,11 +5,7 @@ permalink: ken-macleod/index.html
 tags:
 - M
 - book
-title: "Ken Macleod - The Star Fraction (1996); The Stone Canal (1997); The Cassini
-  Division (1999); The Sky Road (1999); Cosmonaut Keep (2000); Dark Light (2001);  Newton's
-  Wake (2004);  Learning the World (2005); The Night Sessions (2008); Intrusion (2012);
-  The Human Front Plus (2013); The Corporation Wars: Dissidence; The Corporation Wars:
-  Insurgence (2016)"
+title: "Ken Macleod - The Star Fraction (1996); The Stone Canal (1997); The Cassini Division (1999); The Sky Road (1999); Cosmonaut Keep (2000); Dark Light (2001);  Newton's Wake (2004);  Learning the World (2005); The Night Sessions (2008); Intrusion (2012); The Human Front Plus (2013); The Corporation Wars: Dissidence (2016), Insurgence (2016), Emergence (2017)"
 ---
 
 Distinctive left-wing Scottish take on sf, displaying evidence of the author's own activism.
@@ -38,7 +34,7 @@ Farah Mendlesohn's 'Impermanent Revolution: The Anarchic Utopias of Ken MacLeod'
 
 "The Fall Revolution Quartet tries to show how a viable anarchy might function, but unlike many utopian authors MacLeod is anxious to provide a choice of models: this multiplicity of models is in itself crucial to any anarchist project. To insist on only one model, only one truth for utopia, would be to revert to ideological authoritarianism. MacLeod outlines for us four potential or actual utopias: a Trotskyite utopia (which never comes to pass and which I will not be considering here) in The Star Fraction, a libertarian, anarcho-capitalist society in both isolated and universalist form in The Stone Canal, a socialist Stirnerite anarchy in The Cassini Division, and in The Sky Road, an ecotopia which may or may not be anarchic or libertarian, depending on one’s definition. The common threads between the three established utopias are the rejection of the state as the primary means of organisation, and the assertion of utopia as a necessarily civilised and technological project, rather than as a retreat to primitivism."
 
-The 2017 <a href="https://anarchism.pageabode.com/blog/kropotkin-servitude-or-freedom-1900/">Anarchist Writers</a> reviewer, however, was unimpressed by the Fall Revolution sequence: "not a fan", and "at a loss on how they relate to 'Anarchy."
+The 2017 <a href="https://anarchism.pageabode.com/blog/kropotkin-servitude-or-freedom-1900/">Anarchist Writers</a> reviewer, however, was unimpressed by the Fall Revolution sequence: "not a fan", and "at a loss on how they relate to 'Anarchy.'"
 
 _Intrusion_ is a sort of low-key dystopia set in a New Labour inspired surveillance society and nanny state, in which a pregnant mother resists pressure to conform by taking 'the fix', a pill that corrects defects lurking in the child's genome. Cory Doctorow's <a href="http://boingboing.net/2012/03/01/ken-macleods-intrusion.html">boingboing</a> review says "MacLeod himself is a Marxist who is lauded by libertarians, and his unique perspective, combined with a flair for storytelling, yields up a haunting, gripping story of resistance, terror, and an all-consuming state that commits its atrocities with the best of intentions." The novel is "highly recommended" by <a href="https://seesharppress.wordpress.com/2015/12/22/intrusion-by-ken-macleod-a-modern-1984/">
 Zeke Teflon</a>, for whom this is "the best near-future dystopian sci-fi novel that’s appeared in years." Teflon, however, is annoyed by MacLeod's "impenetrable Britishisms and (is this even a word?) Scottishisms"; this side of the Atlantic MacLeod's uncompromising use of the language is refreshing.

@@ -19,7 +19,7 @@ For Michael Moorcock Spinrad used _Bug Jack Barron_  to "display the abuse of de
 
 For Moorcock _The Iron Dream_—a  heroic fantasy novel supposedly written by Adolf Hitler—was "intended to display the fascist elements inherent to the form." (Moorcock  1978) But for P.S., the same year, "Taken in small doses it is very funny. But  the parody of fascism repeated over and over again numbs the mind and becomes a  subliminal play for fascism." <a href="http://seesharppress.wordpress.com/2013/10/24/anarchist-science-fiction-favorite-novels/"> Zeke Teflon</a>, however, considers it one of his favourite anarchist science  fiction novels, describing it as "Alternately chilling and darkly funny. [ . . .  ] An excellent illustration of the ugliness of the authoritarian psyche."
 
-"Spinrad says: '_Child of Fortune_ is  another anarchist novel, because there's no government." (Dan Clore) The message of the book is unequivocal: "True Children of Fortune  have no chairmen of the board or kings. True Children of Fortune seek not after  chairmen of the board or kings. Certainement, no true Child of Fortune would wish to be a chairman of the board or king!" (Bantam edn: 495)
+"Spinrad says: '_Child of Fortune_ is  another anarchist novel, because there's no government.'" (Dan Clore) The message of the book is unequivocal: "True Children of Fortune  have no chairmen of the board or kings. True Children of Fortune seek not after  chairmen of the board or kings. Certainement, no true Child of Fortune would wish to be a chairman of the board or king!" (Bantam edn: 495)
 
 _The Void  Captain's Tale_ is also set in a society with no government. (Lise Andreasen,  posting to anarchysf mailing list, 2010)
 
@@ -30,4 +30,4 @@ review</a> by Zeke Teflon, for whom it is "arguably Spinrad’s best novel." He 
 
 _Raising Hell plus_ is one of the excellent PM Press  Outspoken authors series. It was reviewed favourably by <a href="https://seesharppress.wordpress.com/2014/12/04/review-raising-hell-by-norman-spinrad/"> Zeke Teflon</a> on its release; and <a href="https://freedomnews.org.uk/book-review-raising-hell/">Luther Blissett</a>,  for _Freedom_, summed it up as "Fun story. Punchy essay. Well worth buying  and reading."
 
-In a 1999 interview Spinrad confirmed that  he was "an anarchist—but I'm a syndicalist. You have to have organized  anarchy, because otherwise it doesn't work.' (Killjoy 2009)
+In a 1999 interview Spinrad confirmed that  he was "an anarchist—but I'm a syndicalist. You have to have organized  anarchy, because otherwise it doesn't work.' (Killjoy 2009) 

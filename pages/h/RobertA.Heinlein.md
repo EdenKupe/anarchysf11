@@ -5,12 +5,7 @@ permalink: robert-a-heinlein/index.html
 tags:
 - H
 - book
-title: "Robert A. Heinlein - 'Requiem' (1940);  The Day After Tomorrow  (1941),  Methuselah's
-  Children   (1941/1958);   'Waldo' (1942); Red Planet   (1949); The Puppet  Masters   (1951);
-  Revolt in 2100  (1953);  Double Star  (1956); Citizen of the Galaxy (1957); Starship
-  Troopers (1959); Stranger in a Strange Land   (1961); Farnham's Freehold (1964);  'Free
-  Men' (1966, probably written c. 1948); The Moon is a Harsh Mistress  (1966);  Time
-  Enough for Love (1973); Friday (1982); For Us, the Living (2004; written 1939)"
+title: "Robert A. Heinlein - 'Requiem' (1940);  The Day After Tomorrow  (1941),  Methuselah's Children   (1941/1958);   'Waldo' (1942); Red Planet   (1949); The Puppet  Masters   (1951); Revolt in 2100  (1953); Tunnel in the Sky (1955);  Double Star  (1956); Citizen of the Galaxy (1957); Starship Troopers (1959); Stranger in a Strange Land   (1961); Farnham's Freehold (1964);  'Free Men' (1966, probably written c. 1948); The Moon is a Harsh Mistress  (1966);  Time Enough for Love (1973); Friday (1982); For Us, the Living (2004; written 1939)"
 ---
 
 Heinlein was of the libertarian right, and has been treated harshly by anarchist critics.  For John Pilgrim "the appearance of Heinlein's _Day After Tomorrow_  proved beyond all doubt that Heinlein is that virtually unique creature, a fascist science fiction writer" (1963). Michael Moorcock, similarly, said that if someone sitting opposite him on a tube train were reading _Mein Kampf_ with obvious enjoyment and approval, it probably wouldn't disturb him much more than if it were Heinlein they were reading. Heinlein's later stories, especially, he described as paternalistic, xenophobic, misanthropic, and anti-libertarian. Moorcock  expressed horror at the way radicals were taken in by Heinlein—"even supporters  of the Angry Brigade" being among them; this was perhaps, he suggested, because  Heinlein's vague prose allowed readers to interpret him in the way closest to  their own sympathies.
@@ -23,6 +18,8 @@ Alex Comfort was thinking specifically of  _The Puppet Masters_ when he mused, i
 
 For M. Eagle, writing in _Freedom_ in  1969, Heinlein's _Revolt in 2100_ "describes the overthrow of a  theocratic dictatorship in the USA and its replacement by the Covenant, by which all citizens can do anything they wish providing no harm is done to others. A  social contract indeed!"
 
+Margaret Killjoy, in her <a href="https://substack.com/home/post/p-203267349">substack</a> in 2026, noted, of _Tunnel in the Sky_, that it was probably her favourite Heinlein work: "It’s a libertarian but empathic story. One that serves as apologia for colonization but is still woven through with an interesting sort of kindness and was consciously intended to teach 'woke' lessons to 1950s boys reading pulp sci-fi."
+
 _Double Star_ is included in Evan  Lampe's <a href="http://tashqueedagg.wordpress.com/2013/01/28/robert-a-heinlein-double-star-franchise-politics-and-the-virtues-of-empire/"> blog</a>. Easterbrook describes it as "Heinlein's first foray into explicitly  libertarian thought" (p555).
 
 _Citizen of the Galaxy_ won the 2022 Prometheus Hall of Fame award.
@@ -33,7 +30,7 @@ In 2014 <a href="http://www.anarchogeekreview.com/books/starship-troopers-by-rob
 
 Eagle, in 1969, found that "_Stranger in a  Strange Land_ contains a beautiful religion or philosophy." The book tied  for the 1987 Libertarian Futurist Society Hall of Fame Award.
 
-In _Farnham's Freehold_ a nuclear attack  propels a US family into a future society where blacks rule and whites are kept  as slaves and bred for food. Highly offensive and reactionary, it is if anything  worse than _Starship Troopers_. For Moorcock, "It's not such a big step, for  instance, from Farnham's Freehold to Hitler's Lebensraum." (Moorcock 1978) Jesse Cohn, in his 2024 _Hot Equations_, observes that this novel is "also a utopia, a utopia of one man, not unlike the one described by a certain 'real estate developer and president of the Trump Organization".
+In _Farnham's Freehold_ a nuclear attack  propels a US family into a future society where blacks rule and whites are kept  as slaves and bred for food. Highly offensive and reactionary, it is if anything  worse than _Starship Troopers_. For Moorcock, "It's not such a big step, for  instance, from Farnham's Freehold to Hitler's Lebensraum." (Moorcock 1978) Jesse Cohn, in his 2024 _Hot Equations_, observes that this novel is "also a utopia, a utopia of one man, not unlike the one described by a certain 'real estate developer and president of the Trump Organization'".
 
 'Free Men' received the Prometheus Hall of Fame Award in 2023.
 
