@@ -10,6 +10,10 @@ date: git Last Modified
 
 The wealth of knowledge and references which Ben originally collected for this archive were what originally drew us to re-creating the site. However, it is clear that no one person (however dedicated) can hope to maintain such a wealth of information. In addition, science fiction is, gladly, a living genre which constantly creates more and more work. On the subject of anarchism too, even as we grow more distant from the New Wave of Science Fiction which sparked new interest in the political idea, the work continues to grow. In order to keep the archive fresh and perhaps to grow it even more, we need help!
 
+## AI Policy
+
+**NOTE**: AI was used in the scaffolding of the back-end of the site (moving it from Jekyll to Eleventy). NO AI WAS USED TO GENERATE ANY OF THE CONTENT, IMAGES, OR TEXT ON THIS WEBSITE AND WE DO NOT ACCEPT ANY CONTRIBUTIONS OR SUBMISSIONS WHICH INCLUDE AI GENERATED CONTENT.
+
 ## How Can You Contribute?
 
 There are two mains ways to contribute to the site:
