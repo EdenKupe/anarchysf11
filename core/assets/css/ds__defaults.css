@@ -1049,6 +1049,11 @@ main .__search-occurrence {
     letter-spacing: -0.04em;
 }
 
+#nav_primary > ol > li > a.nav_primary__anchor:hover,
+.nav_primary > ol > li > a.nav_primary__anchor:hover {
+    color: var(--ita-colors-primary-500);
+}
+
 #nav_primary_container [aria-current="page"],
 .nav_primary [aria-current="page"] {
     color: var(--ita-colors-primary-500);
