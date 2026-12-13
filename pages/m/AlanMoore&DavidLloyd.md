@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: alan-moore-david-lloyd/index.html
 tags:
 - M
-- book
+- comic
 title: "Alan Moore & David Lloyd - V for Vendetta"
 creator: "Alan Moore & David Lloyd"
 work: "V for Vendetta"

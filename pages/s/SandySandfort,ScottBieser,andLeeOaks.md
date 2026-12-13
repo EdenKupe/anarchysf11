@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: sandy-sandfort-scott-bieser-and-lee-oaks/index.html
 tags:
 - S
-- book
+- comic
 title: "Sandy Sandfort, Scott Bieser, and Lee Oaks - Escape from Terra"
 creator: "Sandy Sandfort, Scott Bieser, and Lee Oaks"
 work: "Escape from Terra"

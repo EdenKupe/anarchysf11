@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: anarchy-comics/index.html
 tags:
 - A
-- other
+- comic
 title: "Anarchy Comics"
 creator: ""
 work: "Anarchy Comics"

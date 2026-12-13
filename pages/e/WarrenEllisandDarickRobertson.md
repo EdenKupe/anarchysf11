@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: warren-ellis-and-darick-robertson/index.html
 tags:
 - E
-- book
+- comic
 title: "Warren Ellis and Darick Robertson - Transmetropolitan series"
 creator: "Warren Ellis and Darick Robertson"
 work: "Transmetropolitan series"

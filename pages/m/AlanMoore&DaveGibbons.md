@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: alan-moore-dave-gibbons/index.html
 tags:
 - M
-- book
+- comic
 title: "Alan Moore & Dave Gibbons - Watchmen"
 creator: "Alan Moore & Dave Gibbons"
 work: "Watchmen"

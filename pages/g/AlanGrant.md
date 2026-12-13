@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: alan-grant/index.html
 tags:
 - G
-- book
+- comic
 title: "Alan Grant - Batman: Anarky"
 creator: "Alan Grant"
 work: "Batman: Anarky"

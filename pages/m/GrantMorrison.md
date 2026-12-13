@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: grant-morrison/index.html
 tags:
 - M
-- book
+- comic
 title: "Grant Morrison - The  Invisibles"
 creator: "Grant Morrison"
 work: "The Invisibles"

@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: brian-k-vaughan/index.html
 tags:
 - V
-- book
+- comic
 title: "Brian K. Vaughan - Y: The Last Man series"
 creator: "Brian K. Vaughan"
 work: "Y: The Last Man series"

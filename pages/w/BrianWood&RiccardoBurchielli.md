@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: brian-wood-riccardo-burchielli/index.html
 tags:
 - W
-- book
+- comic
 title: "Brian Wood & Riccardo Burchielli - DMZ"
 creator: "Brian Wood & Riccardo Burchielli"
 work: "DMZ"

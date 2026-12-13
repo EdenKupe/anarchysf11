@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: alan-moore-kevin-o-neill/index.html
 tags:
 - M
-- book
+- comic
 title: "Alan Moore & Kevin O'Neill - The League of Extraordinary Gentlemen"
 creator: "Alan Moore & Kevin O'Neill"
 work: "The League of Extraordinary Gentlemen"

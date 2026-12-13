@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: raymond-briggs/index.html
 tags:
 - B
-- book
+- comic
 title: "Raymond Briggs - When the Wind Blows"
 creator: "Raymond Briggs"
 work: "When the Wind Blows"
