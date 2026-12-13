@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: clark-ashton-smith/index.html
 tags:
 - S
-- other
+- book
 title: "Clark Ashton Smith"
 creator: "Clark Ashton Smith"
 work: ""

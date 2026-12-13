@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: joel-rosenberg/index.html
 tags:
 - R
-- other
+- book
 title: "Joel Rosenberg"
 creator: "Joel Rosenberg"
 work: ""

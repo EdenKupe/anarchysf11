@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: george-woodcock/index.html
 tags:
 - W
-- other
+- book
 title: "George Woodcock"
 creator: "George Woodcock"
 work: ""

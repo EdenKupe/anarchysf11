@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: judith-merril/index.html
 tags:
 - M
-- other
+- book
 title: "Judith Merril"
 creator: "Judith Merril"
 work: ""

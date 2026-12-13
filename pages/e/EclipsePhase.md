@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: eclipse-phase/index.html
 tags:
 - E
-- other
+- game
 title: "Eclipse Phase - Posthuman Studios"
 creator: "Posthuman Studios"
 work: "Eclipse Phase"

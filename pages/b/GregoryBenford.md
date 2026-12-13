@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: gregory-benford/index.html
 tags:
 - B
-- other
+- book
 title: "Gregory Benford"
 creator: "Gregory Benford"
 work: ""

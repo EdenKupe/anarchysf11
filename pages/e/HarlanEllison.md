@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: harlan-ellison/index.html
 tags:
 - E
-- other
+- book
 title: "Harlan Ellison"
 creator: "Harlan Ellison"
 work: ""

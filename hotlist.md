@@ -57,106 +57,106 @@ This list was originally written by [Ben Beck](benbeck.co.uk), the original arch
 
 ### Recommended Reading
 
-* Iain M. Banks: _Culture_ series (1987–2012)
+* Iain M. Banks: [_Culture_ series](/iain-m-banks/) (1987–2012)
 
-* Gautam Bhatia: _The Sentence_ (2024)
+* Gautam Bhatia: [_The Sentence_](/gautam-bhatia/) (2024)
 
-* Gene Brewer: _K-PAX The Trilogy_  (2004)
+* Gene Brewer: [_K-PAX The Trilogy_](/gene-brewer/)  (2004)
 
-* Steve Cullen: _The Last Capitalist: A Dream of a New Utopia_  (1996)
+* Steve Cullen: [_The Last Capitalist: A Dream of a New Utopia_](/steve-cullen/)  (1996)
 
-* Dennis Danvers: _The Watch_ (2002)
+* Dennis Danvers: [_The Watch_](/dennis-danvers/) (2002)
 
-* Joseph Déjacque: _L'Humanisphère_ (1858–61)
+* Joseph Déjacque: [_L'Humanisphère_](/joseph-dejacque/) (1858–61)
 
-* Philip K. Dick: 'The Last of the Masters' (1954)
+* Philip K. Dick: ['The Last of the Masters'](/philip-k-dick/) (1954)
 
-* L. Timmel Duchamp: _The Marq'ssan Cycle_  (2005–7)
+* L. Timmel Duchamp: [_The Marq'ssan Cycle_](/l-timmel-duchamp/)  (2005–7)
 
-* Leslie Fish: _The Weight_ (1988)
+* Leslie Fish: [_The Weight_](/leslie-fish/) (1988)
 
-* Mike Gilliland: _The Free_ (2nd edn 2011)
+* Mike Gilliland: [_The Free_](/mike-gilliland/) (2nd edn 2011)
 
-* D.D. Johnston: _Disnaeland_ (2022)
+* D.D. Johnston: [_Disnaeland_](/d-d-johnston/) (2022)
 
-* Ernest C. Large: _Dawn in Andromeda_ (1956)
+* Ernest C. Large: [_Dawn in Andromeda_](/ernest-c-large/) (1956)
 
-* Ursula K. Le Guin: _The Dispossessed_ (1974)
+* Ursula K. Le Guin: [_The Dispossessed_](/ursula-k-le-guin/) (1974)
 
-* Brad Linaweaver and J. Kent Hastings: _Anarquía_ (2004)
+* Brad Linaweaver and J. Kent Hastings: [_Anarquía_](/brad-linaweaver-and-j-kent-hastings/) (2004)
 
-* P.M.: _bolo'bolo_ (1985)
+* P.M.: [_bolo'bolo_](/p-m-hans-widmer/) (1985)
 
-* Michael Moorcock: _The Cornelius Chronicles_ (1977)
+* Michael Moorcock: [_The Cornelius Chronicles_](/michael-moorcock/) (1977)
 
-* William Morris: _News from Nowhere_ (1890; revised 1892)
+* William Morris: [_News from Nowhere_](/william-morris/) (1890; revised 1892)
 
-* Robert Nichols: _Daily Lives in Nghsi-Altai_ (1977–9)
+* Robert Nichols: [_Daily Lives in Nghsi-Altai_](/robert-nichols/) (1977–9)
 
-* M.E. O'Brien and Eman Abdelhadi: _Everything for Everyone. An Oral History of the New York Commune, 2052–2072_ (2022)
+* [M.E. O'Brien and Eman Abdelhadi: _Everything for Everyone. An Oral History of the New York Commune, 2052–2072_](/m-e-o-brien-eman-abdelhadi/) (2022)
 
-* Henry Olerich: _A Cityless and Countryless World. An Outline of Practical Co-operative Individualism_ (1893)
+* Henry Olerich: [_A Cityless and Countryless World. An Outline of Practical Co-operative Individualism_](/henry-olerich/) (1893)
 
-* George Orwell: _Nineteen Eighty-Four_ (1949)
+* George Orwell: [_Nineteen Eighty-Four_](/george-orwell/) (1949)
 
-* Eric Frank Russell: _The Great Explosion_ (1962)
+* Eric Frank Russell: [_The Great Explosion_](/eric-frank-russell/) (1962)
 
-* Robert Sheckley: 'Skulking Permit'(1954)
+* Robert Sheckley: ['Skulking Permit'](/robert-sheckley/)(1954)
 
-* Peter Lamborn Wilson: 'Visit Port Watson!' (1985)
+* Peter Lamborn Wilson: ['Visit Port Watson!'](/peter-lamborn-wilson/) (1985)
 
-* Robert Anton Wilson and Robert Shea: _Illuminatus!_ (1975)
+* Robert Anton Wilson and Robert Shea: [_Illuminatus!_](/robert-anton-wilson-robert-shea/) (1975)
 
-* Yevgeny Zamyatin: _We_ (1920)
+* Yevgeny Zamyatin: [_We_](/yevgeny-zamyatin/) (1920)
 
 
 ### For an Overview of Anarchy and Science Fiction
 
-* Marie Louise Berneri: _Journey Through Utopia_ (2019; first published 1950)
+* Marie Louise Berneri: [_Journey Through Utopia_](/marie-louise-berneri/) (2019; first published 1950)
 
-* Margaret Killjoy, ed.:  _Mythmakers & Lawbreakers. Anarchist writers on fiction_ (2009)
+* Margaret Killjoy, ed.:  [_Mythmakers & Lawbreakers. Anarchist writers on fiction_](/margaret-killjoy-ed/) (2009)
 
 * Max Nettlau: <a href="https://materialesfopep.files.wordpress.com/2015/05/max-nettlau-esbozo-de-historia-de-las-utopc3adas.pdf">_Esbozo de Historia de las Utopías_</a> (1934)
 
 
 ### Recommended Viewing
 
-* 2081 (2009)
+* [2081](/2081/) (2009)
 
-* La Belle Verte (1996)
+* [La Belle Verte](/la-belle-verte/) (1996)
 
-* Black Mirror (2011/2013, 2014, 2016→)
+* [Black Mirror](/black-mirror/) (2011/2013, 2014, 2016→)
 
-* Born in Flames (1983)
+* [Born in Flames](/born-in-flames/) (1983)
 
-* Brazil (1985)
+* [Brazil](/brazil/) (1985)
 
-* The City of Lost Children (1995)
+* [The City of Lost Children](/the-city-of-lost-children/) (1995)
 
-* Dark Star (1974)
+* [Dark Star](/dark-star/) (1974)
 
-* District 9 (2009)
+* [District 9](/district-9/) (2009)
 
-* Dr Strangelove (1964)
+* [Dr Strangelove](/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb/) (1964)
 
-* Fail-Safe (1964)
+* [Fail-Safe](/fail-safe/) (1964)
 
-* K-PAX (2001)
+* [K-PAX](/k-pax/) (2001)
 
-* The Matrix (1999)
+* [The Matrix](/the-matrix/) (1999)
 
-* Nineteen Eighty-Four (1954)
+* [Nineteen Eighty-Four](/nineteen-eighty-four-rudolph-cartier/) (1954)
 
-* Nineteen Eighty-Four (1984)
+* [Nineteen Eighty-Four](/nineteen-eighty-four-michael-radford/) (1984)
 
-* Primer (2004)
+* [Primer](/primer/) (2004)
 
-* The Prisoner (1967/1968)
+* [The Prisoner](/the-prisoner/) (1967/1968)
 
-* Punishment Park (1970)
+* [Punishment Park](/punishment-park/) (1970)
 
-* Red Dwarf (1988→)
+* [Red Dwarf](/red-dwarf/) (1988→)
 
-* A Scanner Darkly (2006)
+* [A Scanner Darkly](/a-scanner-darkly/) (2006)
 
-* The Truman Show (1998)
+* [The Truman Show](/the-truman-show/) (1998)

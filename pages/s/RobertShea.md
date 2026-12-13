@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: robert-shea/index.html
 tags:
 - S
-- other
+- book
 title: "Robert Shea"
 creator: "Robert Shea"
 work: ""

@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: robert-louis-stevenson/index.html
 tags:
 - S
-- other
+- book
 title: "Robert Louis Stevenson"
 creator: "Robert Louis Stevenson"
 work: ""

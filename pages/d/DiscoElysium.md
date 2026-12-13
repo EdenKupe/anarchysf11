@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: disco-elysium/index.html
 tags:
 - D
-- other
+- game
 title: "Disco Elysium - Robert Kurvitz"
 creator: "Robert Kurvitz"
 work: "Disco Elysium"

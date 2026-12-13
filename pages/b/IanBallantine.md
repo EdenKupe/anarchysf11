@@ -4,7 +4,7 @@ layout: libdoc_page.liquid
 permalink: ian-ballantine/index.html
 tags:
 - B
-- other
+- publisher
 title: "Ian Ballantine"
 creator: "Ian Ballantine"
 work: ""

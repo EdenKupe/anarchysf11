@@ -33,7 +33,7 @@ The rest of the pages on the site (like the about page) are found in the root fo
 
 The archive and tag pages rely on the accuracy of the front-matter of each file. The parameters and specifications are as follows:
 
-* `tags:` two values. First, the letter under which the entry falls, in capitals (`MISC.` for titles starting with a number). For books, **use the first letter of the author's last name**. For films, TV and games, **use the first letter of the work's name**, ignoring "The", "A" and the such. Second, the format: `book`, `film`, `TV`, `other`, `publisher`, `magazine` or `art installation`.
+* `tags:` two values. First, the letter under which the entry falls, in capitals (`MISC.` for titles starting with a number). For books, **use the first letter of the author's last name**. For films, TV and games, **use the first letter of the work's name**, ignoring "The", "A" and the such. Second, the format: `book`, `film`, `TV`, `game`, `publisher`, `magazine`, `art installation` or `other`.
 
 * `title:` the entry's heading. For books, "Creator - Work". For films, TV and games, "Work - Creator".
 

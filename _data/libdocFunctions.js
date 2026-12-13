@@ -23,9 +23,11 @@ const MISC_LETTER_TAG = "MISC.";
 function isLetterTag(tag) {
     return /^[A-Z]$/.test(tag) || tag === MISC_LETTER_TAG;
 }
+// Order on The Archive: A–Z, MISC., type tags alphabetically, then "other" last
 function tagRank(tag) {
     if (/^[A-Z]$/.test(tag)) return 0;
     if (tag === MISC_LETTER_TAG) return 1;
+    if (tag === 'other') return 3;
     return 2;
 }
 function compareTags(a, b) {
