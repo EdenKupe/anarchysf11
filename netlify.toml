@@ -1,0 +1,44 @@
+# Netlify build settings. These override whatever is set in the Netlify UI.
+[build]
+  command = "npx @11ty/eleventy"
+  publish = "_site"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Pages from the old Jekyll site (www.anarchysf.com) to their new addresses.
+# Entry links on the old site were #anchors on the homepage; those land on the homepage.
+[[redirects]]
+  from = "/about.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/contribute.html"
+  to = "/contribution-guide/"
+  status = 301
+
+[[redirects]]
+  from = "/codeofconduct.html"
+  to = "/code-of-conduct/"
+  status = 301
+
+[[redirects]]
+  from = "/bibliography.html"
+  to = "/bibliography/"
+  status = 301
+
+[[redirects]]
+  from = "/recommended.html"
+  to = "/recommended-items/"
+  status = 301
+
+[[redirects]]
+  from = "/worksforconsideration.html"
+  to = "/possibles/"
+  status = 301
+
+[[redirects]]
+  from = "/anarchists-on-sf.html"
+  to = "/anarchists-on-sf/"
+  status = 301
